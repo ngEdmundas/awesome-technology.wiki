@@ -40,6 +40,8 @@
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
 
 ### Deep Learning
+* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
+* [Awesome Deep Learning for Computer Vision](https://github.com/kjw0612/awesome-deep-vision)
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
