@@ -5,6 +5,7 @@
 * [GraphQL 0.7](https://medium.com/apollo-stack/all-you-need-to-know-about-graphql-js-0-7-921e75dd7fd1)
 * [Learn GraphQL](https://learngraphql.com/)
 * [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
+* [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
 * Articles by Jonas Helfer
  - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8#.hy242oig6 
  - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.t0g58ijzj 
