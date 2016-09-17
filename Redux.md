@@ -1,5 +1,6 @@
 [Redux](http://redux.js.org/index.html)
 * [React-redux](https://github.com/reactjs/react-redux)
+* [Awesome Redux](https://github.com/brillout/awesome-redux)
 * [Redux like Dan Abramov](https://medium.com/@hackupstate/redux-like-dan-abramov-7f4184979219)
 * [3 Simple steps to improve React Redux Code](https://www.ckl.io/blog/3-simple-steps-to-improve-react-redux-code/)
 * [Things I wish I knew about Redux](https://medium.com/horrible-hacks/things-i-wish-i-knew-about-redux-9924abf2f9e0)
