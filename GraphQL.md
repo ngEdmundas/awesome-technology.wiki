@@ -1,0 +1,60 @@
+* [GraphQL](http://graphql.org/)
+* [GraphQL Introduction](https://facebook.github.io/react/blog/2015/05/01/graphql-introduction.html)
+* [Awesome GraphQL](https://github.com/chentsulin/awesome-graphql)
+* [GraphQL 0.7](https://medium.com/apollo-stack/all-you-need-to-know-about-graphql-js-0-7-921e75dd7fd1)
+* [Learn GraphQL](https://learngraphql.com/)
+* [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
+* Articles by Jonas Helfer
+ - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8#.hy242oig6 
+ - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.t0g58ijzj 
+ - https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01#.4utob9e8m 
+ - https://medium.com/apollo-stack/graphql-explained-5844742f195e#.6af4vkxvi 
+* Other articles
+ - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78#.vkxtkwvsp 
+ - https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.y4d1tzfos 
+ - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d#.kvt5h4haj 
+ - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu 
+ - https://www.youtube.com/watch?v=PHabPhgRUuU 
+* [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
+* [GraphQL Java](https://github.com/graphql-java/graphql-java)
+* [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
+* [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
+* [Your First GraphQL Server](https://medium.com/the-graphqlhub/your-first-graphql-server-3c766ab4f0a2)
+* [GraphQL - A Data Query Language](https://code.facebook.com/posts/1691455094417024/graphql-a-data-query-language/)
+* [GraphQL - Your Schema](https://www.infoq.com/news/2015/10/graphql-your-schema)
+* [GraphQL Relay Specification](https://facebook.github.io/relay/docs/graphql-relay-specification.html)
+* [GraphQL Dropwizard](https://github.com/shanshan4j/graphql-dropwizard)
+* [RethinkDB Example App via GraphQL](https://forums.meteor.com/t/rethinkdb-example-app-via-graphql/16141)
+* [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
+ - [Your First GraphQL Server](https://medium.com/@clayallsopp/your-first-graphql-server-3c766ab4f0a2)
+* Relay
+ - [Relay](https://facebook.github.io/relay/)
+ - [Relay](https://github.com/facebook/relay) on GitHub
+ - [Relay Technical Preview](https://facebook.github.io/react/blog/2015/08/11/relay-technical-preview.html)
+ - Sample apps
+    + https://github.com/fbsamples/f8app 
+    + https://github.com/kriasoft/react-starter-kit 
+    + https://github.com/relayjs/relay-starter-kit 
+ - Getting Started with React, GraphQL and Relay 
+    + https://www.sitepoint.com/getting-started-with-react-graphql-and-relay-part-1-of-2
+    + https://www.sitepoint.com/react-graphql-and-relay-part-2-of-2/ 
+* Apollo http://www.apollostack.com/ 
+ - https://medium.com/apollo-stack 
+ - Sample apps
+    + https://github.com/nnance/f8app-apollo 
+    + https://github.com/apollostack/GitHunt 
+ - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.wm6hp8y67 
+ - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
+ - https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055#.rlkxtvkjt 
+ - https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df#.lppcxbevx 
+* Lokka https://github.com/kadirahq/lokka 
+* Reindex https://www.reindex.io 
+* [DataLoader](https://github.com/facebook/dataloader)
+* [GraphiQL](http://graphql-swapi.parseapp.com/graphiql/)
+* [Dgraph](https://dgraph.io/) - Scalable, Distributed, Low Latency, High Throughput Graph Database (Written in Go)
+* https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037#.4skmxehuw 
+* https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b 
+* https://www.youtube.com/watch?v=S0s935RKKB4 
+* https://voice.kadira.io/adopting-graphql-2f00dfe0fda2 
+* https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.5sdd8ltnx 
+* https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux
