@@ -4,7 +4,7 @@
 * [NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native%E2%80%8B)
 * [A Glimpse Into The Future With React Native For Web](https://www.smashingmagazine.com/2016/08/a-glimpse-into-the-future-with-react-native-for-web/)
 * [How React Native Dies](http://codecookbook.co/text/how-react-native-dies/)
-* https://medium.com/@bilalbudhani/9-libraries-to-consider-for-your-next-react-native-project-723f179d4764#.u6nmw46ew 
+* [9 libraries to consider for your next React Native project](https://medium.com/@bilalbudhani/9-libraries-to-consider-for-your-next-react-native-project-723f179d4764)
  - [React Native App Intro](https://github.com/FuYaoDe/react-native-app-intro)
  - [React Native Vector Icons](https://github.com/oblador/react-native-vector-icons)
  - [React Native Gifted Form](https://github.com/FaridSafi/react-native-gifted-form)
