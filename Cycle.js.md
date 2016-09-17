@@ -1,6 +1,7 @@
 [Cycle.js](http://cycle.js.org/) by André Staltz
 * [Cycle.js on Github](https://github.com/cyclejs/core)
 * [Awesome Cycle.js](https://github.com/cyclejs-community/awesome-cyclejs)
+* [Cycle.js Community](https://github.com/cyclejs-community) on GitHub
 * [André Staltz](http://staltz.com/)
  - [@andrestaltz](https://twitter.com/andrestaltz)
  - [Futurice](http://futurice.com/)
