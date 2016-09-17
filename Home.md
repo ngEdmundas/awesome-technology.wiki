@@ -1,5 +1,7 @@
 ### Welcome to the awesome-technology wiki!
 
+[Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU/edit?usp=sharing)
+
 [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
 
 [ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
