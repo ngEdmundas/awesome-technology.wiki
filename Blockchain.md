@@ -1,0 +1,17 @@
+* Awesome lists
+  - https://github.com/cyberFund/awesome-blockchain
+  - https://github.com/igorbarinov/awesome-blockchain
+  - https://github.com/istinspring/awesome-blockchain
+  - https://github.com/Blockchain-DC/awesome-blockchain
+* Bitcoin
+  - [Awesome Bitcoin]()
+  - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology 
+* Ethereum
+  * [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
+* [Hyperledger](http://www.coindesk.com/hyperledger-technical-steering-committee/)
+  - http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/ 
+* [Chain](http://chain.com/)
+  - [Chain core](http://chain.com/core/)
+  - [Chain sandbox](http://chain.com/sandbox/)
+  - [Chain Open Standard](http://chain.com/os/)
+* [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
