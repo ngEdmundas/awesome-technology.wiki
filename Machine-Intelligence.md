@@ -8,10 +8,12 @@
   - https://github.com/openai/gym 
   - https://en.wikipedia.org/wiki/OpenAI 
 * [How to write with AI](https://medium.com/deep-writing/how-to-write-with-artificial-intelligence-45747ed073c) 
+
 ### NN
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
 * https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
 * [Convolutions with OpenCV and Python](http://www.pyimagesearch.com/2016/07/25/convolutions-with-opencv-and-python/)
+
 ### Software
 * [IBM Watson](http://www.ibm.com/watson/)
   - [Watson Developer Cloud](http://www.ibm.com/watson/developercloud/)
