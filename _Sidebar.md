@@ -11,3 +11,4 @@ Awesome links
 * [Machine Intelligence](https://github.com/ngEdmundas/awesome-technology/wiki/Machine-Intelligence)
 * [Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
 * [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
+* [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Micro-Frameworks)
