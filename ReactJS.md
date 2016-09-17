@@ -3,7 +3,10 @@
 * [React Fiber Architecture](https://github.com/acdlite/react-fiber-architecture)
 * [React FAQ](https://github.com/timarney/react-faq)
 * [Exponent](https://exponentjs.com/)
-* Draft.js
+* [Draft.js](https://facebook.github.io/draft-js/) by Facebook
+  - [on GitHub](https://github.com/facebook/draft-js)
+  - A React framework for building text editors
+  - [Awesome Draft.js](https://github.com/nikgraf/awesome-draft-js)
 * [Internationalization in React](https://medium.freecodecamp.com/internationalization-in-react-7264738274a0)
   - [React Intl](https://github.com/yahoo/react-intl)
     * [Yahoo Format.js](http://formatjs.io/)
