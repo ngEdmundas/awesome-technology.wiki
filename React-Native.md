@@ -2,7 +2,7 @@
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
 * [5 Open Source React Native Projects To Learn From](https://medium.com/the-react-native-log/5-open-source-react-native-projects-to-learn-from-fb7e5cfe29f2)
 * [NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native%E2%80%8B)
-* https://www.smashingmagazine.com/2016/08/a-glimpse-into-the-future-with-react-native-for-web/ 
+* [A Glimpse Into The Future With React Native For Web](https://www.smashingmagazine.com/2016/08/a-glimpse-into-the-future-with-react-native-for-web/)
 * [How React Native Dies](http://codecookbook.co/text/how-react-native-dies/)
 * https://medium.com/@bilalbudhani/9-libraries-to-consider-for-your-next-react-native-project-723f179d4764#.u6nmw46ew 
  - [React Native App Intro](https://github.com/FuYaoDe/react-native-app-intro)
