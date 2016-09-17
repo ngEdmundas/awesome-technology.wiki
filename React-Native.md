@@ -1,5 +1,5 @@
 # React Native
-* [React Native by Facebook](https://facebook.github.io/react-native/)
+* [React Native](https://facebook.github.io/react-native/) by Facebook
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
 * [The React Native Log](https://medium.com/the-react-native-log)
 * [React Native for Web](https://github.com/necolas/react-native-web)
