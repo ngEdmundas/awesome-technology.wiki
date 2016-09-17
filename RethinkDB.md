@@ -4,6 +4,7 @@
   - [on Docker](http://horizon.io/docs/docker/)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
+* Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
 * [GraphQL server with RethinkDB and Node.js](https://libraries.io/github/Ozonid/graphql-rethinkdb)
 * [Ten-minute guide with RethinkDB and Java](https://rethinkdb.com/docs/guide/java/)
 * https://github.com/crosbymichael/Dockerfiles/blob/master/rethinkdb/Dockerfile 
