@@ -1,0 +1,19 @@
+[RethinkDB](http://rethinkdb.com) - open source DB for realtime web
+* [Awesome RethinkDB](https://github.com/d3viant0ne/awesome-rethinkdb)
+* [Horizon](http://horizon.io/) - open source realtime Javascript backend
+  - [on Docker](http://horizon.io/docs/docker/)
+* https://news.ycombinator.com/item?id=11715288 
+* [Java driver](https://rethinkdb.com/blog/official-java-driver/)
+* [GraphQL server with RethinkDB and Node.js](https://libraries.io/github/Ozonid/graphql-rethinkdb)
+* [Ten-minute guide with RethinkDB and Java](https://rethinkdb.com/docs/guide/java/)
+* https://github.com/crosbymichael/Dockerfiles/blob/master/rethinkdb/Dockerfile 
+* https://app.pluralsight.com/library/courses/rethinkdb-fundamentals 
+* docker pull rethinkdb
+* [Render realtime RethinkDB results in React](https://github.com/mikemintz/react-rethinkdb)
+* [Java Chat Demo (RethinkDB + Vert.x)](https://github.com/rethinkdb/java-demo)
+* [A Comprehensive Guide to Moving from SQL to RethinkDB](https://www.airpair.com/rethinkdb/posts/moving-from-sql-to-rethinkdb)
+* RethinkDB vs. PostgreSQL
+  - [RethinkDB vs PostgreSQL](https://www.slant.co/versus/614/616/~rethinkdb_vs_postgresql)
+  - [RethinkDB vs PostgreSQL](http://vschart.com/compare/rethinkdb/vs/postgresql)
+  - [MySQL vs PostgreSQL vs RethinkDB](http://db-engines.com/en/system/MySQL%3BPostgreSQL%3BRethinkDB)
+  - [RethinkDB vs PostgreSQL vs Sequelize](https://www.reddit.com/r/rethinkdb/comments/2trd3x/rethinkdb_vs_postgresql_sequelize/) on Reddit
