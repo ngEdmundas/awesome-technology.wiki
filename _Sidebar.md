@@ -10,3 +10,4 @@ Awesome links
   - [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [Machine Intelligence](https://github.com/ngEdmundas/awesome-technology/wiki/Machine-Intelligence)
 * [Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
+* [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
