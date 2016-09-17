@@ -6,6 +6,7 @@
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
 * [GraphQL server with RethinkDB and Node.js](https://libraries.io/github/Ozonid/graphql-rethinkdb)
+* [A Meteor and RethinkDB Example Using GraphQL](https://github.com/AdamBrodzinski/Meteor-RethinkDB-GraphQL)
 * [Ten-minute guide with RethinkDB and Java](https://rethinkdb.com/docs/guide/java/)
 * https://github.com/crosbymichael/Dockerfiles/blob/master/rethinkdb/Dockerfile 
 * https://app.pluralsight.com/library/courses/rethinkdb-fundamentals 
