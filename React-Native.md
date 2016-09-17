@@ -1,5 +1,5 @@
 # React Native
-* https://github.com/jondot/awesome-react-native 
+* [Awesome React Native](https://github.com/jondot/awesome-react-native)
 * https://medium.com/the-react-native-log/5-open-source-react-native-projects-to-learn-from-fb7e5cfe29f2#.sfmzm2yyp 
 * [NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native%E2%80%8B)
 * https://www.smashingmagazine.com/2016/08/a-glimpse-into-the-future-with-react-native-for-web/ 
@@ -13,6 +13,6 @@
  - [React Native Image Progress](https://github.com/oblador/react-native-image-progress)
  - [Reactive Native Google Analytics Bridge](https://github.com/idehub/react-native-google-analytics-bridge)
  - [React Native Fabric](https://github.com/corymsmith/react-native-fabric)
- - Code Push https://github.com/Microsoft/react-native-code-push 
- - Loading Indicator https://github.com/BilalBudhani/react-native-sleek-loading-indicator 
- - The Dawn of React Native http://thefullstack.xyz/react-native/ 
+ - [Code Push](https://github.com/Microsoft/react-native-code-push)
+ - [Loading Indicator](https://github.com/BilalBudhani/react-native-sleek-loading-indicator)
+ - [The Dawn of React Native](http://thefullstack.xyz/react-native/)
