@@ -1,0 +1,38 @@
+* [Awesome Linux Containers]()
+
+### Docker
+* [Awesome Docker](https://github.com/veggiemonk/awesome-docker)
+* Official Docker images
+  - https://hub.docker.com/_/rethinkdb/ 
+  - https://hub.docker.com/_/arangodb/ 
+  - https://hub.docker.com/_/aerospike/ 
+* [Docker Flow](https://technologyconversations.com/2016/04/18/docker-flow/)
+* [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
+* [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
+* [How to Build a Local Development Environment Using Docker](http://www.masterzendframework.com/docker-development-environment/)
+* Pluralsight Courses
+  - https://app.pluralsight.com/library/courses/docker-getting-started 
+  - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
+  - https://app.pluralsight.com/library/courses/docker-web-development 
+  - https://app.pluralsight.com/library/courses/play-by-play-docker-web-developers-john-papa-dan-wahlin 
+  - https://app.pluralsight.com/library/courses/docker-deep-dive 
+  - https://app.pluralsight.com/library/courses/docker-swarm-native-docker-clustering 
+  - https://app.pluralsight.com/library/courses/integrating-docker-with-devops-automated-workflows 
+  - https://app.pluralsight.com/library/courses/docker-ansible-continuous-delivery 
+* [Dockercast](https://soundcloud.com/docker-run)
+  - https://blog.docker.com/2016/08/introducing-dockercast-the-docker-podcast/
+* [DockerCon 2016](https://www.youtube.com/playlist?list=PLkA60AVN3hh9gnrYwNO6zTb9U3i1Y9FMY)
+* [Exoframe](https://hackernoon.com/simplifying-docker-management-with-exoframe-9275e92c7406)
+
+### Kubernetes
+* [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
+* [Kubernetes Dashboard](http://github.com/kubernetes/dashboard)
+  - http://blog.kubernetes.io/2016/07/dashboard-web-interface-for-kubernetes.html 
+* [Take the Kubernetes API for a Spin](http://thenewstack.io/taking-kubernetes-api-spin/)
+
+### [Red Hat Project Atomic](http://www.projectatomic.io/)
+* [on GitHub](https://github.com/projectatomic/)
+* http://thenewstack.io/project-atomic-creates-infrastructure-for-linux-containers/ 
+* http://thenewstack.io/five-things-going-red-hats-project-atomic/
+
+### [Immutable Infrastructure](http://thenewstack.io/a-brief-look-at-immutable-infrastructure-and-why-it-is-such-a-quest/)
