@@ -1,0 +1,24 @@
+* [RethinkDB links](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
+* [Awesome DB](https://github.com/numetriclabz/awesome-db)
+* [DB-engines](http://db-engines.com/en/)
+  - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
+* [Firebase](http://firebase.com)
+  - [Firebase alternatives](https://github.com/este/este/issues/916)
+* ArangoDB - document, graph, key/value NoSQL DB
+  - [AQL - SQL-like query language](https://docs.arangodb.com/3.0/AQL/index.html)
+  - [Foxx - JS framework](https://www.arangodb.com/why-arangodb/foxx/) - write microservices in ArangoDB, powered by V8
+  - [Java driver](https://github.com/arangodb/arangodb-java-driver)
+* [Aerospike](http://www.aerospike.com/) - open source distributed database - delivers speed and scale
+  - [Java client](http://www.aerospike.com/docs/client/java)
+* [InfluxDB](https://www.influxdata.com/time-series-platform/influxdb/)
+  - [InfluxCloud](https://cloud.influxdata.com/)
+* [Dragon - A Distributed Graph Query Engine](https://code.facebook.com/posts/1737605303120405/dragon-a-distributed-graph-query-engine/)
+* [Hot Databases 2016](https://elixirforum.com/t/hot-databases-2016/311/25)
+* PostgreSQL
+* MySQL, MariaDB, Percona
+  - [MariaDB](https://mariadb.org/)
+* [ScyllaDB](http://www.scylladb.com/)
+* [Riak](http://basho.com/products/)
+* [Apache Cassandra](http://cassandra.apache.org/)
+* [VoltDB](https://voltdb.com/)
+  - [Podcast](http://softwareengineeringdaily.com/2016/02/23/voltdb-and-in-memory-databases-with-john-hugg/)
