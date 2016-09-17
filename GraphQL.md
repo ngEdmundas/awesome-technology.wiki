@@ -1,6 +1,7 @@
 * [GraphQL](http://graphql.org/)
 * [GraphQL Introduction](https://facebook.github.io/react/blog/2015/05/01/graphql-introduction.html)
 * [Awesome GraphQL](https://github.com/chentsulin/awesome-graphql)
+* [GraphQL Production Ready](http://graphql.org/blog/production-ready/) 2016-09-14
 * [GraphQL 0.7](https://medium.com/apollo-stack/all-you-need-to-know-about-graphql-js-0-7-921e75dd7fd1)
 * [Learn GraphQL](https://learngraphql.com/)
 * [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
