@@ -1,0 +1,32 @@
+### [Serverless](http://martinfowler.com/articles/serverless.html)
+* http://martinfowler.com/bliki/Serverless.html
+* [Awesome Serverless](https://github.com/anaibol/awesome-serverless)
+* [Serverless Framework](https://serverless.com/)
+  - [on gitHub](https://github.com/serverless/serverless)
+  - [Awesome Serverless Framework](https://github.com/JustServerless/awesome-serverless)
+* [Serverless Zone](https://serverless.zone/)
+* [The Serverless Cast](http://serverlesscast.io/)
+* https://paul.kinlan.me/serverless-sync-in-web-apps/
+* [Serverless system architecture using AWS, React and Node.js](http://www.bebetterdeveloper.com/coding/architecture/serverless-system-architecture-using-aws.html)
+* http://highscalability.com/blog/2016/7/27/economics-may-drive-serverless.html 
+* [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
+
+### BaaS
+* [Parse](http://www.parse.com/)
+  1. [Original Parse was killed by Facebook](http://blog.parse.com/announcements/moving-on/)
+  2. [Open source Parse Server](https://github.com/ParsePlatform/parse-server)
+* [Firebase](https://www.firebase.com/)
+* [Auth0](https://auth0.com/)
+
+### FaaS
+* [AWS Lambda](https://aws.amazon.com/lambda/)
+  - https://auth0.com/blog/building-serverless-apps-with-aws-lambda/ 
+  - [Do’s and Don’ts of AWS Lamda](https://medium.com/@tjholowaychuk/dos-and-don-ts-of-aws-lambda-7dfcab7ad115)
+* [AWS Kinesis](https://aws.amazon.com/kinesis/)
+* [AWS API Gateway](https://aws.amazon.com/api-gateway/)
+* [Google Cloud Functions](https://cloud.google.com/functions/)
+* [Azure Function](https://azure.microsoft.com/en-us/services/functions/)
+* [webtask.io](https://webtask.io/)
+* [OpenLambda](http://www.open-lambda.org/)
+  - https://github.com/open-lambda/open-lambda 
+* [Auth0 Webtask](https://webtask.io/)
