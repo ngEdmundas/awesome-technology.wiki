@@ -5,5 +5,6 @@ Awesome links
   - [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
 * [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
 * [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
-* [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
+* [Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
+  - [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
