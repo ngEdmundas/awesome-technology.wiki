@@ -26,6 +26,7 @@
 * [GraphQL Relay Specification](https://facebook.github.io/relay/docs/graphql-relay-specification.html)
 * [GraphQL Dropwizard](https://github.com/shanshan4j/graphql-dropwizard)
 * [RethinkDB Example App (via GraphQL)](https://forums.meteor.com/t/rethinkdb-example-app-via-graphql/16141)
+  - [A Meteor and RethinkDB Example Using GraphQL](https://github.com/AdamBrodzinski/Meteor-RethinkDB-GraphQL)
 * [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
  - [Your First GraphQL Server](https://medium.com/@clayallsopp/your-first-graphql-server-3c766ab4f0a2)
 * Relay
