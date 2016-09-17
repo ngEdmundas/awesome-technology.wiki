@@ -5,3 +5,4 @@ Awesome links
 * [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
 * [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
 * [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
+* [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
