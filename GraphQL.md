@@ -19,7 +19,6 @@
  - https://www.youtube.com/watch?v=PHabPhgRUuU 
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
-* [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
 * [Your First GraphQL Server](https://medium.com/the-graphqlhub/your-first-graphql-server-3c766ab4f0a2)
 * [GraphQL - A Data Query Language](https://code.facebook.com/posts/1691455094417024/graphql-a-data-query-language/)
