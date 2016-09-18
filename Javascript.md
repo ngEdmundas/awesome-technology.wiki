@@ -58,6 +58,8 @@
 
 ### Angular 2, Ionic 2
 * https://angular.io/ 
+* [Awesome Angular 2](https://github.com/AngularClass/awesome-angular2)
+* [Awesome Angular](https://github.com/gianarb/awesome-angularjs)
 
 ### Aurelia
  * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/ 
