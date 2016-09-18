@@ -4,13 +4,12 @@
 
 [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
 
-[ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
-* [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
-* [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
-
-[Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
-
-[GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
+[Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
+- [ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
+  + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
+  + [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
+- [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
+- [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
 
 [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
 
