@@ -22,4 +22,5 @@
 
 [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
 
-[Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
+[Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
+* [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
