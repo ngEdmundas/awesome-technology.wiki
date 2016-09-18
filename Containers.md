@@ -24,6 +24,9 @@
 * [DockerCon 2016](https://www.youtube.com/playlist?list=PLkA60AVN3hh9gnrYwNO6zTb9U3i1Y9FMY)
 * [Exoframe](https://hackernoon.com/simplifying-docker-management-with-exoframe-9275e92c7406)
 
+### CoreOS
+* [Awesome CoreOS](https://github.com/ramitsurana/awesome-coreos)
+
 ### Kubernetes
 * [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
 * [Kubernetes Dashboard](http://github.com/kubernetes/dashboard)
