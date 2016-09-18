@@ -6,7 +6,7 @@
   - [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss)
 * [Akka.io](http://akka.io/)
   - [Akka Main in Java](https://www.lightbend.com/activator/template/akka-sample-main-java)
-* [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
+  - [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
 * [Project Reactor](http://projectreactor.io/)
 
 ### [ReactiveX](http://reactivex.io/)
