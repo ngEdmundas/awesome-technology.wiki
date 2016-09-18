@@ -1,0 +1,31 @@
+## [The Reactive Manifesto](http://www.reactivemanifesto.org/)
+* [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) by André Staltz
+* [Introduction to Reactive Programming](https://egghead.io/series/introduction-to-reactive-programming) on Egghead.io - by André Staltz
+* [Elm](http://elm-lang.org/)
+  - [The Elm Architecture](https://github.com/evancz/elm-architecture-tutorial)
+  - [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss)
+* [Akka.io](http://akka.io/)
+  - [Akka Main in Java](https://www.lightbend.com/activator/template/akka-sample-main-java)
+* [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
+* [Project Reactor](http://projectreactor.io/)
+
+### [ReactiveX](http://reactivex.io/)
+* [Intro](http://reactivex.io/intro.html)
+* [RxJS](https://github.com/Reactive-Extensions/RxJS)
+* RxJava
+  - https://github.com/ReactiveX/RxJava
+  - https://github.com/ReactiveX/RxJava/wiki
+  - https://app.pluralsight.com/library/courses/reactive-programming-java-8-rxjava
+  - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
+Cycle.js links
+ReactJS links
+Redux links
+React Native links
+GraphQL links
+
+### JavaFX
+* Building Reactive Apps on JavaFX by Tyler Coles @JavaDocMD
+  - [Part I](http://javadocmd.com/blog/reactive-javafx/)
+  - [Part II](http://javadocmd.com/blog/reactive-javafx-part-2/)
+* [Reactive programming with JavaFX](http://www.adam-bien.com/roller/abien/entry/reactive_programming_with_javafx) by Adam Bien
+* [ReactFX](https://github.com/TomasMikula/ReactFX)
