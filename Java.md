@@ -7,6 +7,7 @@
 * Java 9
   - [Proposed schedule change for JDK 9](http://mail.openjdk.java.net/pipermail/jdk9-dev/2016-September/004887.html)
 * JavaFX
+  - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
 * Nashorn, jjs
 * CompletableFuture
 * Launch external executable from Java
