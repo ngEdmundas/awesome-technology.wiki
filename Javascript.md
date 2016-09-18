@@ -96,6 +96,9 @@
 * Aurelia
   - https://app.pluralsight.com/library/courses/aurelia-fundamentals 
   - https://app.pluralsight.com/library/courses/building-applications-aurelia 
+
+### Data Visualization
+* [Awesome Javascript Data Visualization](https://github.com/0xNacho/Awesome-Javascript-Data-Visualization)
 * D3
   - https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals 
   - https://app.pluralsight.com/library/courses/geospatial-mapping-d3 
