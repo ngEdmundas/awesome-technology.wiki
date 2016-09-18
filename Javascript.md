@@ -11,6 +11,7 @@
 
 ### ES6, ES2016, TypeScript
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
+* [ES6 for Everyone!](https://es6.io/)
 * https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b#.dcijo05z3
 * https://github.com/bcoe/nyc 
 * [Exploring TypeScript](https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/)
@@ -19,6 +20,9 @@
 * [Javascript: Arrays vs Objects](http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/)
 
 ### Node.js
+* [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs) by Sindre Sorhus
+  - [node.cool](https://node.cool/)
+* [Awesome Node.js](https://github.com/vndmtrx/awesome-nodejs) by Eduardo Rolim
 * [BinaryJS](http://binaryjs.com/)
   - https://github.com/binaryjs/binaryjs 
 * docker pull node
