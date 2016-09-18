@@ -1,0 +1,97 @@
+### Javascript
+* Promises
+  - [Three Javascript performance fundamentals that make Bluebird fast](https://reaktor.com/blog/javascript-performance-fundamentals-make-bluebird-fast/)
+* Javascript training
+  - https://hackernoon.com/i-want-to-teach-you-to-build-products-using-javascript-for-free-8900dc836961 
+    + https://www.youtube.com/watch?v=vkuKW_wuFq4 
+* Free Javascript books
+  - [YDKJS - You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS)
+* [Airbnb styleguide](https://github.com/airbnb/javascript)
+
+### ES6, ES2016, TypeScript
+* https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b#.dcijo05z3
+* https://github.com/bcoe/nyc 
+* Exploring TypeScript https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/ 
+* Why You Need Types http://jaysoo.ca/2016/08/23/why-you-need-types/ 
+* ES6, var vs let http://www.jstips.co/en/keyword-var-vs-let/ 
+* Javascript: Arrays vs Objects http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/ 
+
+### Node.js
+* BinaryJS http://binaryjs.com/  https://github.com/binaryjs/binaryjs 
+* docker pull node
+* Node.js is Everywhere https://www.youtube.com/watch?v=Qkkmz5VZoMQ 
+
+### Npm, Babel, Istanbul, Nyc, WebPack, Uber Shrinkwrap, 
+* https://docs.npmjs.com/cli/shrinkwrap 
+* https://github.com/uber/npm-shrinkwrap 
+* Private npm server https://www.npmjs.com/package/sinopia 
+* CommonJS https://nodejs.org/docs/latest/api/modules.html 
+* WebPack tree shaking http://www.2ality.com/2015/12/webpack-tree-shaking.html 
+* Webpack loaders https://webpack.github.io/docs/list-of-loaders.html 
+* Babel https://github.com/babel/babel 
+
+### Tools
+* ESLint
+* Lodash, Ramda
+* Ramda http://ramdajs.com/0.19.1/index.html 
+  - https://www.sitepoint.com/functional-programming-with-ramda/ 
+* [Netflix Falcor.js](https://github.com/Netflix/falcor)
+* Jasmine, Mocha, Tape, Dirty Chai, Enzyme, Teaspoon, Ava
+  - Jasmine http://jasmine.github.io/ 
+  - Mocha https://mochajs.org/ 
+  - Tape https://github.com/substack/tape, https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4  
+  - Dirty Chai https://github.com/prodatakey/dirty-chai 
+  - Chai as Promised https://github.com/domenic/chai-as-promised 
+  - Airbnb Enzyme https://github.com/airbnb/enzyme 
+  - Teaspoon https://github.com/jquense/teaspoon 
+  - Ava https://github.com/sindresorhus/ava 
+
+### Angular 2, Ionic 2
+* https://angular.io/ 
+
+### Aurelia
+ * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/ 
+
+### Frameworks
+* [Inferno](https://github.com/trueadm/inferno/tree/dev)
+* [Vue.js](http://vuejs.org)
+* tabris.js, Fuse, NativeScript
+  - [tabris.js](http://tabrisjs.com)
+  - [Fuse](http://fusetools.com)
+  - [NativeScript](http://nativescript.org)
+* https://blogs.windows.com/msedgedev/2016/07/27/chakracore-on-linux-osx/ 
+* [Javascript Emulators](https://hackerlists.com/javascript-emulators/)
+* [Reveal.js](http://revealjs.com) [@revealjs](https://twitter.com/revealjs)
+* [D3.js](http://d3js.org)
+
+### Pluralsight courses
+* [Tagged Javascript on Pluralsight](Pluralsight courses http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new 
+)
+* ES6, ES2016, Typescript
+  - https://app.pluralsight.com/library/courses/js-next-es6 
+  - https://app.pluralsight.com/library/courses/javascript-fundamentals-es6 
+  - https://app.pluralsight.com/library/courses/javascript-es6-object-oriented-programming 
+  - https://app.pluralsight.com/library/courses/rapid-es6-training 
+  - https://app.pluralsight.com/library/courses/es6-with-typescript 
+  - https://app.pluralsight.com/library/courses/typescript 
+  - https://app.pluralsight.com/library/courses/typescript-in-depth 
+  - https://app.pluralsight.com/library/courses/typescript-practical-start 
+* Node.js
+  - https://app.pluralsight.com/library/courses/building-web-apps-nodejs 
+  - https://app.pluralsight.com/library/courses/nodejs-express-web-applications 
+* npm
+  - https://app.pluralsight.com/library/courses/npm-playbook 
+  - https://app.pluralsight.com/library/courses/npm-build-tool-introduction 
+* Angular, Ionic Framework
+  - https://app.pluralsight.com/library/courses/building-mobile-apps-ionic-framework-angularjs 
+  - https://app.pluralsight.com/library/courses/angular-typescript 
+  - https://app.pluralsight.com/library/courses/play-by-play-angular-typescript-john-papa-christopher-martin 
+  - https://app.pluralsight.com/library/courses/using-typescript-large-angularjs-apps 
+* Tools
+  - https://app.pluralsight.com/library/courses/play-by-play-react-babel-webpack-falcor-brian-holt
+* Aurelia
+  - https://app.pluralsight.com/library/courses/aurelia-fundamentals 
+  - https://app.pluralsight.com/library/courses/building-applications-aurelia 
+* D3
+  - https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals 
+  - https://app.pluralsight.com/library/courses/geospatial-mapping-d3 
