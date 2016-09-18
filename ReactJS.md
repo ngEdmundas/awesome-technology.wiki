@@ -1,5 +1,6 @@
 * [ReactJS](https://facebook.github.io/react/)
 * [Awesome React](https://github.com/enaqx/awesome-react)
+* [@ReactJS_News](https://twitter.com/ReactJS_News)
 * [React Fiber Architecture](https://github.com/acdlite/react-fiber-architecture)
 * [React FAQ](https://github.com/timarney/react-faq)
 * [Exponent](https://exponentjs.com/)
