@@ -10,6 +10,7 @@
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
 
 ### ES6, ES2016, TypeScript
+* [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
 * https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b#.dcijo05z3
 * https://github.com/bcoe/nyc 
 * Exploring TypeScript https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/ 
