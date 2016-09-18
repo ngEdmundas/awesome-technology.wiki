@@ -1,0 +1,42 @@
+### Pluralsight courses
+* UX
+  - https://app.pluralsight.com/library/courses/ux-design-enterprise-making-sense 
+  - https://app.pluralsight.com/library/courses/hacking-user-experience 
+  - https://app.pluralsight.com/library/courses/ux-usability-testing-approaches-2437 
+  - https://app.pluralsight.com/library/courses/lean-front-end-engineering 
+* CSS
+  - https://app.pluralsight.com/library/courses/html5css3-upgrade 
+  - https://app.pluralsight.com/library/courses/introduction-html5-css3 
+  - https://app.pluralsight.com/library/courses/css3-from-scratch 
+  - https://app.pluralsight.com/library/courses/css3
+  - https://app.pluralsight.com/library/courses/css3-in-depth 
+  - https://app.pluralsight.com/library/courses/elegant-navigation-css3-transitions-1975 
+  - https://app.pluralsight.com/library/courses/css-animation-with-transition-and-transform 
+* FlexBox
+  - https://app.pluralsight.com/library/courses/css-flexbox-fundamentals-2319 
+  - https://app.pluralsight.com/library/courses/modern-web-layout-flexbox-css-grid 
+
+### Web Design
+* Polymer
+* Material Design, Angular Material
+  - [Materialize](http://materializecss.com/)
+* CSS
+  - https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
+  - http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176 
+* Flexbox
+  - [Flexbox Grid](http://flexboxgrid.com/)
+  - [Grd](https://1000ch.github.io/grd/)
+  - [Bulma](http://bulma.io/)
+  - [Flexbox Patterns](http://www.flexboxpatterns.com/home)
+  - [Flexbox Editor](http://briandiehr.com/#/layout-editor)
+  - [Playground](http://codepen.io/enxaneta/details/adLPwv)
+* Cards
+  - http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/ 
+* http://www.creativebloq.com/features/7-new-browser-based-tools-for-designers 
+* [OpenType](https://www.microsoft.com/typography/otspec/)
+  - [Introducing OpenType Variable Fonts](https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369)
+  - [Variable fonts, a new kind of font for flexible design](http://blog.typekit.com/2016/09/14/variable-fonts-a-new-kind-of-font-for-flexible-design/)
+* The Pursuit of Great Design
+  - [Design Principles](https://uxdesign.cc/the-pursuit-of-great-design-1-2-design-principles-5523616afee3)
+  - [Designing](https://medium.com/@max_yogoro/the-pursuit-of-great-design-2-2-designing-c090ef1413aa)
+* [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
