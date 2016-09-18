@@ -11,7 +11,8 @@
 - [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
 - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
 
-[Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
+[Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript)
+* [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
 
 [Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
 * [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
