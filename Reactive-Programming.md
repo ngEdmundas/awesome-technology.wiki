@@ -26,11 +26,6 @@
   - https://github.com/ReactiveX/RxJava/wiki
   - https://app.pluralsight.com/library/courses/reactive-programming-java-8-rxjava
   - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
-Cycle.js links
-ReactJS links
-Redux links
-React Native links
-GraphQL links
 
 ### JavaFX
 * Building Reactive Apps on JavaFX by Tyler Coles @JavaDocMD
