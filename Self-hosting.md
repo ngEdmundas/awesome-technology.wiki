@@ -1,0 +1,1 @@
+### [Awesome Selfhosted](https://github.com/Kickball/awesome-selfhosted)
