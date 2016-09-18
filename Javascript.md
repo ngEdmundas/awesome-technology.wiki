@@ -69,8 +69,7 @@
 * [D3.js](http://d3js.org)
 
 ### Pluralsight courses
-* [Tagged Javascript on Pluralsight](Pluralsight courses http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new 
-)
+* [Tagged 'javascript' on Pluralsight](http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new)
 * ES6, ES2016, Typescript
   - https://app.pluralsight.com/library/courses/js-next-es6 
   - https://app.pluralsight.com/library/courses/javascript-fundamentals-es6 
