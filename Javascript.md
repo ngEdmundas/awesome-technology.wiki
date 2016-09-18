@@ -28,7 +28,8 @@
 * docker pull node
 * [Node.js is Everywhere](https://www.youtube.com/watch?v=Qkkmz5VZoMQ)
 
-### Package Managers 
+### Package Managers
+* [Awesome WebPack](https://github.com/d3viant0ne/awesome-webpack)
 * [Uber Shrinkwrap](https://docs.npmjs.com/cli/shrinkwrap)
   - [on GitHub](https://github.com/uber/npm-shrinkwrap)
 * [Private npm server](https://www.npmjs.com/package/sinopia)
