@@ -6,6 +6,7 @@
   - https://app.pluralsight.com/library/courses/java-8-data-processing-streams-collectors-optionals 
 * Java 9
   - [Proposed schedule change for JDK 9](http://mail.openjdk.java.net/pipermail/jdk9-dev/2016-September/004887.html)
+  - [The Ultimate Guide to Java 9](https://www.sitepoint.com/ultimate-guide-to-java-9/)
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
 * Nashorn, jjs
