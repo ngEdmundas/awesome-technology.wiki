@@ -23,6 +23,8 @@
 
 [Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
 
+[Microservices](https://github.com/ngEdmundas/awesome-technology/wiki/Microservices)
+
 [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
 
 [Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
