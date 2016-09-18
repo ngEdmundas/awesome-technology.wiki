@@ -13,24 +13,25 @@
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
 * https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b#.dcijo05z3
 * https://github.com/bcoe/nyc 
-* Exploring TypeScript https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/ 
-* Why You Need Types http://jaysoo.ca/2016/08/23/why-you-need-types/ 
-* ES6, var vs let http://www.jstips.co/en/keyword-var-vs-let/ 
-* Javascript: Arrays vs Objects http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/ 
+* [Exploring TypeScript](https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/)
+* [Why You Need Types](http://jaysoo.ca/2016/08/23/why-you-need-types/)
+* [ES6, var vs let](http://www.jstips.co/en/keyword-var-vs-let/)
+* [Javascript: Arrays vs Objects](http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/)
 
 ### Node.js
-* BinaryJS http://binaryjs.com/  https://github.com/binaryjs/binaryjs 
+* [BinaryJS](http://binaryjs.com/)
+  - https://github.com/binaryjs/binaryjs 
 * docker pull node
-* Node.js is Everywhere https://www.youtube.com/watch?v=Qkkmz5VZoMQ 
+* [Node.js is Everywhere](https://www.youtube.com/watch?v=Qkkmz5VZoMQ)
 
-### Npm, Babel, Istanbul, Nyc, WebPack, Uber Shrinkwrap, 
-* https://docs.npmjs.com/cli/shrinkwrap 
-* https://github.com/uber/npm-shrinkwrap 
-* Private npm server https://www.npmjs.com/package/sinopia 
-* CommonJS https://nodejs.org/docs/latest/api/modules.html 
-* WebPack tree shaking http://www.2ality.com/2015/12/webpack-tree-shaking.html 
-* Webpack loaders https://webpack.github.io/docs/list-of-loaders.html 
-* Babel https://github.com/babel/babel 
+### Package Managers 
+* [Uber Shrinkwrap](https://docs.npmjs.com/cli/shrinkwrap)
+  - [on GitHub](https://github.com/uber/npm-shrinkwrap)
+* [Private npm server](https://www.npmjs.com/package/sinopia)
+* [CommonJS](https://nodejs.org/docs/latest/api/modules.html)
+* [WebPack tree shaking](http://www.2ality.com/2015/12/webpack-tree-shaking.html)
+* [Webpack loaders](https://webpack.github.io/docs/list-of-loaders.html)
+* [Babel](https://github.com/babel/babel)
 
 ### Tools
 * ESLint
@@ -38,15 +39,16 @@
 * Ramda http://ramdajs.com/0.19.1/index.html 
   - https://www.sitepoint.com/functional-programming-with-ramda/ 
 * [Netflix Falcor.js](https://github.com/Netflix/falcor)
-* Jasmine, Mocha, Tape, Dirty Chai, Enzyme, Teaspoon, Ava
-  - Jasmine http://jasmine.github.io/ 
-  - Mocha https://mochajs.org/ 
-  - Tape https://github.com/substack/tape, https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4  
-  - Dirty Chai https://github.com/prodatakey/dirty-chai 
-  - Chai as Promised https://github.com/domenic/chai-as-promised 
-  - Airbnb Enzyme https://github.com/airbnb/enzyme 
-  - Teaspoon https://github.com/jquense/teaspoon 
-  - Ava https://github.com/sindresorhus/ava 
+* Testing tools
+  - [Jasmine](http://jasmine.github.io/)
+  - [Mocha](https://mochajs.org/)
+  - [Tape](https://github.com/substack/tape)
+    + https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4  
+  - [Dirty Chai](https://github.com/prodatakey/dirty-chai)
+  - [Chai as Promised](https://github.com/domenic/chai-as-promised)
+  - [Airbnb Enzyme](https://github.com/airbnb/enzyme)
+  - [Teaspoon](https://github.com/jquense/teaspoon)
+  - [Ava](https://github.com/sindresorhus/ava)
 
 ### [Meteor links](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
 
@@ -63,7 +65,7 @@
   - [tabris.js](http://tabrisjs.com)
   - [Fuse](http://fusetools.com)
   - [NativeScript](http://nativescript.org)
-* https://blogs.windows.com/msedgedev/2016/07/27/chakracore-on-linux-osx/ 
+* [Bringing Microsoft ChakraCore to Linux and OS X](https://blogs.windows.com/msedgedev/2016/07/27/chakracore-on-linux-osx/)
 * [Javascript Emulators](https://hackerlists.com/javascript-emulators/)
 * [Reveal.js](http://revealjs.com) [@revealjs](https://twitter.com/revealjs)
 * [D3.js](http://d3js.org)
