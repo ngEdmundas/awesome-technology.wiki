@@ -1,5 +1,6 @@
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
 * Polymer
+  - [Polymer 2.0 Preview](https://www.polymer-project.org/1.0/blog/2016-09-09-polymer-2.0)
 * Material Design, Angular Material
   - [Materialize](http://materializecss.com/)
 * CSS
