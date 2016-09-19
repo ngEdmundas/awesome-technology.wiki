@@ -26,6 +26,7 @@
   - [Wiki](https://github.com/ReactiveX/RxJava/wiki)
   - https://app.pluralsight.com/library/courses/reactive-programming-java-8-rxjava
   - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
+  - [Reactive Programming with RxAndroid](http://www.androidauthority.com/reactive-programming-with-rxandroid-711104/)
 
 ### JavaFX
 * Building Reactive Apps on JavaFX by Tyler Coles @JavaDocMD
