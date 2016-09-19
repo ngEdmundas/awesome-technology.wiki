@@ -17,6 +17,7 @@
   - https://app.pluralsight.com/library/courses/modern-web-layout-flexbox-css-grid 
 
 ### Web Design
+* [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
 * Polymer
 * Material Design, Angular Material
   - [Materialize](http://materializecss.com/)
