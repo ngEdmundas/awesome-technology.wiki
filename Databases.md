@@ -4,6 +4,7 @@
   - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
 * [Firebase](http://firebase.com)
   - [Firebase alternatives](https://github.com/este/este/issues/916)
+  - [Reasons not to Use Firebase](https://crisp.im/blog/why-you-should-never-use-firebase-realtime-database/)
 * ArangoDB - document, graph, key/value NoSQL DB
   - [AQL - SQL-like query language](https://docs.arangodb.com/3.0/AQL/index.html)
   - [Foxx - JS framework](https://www.arangodb.com/why-arangodb/foxx/) - write microservices in ArangoDB, powered by V8
