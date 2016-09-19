@@ -14,4 +14,6 @@
   - [Chain core](http://chain.com/core/)
   - [Chain sandbox](http://chain.com/sandbox/)
   - [Chain Open Standard](http://chain.com/os/)
+* Linq
+  - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
