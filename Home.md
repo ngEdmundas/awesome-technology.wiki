@@ -14,6 +14,7 @@
 - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
 
 [Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript)
+* [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
 * [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
 
 [Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
