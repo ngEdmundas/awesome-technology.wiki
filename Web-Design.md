@@ -1,22 +1,3 @@
-### Pluralsight courses
-* UX
-  - https://app.pluralsight.com/library/courses/ux-design-enterprise-making-sense 
-  - https://app.pluralsight.com/library/courses/hacking-user-experience 
-  - https://app.pluralsight.com/library/courses/ux-usability-testing-approaches-2437 
-  - https://app.pluralsight.com/library/courses/lean-front-end-engineering 
-* CSS
-  - https://app.pluralsight.com/library/courses/html5css3-upgrade 
-  - https://app.pluralsight.com/library/courses/introduction-html5-css3 
-  - https://app.pluralsight.com/library/courses/css3-from-scratch 
-  - https://app.pluralsight.com/library/courses/css3
-  - https://app.pluralsight.com/library/courses/css3-in-depth 
-  - https://app.pluralsight.com/library/courses/elegant-navigation-css3-transitions-1975 
-  - https://app.pluralsight.com/library/courses/css-animation-with-transition-and-transform 
-* FlexBox
-  - https://app.pluralsight.com/library/courses/css-flexbox-fundamentals-2319 
-  - https://app.pluralsight.com/library/courses/modern-web-layout-flexbox-css-grid 
-
-### Web Design
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
 * Polymer
 * Material Design, Angular Material
@@ -42,3 +23,21 @@
   - [Design Principles](https://uxdesign.cc/the-pursuit-of-great-design-1-2-design-principles-5523616afee3)
   - [Designing](https://medium.com/@max_yogoro/the-pursuit-of-great-design-2-2-designing-c090ef1413aa)
 * [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
+
+### Pluralsight courses on UX and Web Design
+* UX
+  - https://app.pluralsight.com/library/courses/ux-design-enterprise-making-sense 
+  - https://app.pluralsight.com/library/courses/hacking-user-experience 
+  - https://app.pluralsight.com/library/courses/ux-usability-testing-approaches-2437 
+  - https://app.pluralsight.com/library/courses/lean-front-end-engineering 
+* CSS
+  - https://app.pluralsight.com/library/courses/html5css3-upgrade 
+  - https://app.pluralsight.com/library/courses/introduction-html5-css3 
+  - https://app.pluralsight.com/library/courses/css3-from-scratch 
+  - https://app.pluralsight.com/library/courses/css3
+  - https://app.pluralsight.com/library/courses/css3-in-depth 
+  - https://app.pluralsight.com/library/courses/elegant-navigation-css3-transitions-1975 
+  - https://app.pluralsight.com/library/courses/css-animation-with-transition-and-transform 
+* FlexBox
+  - https://app.pluralsight.com/library/courses/css-flexbox-fundamentals-2319 
+  - https://app.pluralsight.com/library/courses/modern-web-layout-flexbox-css-grid 
