@@ -1,4 +1,5 @@
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
+* [Web Components](http://webcomponents.org/)
 * [Polymer](https://www.polymer-project.org)
   - [on GitHub](https://github.com/Polymer/polymer)
   - [Polymer 2.0 Preview](https://www.polymer-project.org/1.0/blog/2016-09-09-polymer-2.0)
