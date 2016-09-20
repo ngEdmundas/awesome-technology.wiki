@@ -1,4 +1,4 @@
-[Redux](http://redux.js.org/index.html)
+[Redux](http://redux.js.org/)
 * [React-redux](https://github.com/reactjs/react-redux)
 * [Awesome Redux](https://github.com/brillout/awesome-redux)
 * [Redux like Dan Abramov](https://medium.com/@hackupstate/redux-like-dan-abramov-7f4184979219)
@@ -7,3 +7,4 @@
 * [Jumpsuit - A minimal React/Redux framework](https://medium.com/@tannerlinsley/jumpsuit-react-redux-made-simple-e3186ba1b077)
 * [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux) on EggHead
 * [Building Applications with React and Redux in ES6](https://app.pluralsight.com/library/courses/react-redux-react-router-es6) on Pluralsight
+* [You might not neeed Redux](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
