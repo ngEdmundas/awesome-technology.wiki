@@ -22,6 +22,7 @@
 * [Intro](http://reactivex.io/intro.html)
 * [RxJS](https://github.com/Reactive-Extensions/RxJS)
 * [RxJava](https://github.com/ReactiveX/RxJava)
+  - [RxJava2: An Early Preview](https://medium.com/@theMikhail/rxjava2-an-early-preview-5b05de46b07)
   - [Awesome RxJava](https://github.com/lzyzsd/Awesome-RxJava)
   - [Wiki](https://github.com/ReactiveX/RxJava/wiki)
   - https://app.pluralsight.com/library/courses/reactive-programming-java-8-rxjava
