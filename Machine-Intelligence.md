@@ -38,6 +38,7 @@
   + [Deep Learning with Keras](https://github.com/leriomaggio/deep-learning-keras-euroscipy2016)
 * [Comma.io](https://github.com/commaai/research)
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
+* [api.ai](https://api.ai/) - Conversational UX Platform
 
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
