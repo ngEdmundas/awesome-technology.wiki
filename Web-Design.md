@@ -1,4 +1,5 @@
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
+* [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
 * [Web Components](http://webcomponents.org/)
 * [Polymer](https://www.polymer-project.org)
   - [on GitHub](https://github.com/Polymer/polymer)
