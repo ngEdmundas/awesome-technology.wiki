@@ -54,4 +54,18 @@
   + [Part 5: Language Translation with Deep Learning and the Magic of Sequences](https://medium.com/@ageitgey/machine-learning-is-fun-part-5-language-translation-with-deep-learning-and-the-magic-of-sequences-2ace0acca0aa)
 * [7 Free Machine Learning Courses](http://www.datasciencecentral.com/profiles/blogs/7-free-machine-learning-courses)
 * [Machine Learning in a Year](https://medium.com/learning-new-stuff/machine-learning-in-a-year-cdb0b0ebd29c)
+* [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-01a.pdf) (1998) by Yann LeCun et al
+* [9 Key Deep Learning Papers, Explained](http://www.kdnuggets.com/2016/09/9-key-deep-learning-papers-explained.html)
+  1. [AlexNet](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) - 2012
+  2. [ZF Net](http://arxiv.org/pdf/1311.2901v3.pdf) - 2013
+  3. [VGG Net](http://arxiv.org/pdf/1409.1556v6.pdf) - 2014
+  4. [GoogLeNet](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Szegedy_Going_Deeper_With_2015_CVPR_paper.pdf) - 2015
+  5. [Microsoft ResNet](https://arxiv.org/pdf/1512.03385v1.pdf) - 2015
+  6. Region Based CNNs
+    + [R-CNN](https://arxiv.org/pdf/1311.2524v5.pdf) - 2013
+    + [Fast R-CNN](https://arxiv.org/pdf/1504.08083.pdf) - 2015
+    + [Faster R-CNN](http://arxiv.org/pdf/1506.01497v3.pdf) - 2015
+  7. [Generative Adversarial Networks](https://arxiv.org/pdf/1406.2661v1.pdf) - 2014
+  8. [Generating Image Descriptions](https://arxiv.org/pdf/1412.2306v2.pdf) - 2014
+  9. [Spatial Transformer Networks](https://arxiv.org/pdf/1506.02025.pdf) - 2015
 * docker pull floydhub/dl-docker - contains TensorFlow, Caffe, Theano, Lasagne, Torch, iPython/Jupyter, Nmpy, SciPy, Pandas, Scikit Learn, Matplotlib, CUDA, cuDNN, Ubuntu 14.01
