@@ -2,6 +2,7 @@
 
 ### Docker
 * [Awesome Docker](https://github.com/veggiemonk/awesome-docker)
+* [It's the Future](https://circleci.com/blog/its-the-future/)
 * Official Docker images
   - https://hub.docker.com/_/rethinkdb/ 
   - https://hub.docker.com/_/arangodb/ 
