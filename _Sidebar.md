@@ -19,3 +19,4 @@
 * [Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
   - [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
 * [Web Design](https://github.com/ngEdmundas/awesome-technology/wiki/Web-Design)
+* [XML](https://github.com/ngEdmundas/awesome-technology/wiki/XML)
