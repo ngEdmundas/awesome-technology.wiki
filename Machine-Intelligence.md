@@ -8,7 +8,8 @@
   - https://gym.openai.com/docs 
   - https://github.com/openai/gym 
   - https://en.wikipedia.org/wiki/OpenAI 
-* [How to write with AI](https://medium.com/deep-writing/how-to-write-with-artificial-intelligence-45747ed073c) 
+* [How to write with AI](https://medium.com/deep-writing/how-to-write-with-artificial-intelligence-45747ed073c)
+* [Human in A.I. Loop](https://sanealytics.com/2016/09/09/human-in-a-i-loop/)
 
 ### NN
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
