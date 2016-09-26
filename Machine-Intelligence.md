@@ -1,4 +1,4 @@
-[What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0)
+[What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
 
 ### AI
 * [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
