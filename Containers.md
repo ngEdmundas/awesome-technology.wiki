@@ -11,6 +11,7 @@
 * [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
 * [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
 * [How to Build a Local Development Environment Using Docker](http://www.masterzendframework.com/docker-development-environment/)
+* [Docker/Microsoft Partnership](https://blog.docker.com/2016/09/docker-microsoft-partnership/)
 * Pluralsight Courses
   - https://app.pluralsight.com/library/courses/docker-getting-started 
   - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
