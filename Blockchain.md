@@ -5,7 +5,8 @@
   - https://github.com/Blockchain-DC/awesome-blockchain
 * Bitcoin
   - [Awesome Bitcoin]()
-  - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology 
+  - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
+  - [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
 * Ethereum
   * [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
 * [Hyperledger](http://www.coindesk.com/hyperledger-technical-steering-committee/)
