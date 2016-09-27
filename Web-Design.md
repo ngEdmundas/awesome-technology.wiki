@@ -29,6 +29,8 @@
   - [Design Principles](https://uxdesign.cc/the-pursuit-of-great-design-1-2-design-principles-5523616afee3)
   - [Designing](https://medium.com/@max_yogoro/the-pursuit-of-great-design-2-2-designing-c090ef1413aa)
 * [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
+* Conversational Interfaces
+  - [What Would Alexa Do?](https://www.linkedin.com/pulse/what-would-alexa-do-tim-o-reilly) by Tim O'Reilly
 
 ### Pluralsight courses on UX and Web Design
 * UX
