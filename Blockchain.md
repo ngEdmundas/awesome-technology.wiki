@@ -6,6 +6,7 @@
 * Bitcoin
   - [Awesome Bitcoin]()
   - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
+  - [/r/Bitcoin](https://www.reddit.com/r/Bitcoin/) on Reddit
   - [BCoin](http://bcoin.io/)
     + [on GitHub](https://github.com/bcoin-org/bcoin)
     + [Docs](http://bcoin.io/docs/index.html)
