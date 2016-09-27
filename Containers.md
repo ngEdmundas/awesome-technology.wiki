@@ -12,6 +12,7 @@
 * [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
 * [How to Build a Local Development Environment Using Docker](http://www.masterzendframework.com/docker-development-environment/)
 * [Docker/Microsoft Partnership](https://blog.docker.com/2016/09/docker-microsoft-partnership/)
+  - [Introducing Docker For Windows Server 2016](https://blog.docker.com/2016/09/dockerforws2016/)
 * [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
 * Pluralsight Courses
   - https://app.pluralsight.com/library/courses/docker-getting-started 
