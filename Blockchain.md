@@ -6,7 +6,8 @@
 * Bitcoin
   - [Awesome Bitcoin]()
   - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
-  - [BCoin](https://github.com/bcoin-org/bcoin)
+  - [BCoin](http://bcoin.io/)
+    + [on GitHub](https://github.com/bcoin-org/bcoin)
     + [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
 * Ethereum
   * [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
