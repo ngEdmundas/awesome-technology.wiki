@@ -1,4 +1,5 @@
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
+* [The Complete List of User Experience (UX) Resources & Tools](https://medium.freecodecamp.com/the-complete-list-of-user-experience-ux-resources-tools-7af32aa129f6#.dvl3uuryo)
 * [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
 * [Web Components](http://webcomponents.org/)
 * [Polymer](https://www.polymer-project.org)
