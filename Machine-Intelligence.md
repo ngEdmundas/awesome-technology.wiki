@@ -51,7 +51,13 @@
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
-* [Google Cloud Machine Learning Platform](https://cloud.google.com/products/machine-learning/)
+* [Google Mainstream Machine Learning](https://cloud.google.com/products/machine-learning/)
+  - [Google Cloud Machine Learning Platform](https://cloud.google.com/ml/)
+  - [Vision API](https://cloud.google.com/vision/)
+  - [Speech API](https://cloud.google.com/speech/)
+  - [Natural Language API](https://cloud.google.com/natural-language/)
+  - [Translate API](https://cloud.google.com/translate/)
+  - [Google Cloud Platform 60 day free trial $300 credit](https://console.cloud.google.com/freetrial)
 * Machine Learning is Fun!
   + [Part 1: The World’s Easiest Introduction to Machine Learning](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
   + [Part 2: Using Machine Learning to generate Super Mario Maker levels](https://medium.com/@ageitgey/machine-learning-is-fun-part-2-a26a10b68df3)
