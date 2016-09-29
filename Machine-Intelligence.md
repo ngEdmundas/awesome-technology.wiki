@@ -13,6 +13,7 @@
   - https://github.com/openai/gym 
   - https://en.wikipedia.org/wiki/OpenAI
 * [Microsoft AI and Research Group](http://news.microsoft.com/2016/09/29/microsoft-expands-artificial-intelligence-ai-efforts-with-creation-of-new-microsoft-ai-and-research-group)
+  - [Democratizing AI](http://news.microsoft.com/features/democratizing-ai/)
 * [How to write with AI](https://medium.com/deep-writing/how-to-write-with-artificial-intelligence-45747ed073c)
 * [Human in A.I. Loop](https://sanealytics.com/2016/09/09/human-in-a-i-loop/)
 
