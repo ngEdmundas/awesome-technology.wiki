@@ -12,7 +12,8 @@
     + [Docs](http://bcoin.io/docs/index.html)
     + [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
 * Ethereum
-  * [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
+  - [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
+  - [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
 * [Hyperledger](http://www.coindesk.com/hyperledger-technical-steering-committee/)
   - http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/ 
 * [Chain](http://chain.com/)
