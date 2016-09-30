@@ -8,4 +8,5 @@
 * [Node.js is Everywhere](https://www.youtube.com/watch?v=Qkkmz5VZoMQ)
 * [The Progress of Node.js a Year Post Node.js and io.js Merge and Where the Technology is Going](https://medium.com/@nodejs/the-progress-of-node-js-a-year-post-node-js-and-io-js-merge-and-where-the-technology-is-going-f168ce9ec8ee#.zdrvjzu85)
 * [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
+* [Why I started developing in nodejs again?](http://jjude.com/why-nodejs-again/)
 
