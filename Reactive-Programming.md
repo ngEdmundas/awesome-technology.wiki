@@ -17,6 +17,7 @@
   - [Akka Main in Java](https://www.lightbend.com/activator/template/akka-sample-main-java)
   - [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
 * [Project Reactor](http://projectreactor.io/)
+  - [Ready your Java 8 Reactive apps now, Reactor 3.0 GA is out !](https://spring.io/blog/2016/09/27/ready-your-java-8-reactive-apps-now-reactor-3-0-ga-is-out)
 
 ### [ReactiveX](http://reactivex.io/)
 * [Intro](http://reactivex.io/intro.html)
