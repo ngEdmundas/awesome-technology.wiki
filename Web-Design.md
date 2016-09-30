@@ -2,6 +2,7 @@
 * [The Complete List of User Experience (UX) Resources & Tools](https://medium.freecodecamp.com/the-complete-list-of-user-experience-ux-resources-tools-7af32aa129f6#.dvl3uuryo)
 * [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
 * [Web Components](http://webcomponents.org/)
+* [Welcome to HTML 5.2](http://developer.telerik.com/featured/welcome-to-html-5-2/)
 * [Polymer](https://www.polymer-project.org)
   - [on GitHub](https://github.com/Polymer/polymer)
   - [Polymer 2.0 Preview](https://www.polymer-project.org/1.0/blog/2016-09-09-polymer-2.0)
