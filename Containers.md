@@ -37,6 +37,7 @@
   - http://blog.kubernetes.io/2016/07/dashboard-web-interface-for-kubernetes.html 
 * [Take the Kubernetes API for a Spin](http://thenewstack.io/taking-kubernetes-api-spin/)
 * [Kubernetes 1.4](http://blog.kubernetes.io/2016/09/kubernetes-1.4-making-it-easy-to-run-on-kuberentes-anywhere.html)
+* [How we made Kubernetes insanely easy to install](http://blog.kubernetes.io/2016/09/how-we-made-kubernetes-easy-to-install.html)
 
 ### [Red Hat Project Atomic](http://www.projectatomic.io/)
 * [on GitHub](https://github.com/projectatomic/)
