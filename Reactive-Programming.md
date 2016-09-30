@@ -10,6 +10,7 @@
 ### Reactive Programming
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) by André Staltz
 * [Introduction to Reactive Programming](https://egghead.io/series/introduction-to-reactive-programming) on Egghead.io - by André Staltz
+* [Reactive Streams](https://github.com/reactive-streams/reactive-streams-jvm)
 * [Elm](http://elm-lang.org/)
   - [The Elm Architecture](https://github.com/evancz/elm-architecture-tutorial)
   - [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss)
