@@ -21,6 +21,8 @@
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
 * https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
 * [Convolutions with OpenCV and Python](http://www.pyimagesearch.com/2016/07/25/convolutions-with-opencv-and-python/)
+* [A Neural Network for Machine Translation, at Production Scale](https://research.googleblog.com/2016/09/a-neural-network-for-machine.html)
+  - [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
 
 ### Software
 * [IBM Watson](http://www.ibm.com/watson/)
@@ -83,6 +85,3 @@
   8. [Generating Image Descriptions](https://arxiv.org/pdf/1412.2306v2.pdf) - 2014
   9. [Spatial Transformer Networks](https://arxiv.org/pdf/1506.02025.pdf) - 2015
 * docker pull floydhub/dl-docker - contains TensorFlow, Caffe, Theano, Lasagne, Torch, iPython/Jupyter, Nmpy, SciPy, Pandas, Scikit Learn, Matplotlib, CUDA, cuDNN, Ubuntu 14.01
-
-### Machine Translation
-* [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
