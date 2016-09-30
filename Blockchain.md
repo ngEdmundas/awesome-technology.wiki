@@ -14,6 +14,7 @@
 * Ethereum
   - [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
   - [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
+  - [Can This 22-year-old Coder Out-Bitcoin Bitcoin?](http://fortune.com/ethereum-blockchain-vitalik-buterin/)
 * [Hyperledger](http://www.coindesk.com/hyperledger-technical-steering-committee/)
   - http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/ 
 * [Chain](http://chain.com/)
