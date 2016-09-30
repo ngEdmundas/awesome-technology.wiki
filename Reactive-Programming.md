@@ -21,6 +21,7 @@
 ### [ReactiveX](http://reactivex.io/)
 * [Intro](http://reactivex.io/intro.html)
 * [RxJS](https://github.com/Reactive-Extensions/RxJS)
+  - [Understanding Reactive Programming and RxJS](https://auth0.com/blog/understanding-reactive-programming-and-rxjs)
 * [RxJava](https://github.com/ReactiveX/RxJava)
   - [RxJava2: An Early Preview](https://medium.com/@theMikhail/rxjava2-an-early-preview-5b05de46b07)
     + [JavaDoc](http://reactivex.io/RxJava/2.x/javadoc/)
