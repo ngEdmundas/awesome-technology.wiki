@@ -83,3 +83,6 @@
   8. [Generating Image Descriptions](https://arxiv.org/pdf/1412.2306v2.pdf) - 2014
   9. [Spatial Transformer Networks](https://arxiv.org/pdf/1506.02025.pdf) - 2015
 * docker pull floydhub/dl-docker - contains TensorFlow, Caffe, Theano, Lasagne, Torch, iPython/Jupyter, Nmpy, SciPy, Pandas, Scikit Learn, Matplotlib, CUDA, cuDNN, Ubuntu 14.01
+
+### Machine Translation
+* [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
