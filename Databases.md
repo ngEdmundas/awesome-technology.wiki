@@ -15,7 +15,8 @@
   - [InfluxCloud](https://cloud.influxdata.com/)
 * [Dragon - A Distributed Graph Query Engine](https://code.facebook.com/posts/1737605303120405/dragon-a-distributed-graph-query-engine/)
 * [Hot Databases 2016](https://elixirforum.com/t/hot-databases-2016/311/25)
-* PostgreSQL
+* [PostgreSQL](https://www.postgresql.org/)
+  - [PostgreSQL 9.6 Released!](https://www.postgresql.org/about/news/1703/) 2016-09-29
 * MySQL, MariaDB, Percona
   - [MariaDB](https://mariadb.org/)
 * [ScyllaDB](http://www.scylladb.com/)
