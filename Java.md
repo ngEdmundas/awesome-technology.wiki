@@ -9,6 +9,14 @@
   - [The Ultimate Guide to Java 9](https://www.sitepoint.com/ultimate-guide-to-java-9/)
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
+* [MigLayout](http://www.miglayout.com/)
+  - [on GitHub](https://github.com/mikaelgrev/miglayout)
+  - [MigLayout Cheatsheet](http://www.miglayout.com/cheatsheet.html)
+  - [MigLayout Quick Start PDF](http://www.miglayout.com/QuickStart.pdf)
+  - [MigLayout Comes To JavaFX](http://learnjavafx.typepad.com/weblog/2009/02/miglayout-comes-to-javafx.html) 2009-02-02
+  - [Griffon Miglayout Plugin](http://griffon-plugins.github.io/griffon-miglayout-plugin/)
+  - [MigLayout on StackOverflow](http://www.we-edit.de/stackoverflow/miglayout.html)
+  - [JavaFX Native Themes Demo with MigLayout](https://searchcode.com/codesearch/view/39690277/)
 * Nashorn, jjs
 * CompletableFuture
 * Launch external executable from Java
