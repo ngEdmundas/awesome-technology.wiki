@@ -35,7 +35,7 @@
   - [What Would Alexa Do?](https://www.linkedin.com/pulse/what-would-alexa-do-tim-o-reilly) by Tim O'Reilly
 * Icons
   - [Tips for Using Icons in Your App](https://uxplanet.org/tips-for-using-icons-in-your-app-541a6728e7d4#.rx40tkujs)
- * [Visual and Motion Design Work of Ben Mingo](http://abduzeedo.com/visual-and-motion-design-work-ben-mingo)
+* [Visual and Motion Design Work of Ben Mingo](http://abduzeedo.com/visual-and-motion-design-work-ben-mingo)
 
 ### Pluralsight courses on UX and Web Design
 * UX
