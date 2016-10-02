@@ -71,6 +71,7 @@
 * [Reveal.js](http://revealjs.com) [@revealjs](https://twitter.com/revealjs)
 * [D3.js](http://d3js.org)
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
+  - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
 ### Pluralsight courses
 * [Tagged 'javascript' on Pluralsight](http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new)
