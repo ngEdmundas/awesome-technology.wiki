@@ -14,6 +14,7 @@
 * [Elm](http://elm-lang.org/)
   - [The Elm Architecture](https://github.com/evancz/elm-architecture-tutorial)
   - [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss)
+  - [Why Elm is Going to Change the World](https://hackernoon.com/why-elm-is-going-to-change-the-world-f5a6c693b2ca)
 * [Akka.io](http://akka.io/)
   - [Akka Main in Java](https://www.lightbend.com/activator/template/akka-sample-main-java)
   - [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
