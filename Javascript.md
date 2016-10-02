@@ -31,6 +31,7 @@
   - [on GitHub](https://github.com/webpack/webpack)
   - [WebPack Dev Middleware](https://github.com/webpack/webpack-dev-middleware)
   - [WebPack Dev Server](https://github.com/webpack/webpack-dev-server)
+    + [What’s new in webpack dev server 2.0](https://medium.com/webpack/whats-new-in-webpack-dev-server-2-0-a66848c3679)
   - [WebPack tree shaking](http://www.2ality.com/2015/12/webpack-tree-shaking.html)
   - [WebPack loaders](https://webpack.github.io/docs/list-of-loaders.html)
 * [Babel](https://github.com/babel/babel)
