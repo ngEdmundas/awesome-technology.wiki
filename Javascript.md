@@ -70,6 +70,7 @@
 * [Javascript Emulators](https://hackerlists.com/javascript-emulators/)
 * [Reveal.js](http://revealjs.com) [@revealjs](https://twitter.com/revealjs)
 * [D3.js](http://d3js.org)
+* [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
 
 ### Pluralsight courses
 * [Tagged 'javascript' on Pluralsight](http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new)
