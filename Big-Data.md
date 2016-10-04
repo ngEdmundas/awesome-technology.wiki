@@ -1,4 +1,6 @@
 ### Big Data
+* [Awesome Big Data](https://github.com/onurakpolat/awesome-bigdata)
+* [Awesome Hadoop](https://github.com/youngwookim/awesome-hadoop)
 * [Big Data University](https://bigdatauniversity.com/)
 * [The Dirtiest Little Secret about Big Data Jobs](http://www.zdnet.com/article/the-dirtiest-little-secret-about-big-data-jobs/)
 * [Scalable Stream Processing](https://medium.baqend.com/real-time-stream-processors-a-survey-and-decision-guidance-6d248f692056) - A Survey of Storm, Samza, Spark and Flink
@@ -6,7 +8,9 @@
 ### [Julia](http://julialang.org/)
 * [JuliaBox](https://juliabox.org/)
 * [Julia: A Fast Language for Numerical Computing](https://sinews.siam.org/DetailsPage/tabid/607/ArticleID/744/Julia-A-Fast-Language-for-Numerical-Computing.aspx)
-* R
+
+### R - [The R Project for Statistical Computing](http://www.r-project.org/)
+* [Awesome R](https://awesome-r.com/) [on GitHub](https://github.com/qinwf/awesome-R)
 
 ### [Apache Spark](http://spark.apache.org/)
 * [on gitHub](https://github.com/apache/spark)
