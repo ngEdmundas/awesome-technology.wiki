@@ -2,6 +2,7 @@
 
 ### AI
 * [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
+* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
 * BatchNorm, STN, DCGAN, DRAW, soft/hard attention, char-rnn, DeepDream, NeuralStyle, TensorFlow, ResNet, AlphaGo
 * [Artificial Intelligence Resources](http://blog.digitalmind.io/post/artificial-intelligence-resources) 		
 * [Learn AI & Deep Learning by @SeanMEverett](https://docs.google.com/spreadsheets/d/1i6WizSVbrGBEvS8_RFpUsCD6Ha5lU43wiX3NvYMKWaE/edit#gid=0)
