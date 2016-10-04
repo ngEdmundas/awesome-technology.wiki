@@ -1,11 +1,18 @@
 ### [Arduino](https://www.arduino.cc/)
+* [Awesome Arduino](https://github.com/Lembed/Awesome-arduino)
 
 ### [Raspberry PI](https://www.raspberrypi.org/)
+* [Awesome Raspberry Pi](https://github.com/thibmaek/awesome-raspberrypi) by thibmaek
+* [Awesome Raspberry Pi](https://github.com/blackout314/awesome-raspberry-pi) by blackout314
 
 ### [BeagleBone](http://beagleboard.org/bone)
 * [Announcing an Open Source ADC board for BeagleBone](https://research.googleblog.com/2016/07/announcing-open-source-adc-board-for.html) by Google Research
 
 ### IoT
+* [Awesome IoT](https://github.com/HQarroum/awesome-iot) by HQarroum
+* [Awesome IoT](https://github.com/phodal/awesome-iot) by phodal
+* [Awesome Open IoT](https://github.com/Agile-IoT/awesome-open-io) by Agile-IoT
+* [Awesome IoT](https://github.com/dharmeshkakadia/awesome-IoT) by dharmeshkakadia
 
 ### [Johnny-Five](http://johnny-five.io/) - The JavaScript Robotics & IoT Platform by Bocoup
 
