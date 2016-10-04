@@ -24,6 +24,8 @@
 
 [Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
 
+[Big Data](https://github.com/ngEdmundas/awesome-technology/wiki/Big-Data)
+
 [Microservices](https://github.com/ngEdmundas/awesome-technology/wiki/Microservices)
 
 [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
