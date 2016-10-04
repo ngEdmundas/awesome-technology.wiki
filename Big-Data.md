@@ -1,1 +1,23 @@
 ### Big Data
+* [Big Data University](https://bigdatauniversity.com/)
+* [The Dirtiest Little Secret about Big Data Jobs](http://www.zdnet.com/article/the-dirtiest-little-secret-about-big-data-jobs/)
+* [Scalable Stream Processing](https://medium.baqend.com/real-time-stream-processors-a-survey-and-decision-guidance-6d248f692056) - A Survey of Storm, Samza, Spark and Flink
+
+### [Julia](http://julialang.org/)
+* [JuliaBox](https://juliabox.org/)
+* [Julia: A Fast Language for Numerical Computing](https://sinews.siam.org/DetailsPage/tabid/607/ArticleID/744/Julia-A-Fast-Language-for-Numerical-Computing.aspx)
+* R
+
+### [Apache Spark](http://spark.apache.org/)
+* [on gitHub](https://github.com/apache/spark)
+* https://www.washingtonpost.com/news/the-switch/wp/2016/06/09/this-is-where-the-real-action-in-artificial-intelligence-takes-place/
+* https://www.edx.org/course/introduction-apache-spark-uc-berkeleyx-cs105x?gclid=Cj0KEQjwhZm7BRCUyfS6ho2VjOEBEiQAumpGMsxsSGZZuglLa7NEP-oJ6DV397GAeFBkfk4-OukLlTgaAsmS8P8HAQ
+* https://www.infoq.com/articles/apache-spark-introduction
+* http://www.i-programmer.info/news/197-data-mining/9805-apache-spark-20-technical-preview.html
+* https://www.supergloo.com/spark-tutorial/ 
+* https://databricks.com/blog/2016/07/28/continuous-applications-evolving-streaming-in-apache-spark-2-0.html 
+* https://app.pluralsight.com/library/courses/apache-spark-fundamentals 
+* [7 Steps to Mastering Apache Spark](http://www.kdnuggets.com/2016/09/7-steps-mastering-apache-spark.html)
+
+### Visualization
+* [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
