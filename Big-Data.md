@@ -18,6 +18,7 @@
 * https://databricks.com/blog/2016/07/28/continuous-applications-evolving-streaming-in-apache-spark-2-0.html 
 * https://app.pluralsight.com/library/courses/apache-spark-fundamentals 
 * [7 Steps to Mastering Apache Spark](http://www.kdnuggets.com/2016/09/7-steps-mastering-apache-spark.html)
+* [A Powerful Big Data Trio: Spark, Parquet and Avro](http://zenfractal.com/2013/08/21/a-powerful-big-data-trio/)
 
 ### Visualization
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
