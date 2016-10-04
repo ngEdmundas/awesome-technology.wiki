@@ -1,0 +1,46 @@
+### [Arduino](https://www.arduino.cc/)
+
+### [Raspberry PI](https://www.raspberrypi.org/)
+
+### [BeagleBone](http://beagleboard.org/bone)
+* [Announcing an Open Source ADC board for BeagleBone](https://research.googleblog.com/2016/07/announcing-open-source-adc-board-for.html) by Google Research
+
+### IoT
+
+### [Johnny-Five](http://johnny-five.io/) - The JavaScript Robotics & IoT Platform by Bocoup
+
+[Platform support](http://johnny-five.io/platform-support/)
+* Arduino (Uno, Leonardo, Mega, Fio, Micro, Mini, Nano, Pro Mini)
+* Bot Boarduino
+* chipKit Uno32
+* Spider Robot Controller
+* DFRobot Romeo
+* Teensy 3
+* BeagleBone Black
+* CHIP
+* Blend Micro v1.0
+* Electric Imp April
+* Intel Galileo Gen 1, Gen 2
+* Intel Edison Arduino, Mini
+* SparkFun (Edison GPIO Block, Arduino Block, RedBoard, Photon RedBoard)
+* LightBlue Bean
+* Linino One
+* pcDuino3 Dev Board
+* Pinoccio Scout
+* Raspberry Pi (Model A Plus, Model B Plus, Model B Rev 1, Model B Rev 2, 2 Model B
+* Particle Core (Spark Core), Particle Photon
+* Tessel 2
+
+[NodeBots](http://nodebots.io/)
+
+### [myStorm](https://forum.mystorm.uk/)
+
+[Brewing up a Storm](https://folknologylabs.wordpress.com/2016/07/30/brewing-up-a-storm/)
+
+### [FPGA](http://www.xilinx.com/training/fpga/fpga-field-programmable-gate-array.htm) - Field Programmable Gate Array
+
+Microsoft [Project Catapult](https://www.microsoft.com/en-us/research/project/project-catapult/)
+* [Microsoft Bets Its Future on a Reprogrammable Computer Chip](https://www.wired.com/2016/09/microsoft-bets-future-chip-reprogram-fly/)
+* [Microsoft's FPGA-powered supercomputers can translate Wikipedia faster than you can blink](http://www.pcworld.com/article/3124486/hardware/microsofts-fpga-powered-supercomputer-can-translate-wikipedia-faster-than-you-can-blink.html)
+* [Microsoft is retooling its datacenters with FPGA chips](http://www.winbeta.org/news/microsoft-is-retooling-its-datacenters-with-fpga-chips)
+* [Catapult in the University of Texas at Austin](https://www.tacc.utexas.edu/systems/catapult)
