@@ -9,6 +9,7 @@
   - [YDKJS - You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS)
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
+* [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
 
 ### ES6, ES2016, TypeScript
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
