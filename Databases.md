@@ -24,5 +24,5 @@
 * [Apache Cassandra](http://cassandra.apache.org/)
 * [VoltDB](https://voltdb.com/)
   - [Podcast](http://softwareengineeringdaily.com/2016/02/23/voltdb-and-in-memory-databases-with-john-hugg/)
-* SQLite
+* [SQLite](https://www.sqlite.org/)
   - [Working with SQLite Databases using Python and Pandas](https://www.dataquest.io/blog/python-pandas-databases/)
