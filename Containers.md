@@ -29,6 +29,8 @@
   - https://blog.docker.com/2016/08/introducing-dockercast-the-docker-podcast/
 * [DockerCon 2016](https://www.youtube.com/playlist?list=PLkA60AVN3hh9gnrYwNO6zTb9U3i1Y9FMY)
 * [Exoframe](https://hackernoon.com/simplifying-docker-management-with-exoframe-9275e92c7406)
+* [InfraKit](https://github.com/docker/infrakit)
+  - [Introducing InfraKit, An Open Source Toolkit For Creating And Managing Declarative, Self-Healing Infrastructure](https://blog.docker.com/2016/10/introducing-infrakit-an-open-source-toolkit-for-declarative-infrastructure/)
 
 ### CoreOS
 * [Awesome CoreOS](https://github.com/ramitsurana/awesome-coreos)
