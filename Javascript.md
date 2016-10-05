@@ -39,7 +39,8 @@
 * [Babel](https://github.com/babel/babel)
 
 ### Tools
-* ESLint
+* [ESLint](http://eslint.org/)
+  - [Streamline JavaScript Development with ESLint](https://nodesource.com/blog/streamline-javascript-development-with-eslint/)
 * Lodash, Ramda
 * Ramda http://ramdajs.com/0.19.1/index.html 
   - https://www.sitepoint.com/functional-programming-with-ramda/ 
