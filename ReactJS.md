@@ -34,7 +34,13 @@
   - [Facebook's new open source project makes it easier to get started with React](https://techcrunch.com/2016/07/22/facebooks-new-open-source-project-makes-it-easier-to-get-started-with-react/)
 * [Bridging React With Other Popular Web Languages (PHP, Rails. Meteor](http://code.tutsplus.com/tutorials/bridging-react-with-other-popular-web-languages--cms-25205)
 * [Working with data in React: Properties & State](https://www.sitepoint.com/working-with-data-in-react-properties-state/)
-* Pluralsight training
+
+### [Electrode](http://www.electrode.io/) - UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
+* Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
+* [What is Electrode?](http://www.electrode.io/docs/what_is_electrode.html)
+* [Electrode Boilerplate](https://github.com/electrode-io/electrode-boilerplate-universal-react-node)
+
+### Pluralsight training
   - http://app.pluralsight.com/tag/react.js?pageSize=48&sort=new 
   - http://app.pluralsight.com/tag/react-native?pageSize=48&sort=new 
   - http://app.pluralsight.com/tag/react?pageSize=48&sort=new 
