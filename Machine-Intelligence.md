@@ -17,6 +17,7 @@
   - [Democratizing AI](http://news.microsoft.com/features/democratizing-ai/)
 * [How to write with AI](https://medium.com/deep-writing/how-to-write-with-artificial-intelligence-45747ed073c)
 * [Human in A.I. Loop](https://sanealytics.com/2016/09/09/human-in-a-i-loop/)
+* [We’re Building an Open Source Self-Driving Car](https://medium.com/udacity/were-building-an-open-source-self-driving-car-ac3e973cd163) (Udacity)
 
 ### NN
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
