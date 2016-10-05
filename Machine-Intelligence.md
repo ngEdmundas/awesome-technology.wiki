@@ -56,6 +56,8 @@
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
+* [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
+  - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
 * [Google Mainstream Machine Learning](https://cloud.google.com/products/machine-learning/)
   - [Google Cloud Machine Learning Platform](https://cloud.google.com/ml/)
   - [Vision API](https://cloud.google.com/vision/)
