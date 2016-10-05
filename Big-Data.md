@@ -11,6 +11,8 @@
 
 ### R - [The R Project for Statistical Computing](http://www.r-project.org/)
 * [Awesome R](https://awesome-r.com/) [on GitHub](https://github.com/qinwf/awesome-R)
+* [sparklyr — R interface for Apache Spark](http://spark.rstudio.com/)
+  - [blog](https://blog.rstudio.org/2016/09/27/sparklyr-r-interface-for-apache-spark/)
 
 ### [Apache Spark](http://spark.apache.org/)
 * [on gitHub](https://github.com/apache/spark)
