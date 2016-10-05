@@ -40,6 +40,7 @@
 
 ### Tools
 * [ESLint](http://eslint.org/)
+  - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
   - [Streamline JavaScript Development with ESLint](https://nodesource.com/blog/streamline-javascript-development-with-eslint/)
 * Lodash, Ramda
 * Ramda http://ramdajs.com/0.19.1/index.html 
