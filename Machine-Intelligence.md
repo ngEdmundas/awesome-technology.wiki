@@ -44,6 +44,7 @@
 * [Facebook FastText](https://github.com/facebookresearch/fastText)
   + https://techcrunch.com/2016/08/18/facebooks-artificial-intelligence-research-lab-releases-open-source-fasttext-on-github/ 
 * [Theano](http://deeplearning.net/software/theano/)
+  - [Training Neural Networks with Theano](http://blog.asidatascience.com/training-neural-networks-with-theano/)
 * [Keras](http://keras.io/)
   + https://github.com/matthiasplappert/keras-rl 
   + [Deep Learning with Keras](https://github.com/leriomaggio/deep-learning-keras-euroscipy2016)
