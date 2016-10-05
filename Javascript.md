@@ -8,6 +8,7 @@
 * Free Javascript books
   - [YDKJS - You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS)
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
+* [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 
 ### ES6, ES2016, TypeScript
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
