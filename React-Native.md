@@ -7,6 +7,7 @@
 * [A Glimpse Into The Future With React Native For Web](https://www.smashingmagazine.com/2016/08/a-glimpse-into-the-future-with-react-native-for-web/)
 * [The Dawn of React Native](http://thefullstack.xyz/react-native/)
 * [How React Native Dies](http://codecookbook.co/text/how-react-native-dies/)
+* [Creating Universal Windows Apps With React Native](https://www.smashingmagazine.com/2016/10/creating-universal-windows-apps-with-react-native/)
 * [5 Open Source React Native Projects To Learn From](https://medium.com/the-react-native-log/5-open-source-react-native-projects-to-learn-from-fb7e5cfe29f2)
  - [HackerNews React Native](https://github.com/iSimar/HackerNews-React-Native)
  - [Snowflake](https://github.com/bartonhammond/snowflake)
