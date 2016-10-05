@@ -2,6 +2,7 @@
 * [Awesome RethinkDB](https://github.com/d3viant0ne/awesome-rethinkdb)
 * [Horizon](http://horizon.io/) - open source realtime Javascript backend
   - [on Docker](http://horizon.io/docs/docker/)
+* [Are Rethink and Horizon Dead / Abandoned?](https://discuss.horizon.io/t/are-rethink-and-horizon-dead-abandoned/619/6)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
