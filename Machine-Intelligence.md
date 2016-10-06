@@ -20,6 +20,7 @@
 * [We’re Building an Open Source Self-Driving Car](https://medium.com/udacity/were-building-an-open-source-self-driving-car-ac3e973cd163) (Udacity)
 * [ASI Data Science](http://www.asidatascience.com/) [@ASIDataScience](https://twitter.com/ASIDataScience)
 * [We Must Stop Approaching Artificial Intelligence As a Technology](http://www.aipost.com/we-must-stop-approaching-artificial-intelligence-as-a-technology/)
+* [IPsoft’s cognitive agent Amelia takes on pioneering role in banking with SEB](https://vimeo.com/185597004)
 
 ### NN
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
