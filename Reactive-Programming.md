@@ -42,3 +42,4 @@
   - [Part II](http://javadocmd.com/blog/reactive-javafx-part-2/)
 * [Reactive programming with JavaFX](http://www.adam-bien.com/roller/abien/entry/reactive_programming_with_javafx) by Adam Bien
 * [ReactFX](https://github.com/TomasMikula/ReactFX)
+* [RxJavaFX](https://github.com/ReactiveX/RxJavaFX)
