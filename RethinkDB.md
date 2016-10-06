@@ -2,10 +2,13 @@
 * [Awesome RethinkDB](https://github.com/d3viant0ne/awesome-rethinkdb)
 * [Horizon](http://horizon.io/) - open source realtime Javascript backend
   - [on Docker](http://horizon.io/docs/docker/)
-* [RethinkDB - The Company is Shutting Down](https://www.reddit.com/r/programming/comments/55yhwb/rethinkdb_the_company_is_shutting_down/)
+* [RethinkDB is Shutting Down](https://rethinkdb.com/blog/rethinkdb-shutdown/)
+  - [RethinkDB - The Company is Shutting Down](https://www.reddit.com/r/programming/comments/55yhwb/rethinkdb_the_company_is_shutting_down/)
   - [Are Rethink and Horizon Dead / Abandoned?](https://discuss.horizon.io/t/are-rethink-and-horizon-dead-abandoned/619/6)
   - [Are RethinkDB and Horizon abandoned?](https://news.ycombinator.com/item?id=12641936)
   - [RethinkDB Shutting Down](https://news.ycombinator.com/item?id=12642060)
+  - [Evaluate options for project stewardship, non-profit](https://github.com/rethinkdb/rethinkdb/issues/6137)
+  - []()
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
