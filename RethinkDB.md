@@ -9,6 +9,7 @@
   - [RethinkDB Shutting Down](https://news.ycombinator.com/item?id=12642060)
   - [Evaluate options for project stewardship, non-profit](https://github.com/rethinkdb/rethinkdb/issues/6137)
   - [RethinkDB and Compose: Where Next](https://www.compose.com/articles/rethinkdb-and-compose-where-next/)
+  - [RethinkDB needs a new home!](https://docs.google.com/forms/d/e/1FAIpQLSc1yY2qy25viVc8MiM0XCsyMCpbalgzXrpT3MQAd_d3C1-jhA/viewform?c=0&w=1)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
