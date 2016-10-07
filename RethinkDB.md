@@ -10,6 +10,10 @@
   - [Evaluate options for project stewardship, non-profit](https://github.com/rethinkdb/rethinkdb/issues/6137)
   - [RethinkDB and Compose: Where Next](https://www.compose.com/articles/rethinkdb-and-compose-where-next/)
   - [RethinkDB needs a new home!](https://docs.google.com/forms/d/e/1FAIpQLSc1yY2qy25viVc8MiM0XCsyMCpbalgzXrpT3MQAd_d3C1-jhA/viewform?c=0&w=1)
+  - [RethinkDB database shuts down as its business falters](http://siliconangle.com/blog/2016/10/06/rethinkdb-bids-the-developer-community-farewell/)
+  - [Stripe acquires team behind NoSQL database startup RethinkDB](http://venturebeat.com/2016/10/05/stripe-acquires-team-behind-nosql-database-startup-rethinkdb/)
+  - [What RethinkDB Shutting Down Means for BigchainDB](https://medium.com/the-bigchaindb-blog/what-rethinkdb-shutting-down-means-for-bigchaindb-3e6732caa652)
+  - [BigchainDB Moves On From End Of RethinkDB](http://blockchain-finance.com/2016/10/07/bigchaindb-moves-on-from-end-of-rethinkdb/)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
