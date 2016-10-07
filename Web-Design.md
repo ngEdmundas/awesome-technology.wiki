@@ -18,13 +18,19 @@
   - http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176 
 * Flexbox
   - [Flexbox Grid](http://flexboxgrid.com/)
+  - [CSS Flexible Box Layout Module Level 1](https://www.w3.org/TR/css-flexbox/) by W3C
+  - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
   - [Grd](https://1000ch.github.io/grd/)
   - [Bulma](http://bulma.io/)
   - [Flexbox Patterns](http://www.flexboxpatterns.com/home)
   - [Flexbox Editor](http://briandiehr.com/#/layout-editor)
   - [Playground](http://codepen.io/enxaneta/details/adLPwv)
 * Cards
-  - http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/ 
+  - http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/
+* Grid
+  - [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C
+  - [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+  - [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
 * http://www.creativebloq.com/features/7-new-browser-based-tools-for-designers 
 * [OpenType](https://www.microsoft.com/typography/otspec/)
   - [Introducing OpenType Variable Fonts](https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369)
