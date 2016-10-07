@@ -43,6 +43,7 @@
     + https://www.sitepoint.com/react-graphql-and-relay-part-2-of-2/ 
 * Apollo http://www.apollostack.com/ 
  - https://medium.com/apollo-stack 
+ - [Apollo Client](http://dev.apollodata.com/)
  - Sample apps
     + https://github.com/nnance/f8app-apollo 
     + https://github.com/apollostack/GitHunt 
