@@ -15,6 +15,8 @@
   - [What RethinkDB Shutting Down Means for BigchainDB](https://medium.com/the-bigchaindb-blog/what-rethinkdb-shutting-down-means-for-bigchaindb-3e6732caa652)
   - [BigchainDB Moves On From End Of RethinkDB](http://blockchain-finance.com/2016/10/07/bigchaindb-moves-on-from-end-of-rethinkdb/)
   - [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
+  - [RethinkDB Failure: Product, not Marketing](http://movingfulcrum.com/rethinkdb-failure-engineering-not-marketing/)
+  - [MongoDB vs RethinkDB : Why we had to choose MongoDB](http://blog.dripstat.com/mongodb-vs-rethinkdb-why-we-had-to-choose-mongodb/)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
