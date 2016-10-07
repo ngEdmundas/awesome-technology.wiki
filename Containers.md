@@ -45,6 +45,8 @@
 * [Kubernetes 101](https://medium.com/@itmarketplace.net/kubernetes-101-12ad2424d2f1)
 * [Kenv](https://github.com/thisendout/kenv) - an environment file injector for Kubernetes resources
 * [cri-o](https://github.com/kubernetes-incubator/cri-o) - OCI-based implementation of Kubernetes Container Runtime Interface
+* A Service Mesh for Kubernetes
+  - [Part I: Top-Line Service Metrics](https://blog.buoyant.io/2016/10/04/a-service-mesh-for-kubernetes-part-i-top-line-service-metrics/)
 
 ### [Red Hat Project Atomic](http://www.projectatomic.io/)
 * [on GitHub](https://github.com/projectatomic/)
