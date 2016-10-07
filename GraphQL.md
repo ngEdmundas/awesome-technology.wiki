@@ -16,7 +16,8 @@
  - https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.y4d1tzfos 
  - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d#.kvt5h4haj 
  - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu 
- - https://www.youtube.com/watch?v=PHabPhgRUuU 
+ - https://www.youtube.com/watch?v=PHabPhgRUuU
+ - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
