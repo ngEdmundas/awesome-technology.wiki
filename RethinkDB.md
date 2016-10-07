@@ -14,6 +14,7 @@
   - [Stripe acquires team behind NoSQL database startup RethinkDB](http://venturebeat.com/2016/10/05/stripe-acquires-team-behind-nosql-database-startup-rethinkdb/)
   - [What RethinkDB Shutting Down Means for BigchainDB](https://medium.com/the-bigchaindb-blog/what-rethinkdb-shutting-down-means-for-bigchaindb-3e6732caa652)
   - [BigchainDB Moves On From End Of RethinkDB](http://blockchain-finance.com/2016/10/07/bigchaindb-moves-on-from-end-of-rethinkdb/)
+  - [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
