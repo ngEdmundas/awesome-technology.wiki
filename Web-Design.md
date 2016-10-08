@@ -38,7 +38,7 @@
 * Fonts
   - [OpenType](https://www.microsoft.com/typography/otspec/)
     + [Introducing OpenType Variable Fonts](https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369)
-  - [Variable fonts, a new kind of font for flexible design](http://blog.typekit.com/2016/09/14/variable-fonts-a-new-kind-of-font-for-flexible-design/)
+    + [Variable fonts, a new kind of font for flexible design](http://blog.typekit.com/2016/09/14/variable-fonts-a-new-kind-of-font-for-flexible-design/)
   - [Google Noto Fonts](https://www.google.com/get/noto/)
     + [Google and Monotype launch Noto, an open-source typeface family for all the world’s languages](http://www.itsnicethat.com/news/google-monotype-noto-type-family-061016)
 * The Pursuit of Great Design
