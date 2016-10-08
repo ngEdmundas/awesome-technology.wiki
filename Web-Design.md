@@ -69,6 +69,8 @@
   - [Tips for Using Icons in Your App](https://uxplanet.org/tips-for-using-icons-in-your-app-541a6728e7d4#.rx40tkujs)
 * SVG
   - [The SVG `path` Syntax: An Illustrated Guide](https://css-tricks.com/svg-path-syntax-illustrated-guide/)
+* [Paper.js](http://paperjs.org/) - The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas
+  - [on GitHub](https://github.com/paperjs/paper.js)
   - [Getting Started With Paper.js](https://code.tutsplus.com/series/getting-started-with-paperjs--cms-1057)
     + [Projects and Items](https://code.tutsplus.com/tutorials/getting-started-with-paperjs-projects-and-items--cms-26481)
 * [Visual and Motion Design Work of Ben Mingo](http://abduzeedo.com/visual-and-motion-design-work-ben-mingo)
