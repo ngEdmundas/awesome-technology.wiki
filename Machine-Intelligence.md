@@ -62,6 +62,8 @@
 * [clarif**ai**](https://clarifai.com/) - Image and Video Recognition API
   - [Developer Preview](https://vimeo.com/184750627)
   - [Introducing Custom Training & Visual Search, Clarifai’s AI-powered tools to unlock machine learning for everyone](https://medium.com/@mattzeiler/introducing-custom-training-visual-search-clarifais-ai-powered-tools-to-unlock-machine-learning-d43047c4f575)
+  - [Califai Wants You to Correct AI's Biggest Gaffes](https://www.wired.com/2016/10/clarifai-wants-correct-ais-biggest-gaffes/)
+  - [Train Your Own Visual Recognition Model and Search Any Image with Custom Training & Visual Search](http://blog.clarifai.com/train-your-own-visual-recognition-model-and-search-any-image-with-custom-training-visual-search/)
 
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
