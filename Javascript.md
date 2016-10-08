@@ -10,6 +10,17 @@
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 * [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
+* [Tutorialzine](http://tutorialzine.com/): 15 Interesting JavaScript and CSS Libraries for...
+  - [January 2016](http://tutorialzine.com/2016/01/15-interesting-javascript-and-css-libraries-for-january-2016/)
+  - [February 2016](http://tutorialzine.com/2016/02/20-interesting-javascript-and-css-libraries-for-february-2016/)
+  - [March 2016](http://tutorialzine.com/2016/03/15-interesting-frontend-libraries-and-plugins-for-march-2016/)
+  - [April 2016](http://tutorialzine.com/2016/04/15-interesting-javascript-and-css-libraries-for-april-2016/)
+  - [May 2016](http://tutorialzine.com/2016/05/15-interesting-javascript-and-css-libraries-for-may-2016/)
+  - [June 2016](http://tutorialzine.com/2016/06/15-interesting-javascript-and-css-libraries-for-june-2016/)
+  - [July 2016](http://tutorialzine.com/2016/07/15-interesting-javascript-and-css-libraries-for-july-2016/)
+  - [August 2016](http://tutorialzine.com/2016/08/15-interesting-javascript-and-css-libraries-for-august-2016/)
+  - [September 2015](http://tutorialzine.com/2016/09/15-interesting-javascript-and-css-libraries-for-september-2016/)
+  - [October 2016](http://tutorialzine.com/2016/10/15-interesting-javascript-and-css-libraries-for-october-2016/): [Leaflet](http://leafletjs.com/index.html) | [Reflexbox](http://jxnblk.com/reflexbox/) | [Lory] |(http://meandmax.github.io/lory/) | [Granim](https://sarcadass.github.io/granim.js/) | [React Native Elements](https://github.com/react-native-community/React-Native-Elements) | [Reframe](https://dollarshaveclub.github.io/reframe.js/) | [Progress Bar](https://kimmobrunfeldt.github.io/progressbar.js/) | [Headroom.js](http://wicky.nillia.ms/headroom.js/) | [SpinThatShit](https://matejkustec.github.io/SpinThatShit/) | [Navigo](http://work.krasimirtsonev.com/git/navigo/) | [Wysiwyg.css](http://jgthms.com/wysiwyg.css/) | [Choreographer](https://christinecha.github.io/choreographer-js/) | [Open color](https://yeun.github.io/open-color/) | [Fuse.js](http://fusejs.io/) | [Ionicons](http://ionicons.com/)
 
 ### ES6, ES2016, TypeScript
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
