@@ -9,6 +9,7 @@
   - https://hub.docker.com/_/rethinkdb/ 
   - https://hub.docker.com/_/arangodb/ 
   - https://hub.docker.com/_/aerospike/ 
+* [Docker Datacenter](http://www.docker.com/products/docker-datacenter)
 * [Docker Flow](https://technologyconversations.com/2016/04/18/docker-flow/)
 * [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
 * [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
