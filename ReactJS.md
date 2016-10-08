@@ -34,6 +34,7 @@
   - [Facebook's new open source project makes it easier to get started with React](https://techcrunch.com/2016/07/22/facebooks-new-open-source-project-makes-it-easier-to-get-started-with-react/)
 * [Bridging React With Other Popular Web Languages (PHP, Rails. Meteor](http://code.tutsplus.com/tutorials/bridging-react-with-other-popular-web-languages--cms-25205)
 * [Working with data in React: Properties & State](https://www.sitepoint.com/working-with-data-in-react-properties-state/)
+* [Elegant Form Validation Using React](https://spin.atomicobject.com/2016/10/05/form-validation-react/)
 * Progressive Web Apps with React.js
   - [Part I — Introduction](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-i-introduction-50679aef2b12)
   - [Part 2 — Page Load Performance](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-2-page-load-performance-33b932d97cf2)
