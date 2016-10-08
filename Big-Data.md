@@ -26,5 +26,8 @@
 * [7 Steps to Mastering Apache Spark](http://www.kdnuggets.com/2016/09/7-steps-mastering-apache-spark.html)
 * [A Powerful Big Data Trio: Spark, Parquet and Avro](http://zenfractal.com/2013/08/21/a-powerful-big-data-trio/)
 
+### Apache Kafka
+* [Apache Kafka: Online Talk Series](http://www.confluent.io/apache-kafka-talk-series)
+
 ### Visualization
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
