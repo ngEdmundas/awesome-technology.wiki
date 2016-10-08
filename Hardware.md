@@ -4,6 +4,7 @@
 ### [Raspberry PI](https://www.raspberrypi.org/)
 * [Awesome Raspberry Pi](https://github.com/thibmaek/awesome-raspberrypi) by thibmaek
 * [Awesome Raspberry Pi](https://github.com/blackout314/awesome-raspberry-pi) by blackout314
+* [Lock Up Your Raspberry Pi with Google Authenticator](http://hackaday.com/2016/09/30/lock-up-your-raspberry-pi-with-help-from-google/)
 
 ### [BeagleBone](http://beagleboard.org/bone)
 * [Announcing an Open Source ADC board for BeagleBone](https://research.googleblog.com/2016/07/announcing-open-source-adc-board-for.html) by Google Research
