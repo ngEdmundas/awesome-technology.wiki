@@ -34,9 +34,12 @@
   - [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C
   - [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
   - [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
-* http://www.creativebloq.com/features/7-new-browser-based-tools-for-designers 
-* [OpenType](https://www.microsoft.com/typography/otspec/)
-  - [Introducing OpenType Variable Fonts](https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369)
+* http://www.creativebloq.com/features/7-new-browser-based-tools-for-designers
+* Fonts
+  - [OpenType](https://www.microsoft.com/typography/otspec/)
+    + [Introducing OpenType Variable Fonts](https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369)
+  - [Google Noto Fonts](https://www.google.com/get/noto/)
+    + [Google and Monotype launch Noto, an open-source typeface family for all the world’s languages](http://www.itsnicethat.com/news/google-monotype-noto-type-family-061016)
   - [Variable fonts, a new kind of font for flexible design](http://blog.typekit.com/2016/09/14/variable-fonts-a-new-kind-of-font-for-flexible-design/)
 * The Pursuit of Great Design
   - [Design Principles](https://uxdesign.cc/the-pursuit-of-great-design-1-2-design-principles-5523616afee3)
