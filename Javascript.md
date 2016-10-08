@@ -66,6 +66,7 @@
 * [Awesome Angular](https://github.com/gianarb/awesome-angularjs)
 * [The Ultimate Ionic 2 Cheatsheet](https://devdactic.com/ultimate-ionic-2-cheatsheet)
 * [Prototyping with AngularJS & Google Sheets](https://spin.atomicobject.com/2016/10/03/prototyping-angularjs-google-sheets/)
+* [Announcing the Ionic 2 Release Candidate!](http://blog.ionic.io/announcing-the-ionic-2-release-candidate/)
 
 ### Aurelia
  * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/ 
