@@ -16,6 +16,7 @@
 * [Docker/Microsoft Partnership](https://blog.docker.com/2016/09/docker-microsoft-partnership/)
   - [Introducing Docker For Windows Server 2016](https://blog.docker.com/2016/09/dockerforws2016/)
 * [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
+* [How To Dockerize Vendor Apps Like Confluence](https://blog.docker.com/2016/10/dockerizing-confluence/)
 * Pluralsight Courses
   - https://app.pluralsight.com/library/courses/docker-getting-started 
   - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
