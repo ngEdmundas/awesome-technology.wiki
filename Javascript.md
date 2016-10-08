@@ -80,11 +80,13 @@
 * [Announcing the Ionic 2 Release Candidate!](http://blog.ionic.io/announcing-the-ionic-2-release-candidate/)
 
 ### Aurelia
- * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/ 
+ * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/
+
+### [Vue.js](http://vuejs.org)
+* [Weex: A framework for building Mobile cross-platform UI](https://alibaba.github.io/weex/) by Alibaba
 
 ### Frameworks
 * [Inferno](https://github.com/trueadm/inferno/tree/dev)
-* [Vue.js](http://vuejs.org)
 * tabris.js, Fuse, NativeScript
   - [tabris.js](http://tabrisjs.com)
   - [Fuse](http://fusetools.com)
