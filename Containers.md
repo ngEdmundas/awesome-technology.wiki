@@ -38,10 +38,12 @@
 ### Kubernetes
 * [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
 * [Kubernetes Dashboard](http://github.com/kubernetes/dashboard)
-  - http://blog.kubernetes.io/2016/07/dashboard-web-interface-for-kubernetes.html 
 * [Take the Kubernetes API for a Spin](http://thenewstack.io/taking-kubernetes-api-spin/)
-* [Kubernetes 1.4](http://blog.kubernetes.io/2016/09/kubernetes-1.4-making-it-easy-to-run-on-kuberentes-anywhere.html)
-* [How we made Kubernetes insanely easy to install](http://blog.kubernetes.io/2016/09/how-we-made-kubernetes-easy-to-install.html)
+* [Kubernetes Blog](http://blog.kubernetes.io/)
+  - [Dynamic Provisioning and Storage Classes in Kubernetes](http://blog.kubernetes.io/2016/10/dynamic-provisioning-and-storage-in-kubernetes.html) - 2016-10-04
+  - [Kubernetes 1.4](http://blog.kubernetes.io/2016/09/kubernetes-1.4-making-it-easy-to-run-on-kuberentes-anywhere.html)
+  - [How we made Kubernetes insanely easy to install](http://blog.kubernetes.io/2016/09/how-we-made-kubernetes-easy-to-install.html)
+  - [Dashboard - Web Interface for Kubernetes](http://blog.kubernetes.io/2016/07/dashboard-web-interface-for-kubernetes.html)
 * [Kubernetes 101](https://medium.com/@itmarketplace.net/kubernetes-101-12ad2424d2f1)
 * [Kenv](https://github.com/thisendout/kenv) - an environment file injector for Kubernetes resources
 * [cri-o](https://github.com/kubernetes-incubator/cri-o) - OCI-based implementation of Kubernetes Container Runtime Interface
