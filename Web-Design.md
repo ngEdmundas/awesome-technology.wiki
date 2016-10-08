@@ -3,6 +3,8 @@
 * [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
 * [Web Components](http://webcomponents.org/)
 * [Welcome to HTML 5.2](http://developer.telerik.com/featured/welcome-to-html-5-2/)
+* [Figma](https://www.figma.com/)
+  - [Figma challenges Adobe by trying to be the Google Docs of design](http://thenextweb.com/apps/2016/09/28/figma-challenges-adobe-with-real-time-collaboration-and-sensible-design-tools/)
 * [Polymer](https://www.polymer-project.org)
   - [on GitHub](https://github.com/Polymer/polymer)
   - [Polymer 2.0 Preview](https://www.polymer-project.org/1.0/blog/2016-09-09-polymer-2.0)
