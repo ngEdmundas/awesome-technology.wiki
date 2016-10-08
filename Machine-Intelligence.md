@@ -24,6 +24,8 @@
 * [The AI Revolution: Why You Need to Learn About Deep Learning](http://fortune.com/2016/10/05/ai-artificial-intelligence-deep-learning-employers/)
 * [ChatScript](https://github.com/bwilcox-1234/ChatScript)
   - [How to build your first chatbot using ChatScript](https://medium.freecodecamp.com/chatscript-for-beginners-chatbots-developers-c58bb591da8)
+* [The Empty Brain](https://aeon.co/essays/your-brain-does-not-process-information-and-it-is-not-a-computer)
+  - Your brain does not process information, retrieve knowledge or store memories. In short: your brain is not a computer
 
 ### NN
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
