@@ -1,3 +1,5 @@
+[What’s Next in Computing?](https://medium.com/software-is-eating-the-world/what-s-next-in-computing-e54b870b80cc)
+
 ### [Arduino](https://www.arduino.cc/)
 * [Awesome Arduino](https://github.com/Lembed/Awesome-arduino)
 
