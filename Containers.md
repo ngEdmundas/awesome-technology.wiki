@@ -49,6 +49,7 @@
 * [Kubernetes 101](https://medium.com/@itmarketplace.net/kubernetes-101-12ad2424d2f1)
 * [Kenv](https://github.com/thisendout/kenv) - an environment file injector for Kubernetes resources
 * [cri-o](https://github.com/kubernetes-incubator/cri-o) - OCI-based implementation of Kubernetes Container Runtime Interface
+* [A busy Java developers guide to developing microservices on Kubernetes and docker](https://blog.fabric8.io/a-busy-java-developers-guide-to-developing-microservices-on-kubernetes-and-docker-98b7b9816fdf)
 * A Service Mesh for Kubernetes
   - [Part I: Top-Line Service Metrics](https://blog.buoyant.io/2016/10/04/a-service-mesh-for-kubernetes-part-i-top-line-service-metrics/)
 
