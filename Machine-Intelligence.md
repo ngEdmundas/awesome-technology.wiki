@@ -60,6 +60,8 @@
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
 * [api.ai](https://api.ai/) - Conversational UX Platform
 * [clarif**ai**](https://clarifai.com/) - Image and Video Recognition API
+  - [Developer Preview](https://vimeo.com/184750627)
+  - [Introducing Custom Training & Visual Search, Clarifai’s AI-powered tools to unlock machine learning for everyone](https://medium.com/@mattzeiler/introducing-custom-training-visual-search-clarifais-ai-powered-tools-to-unlock-machine-learning-d43047c4f575)
 
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
