@@ -5,6 +5,7 @@
 * [Spring Boot](http://projects.spring.io/spring-boot/)
 * [Armor](https://armor.labstack.com/) - Simple HTTP server, supports HTTP/2 and auto TLS, written in Go
   - [on GitHub](https://github.com/labstack/armor)
+* [Are microservices for you? You might be asking the wrong question.](https://www.oreilly.com/ideas/are-microservices-for-you-you-might-be-asking-the-wrong-question)
 
 ### Pluralsight Courses
 * https://app.pluralsight.com/library/courses/microservices-architecture 
