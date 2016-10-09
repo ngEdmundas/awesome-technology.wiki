@@ -3,6 +3,8 @@
 * [@ReactJS_News](https://twitter.com/ReactJS_News)
 * [React Fiber Architecture](https://github.com/acdlite/react-fiber-architecture)
 * [React FAQ](https://github.com/timarney/react-faq)
+* YouTube channels
+  - [KnowThen.com](https://www.youtube.com/channel/UC4nNCN49Fxexd30qtbzPDkg)
 * [Exponent](https://exponentjs.com/)
 * [Draft.js](https://facebook.github.io/draft-js/) by Facebook
   - [on GitHub](https://github.com/facebook/draft-js)
