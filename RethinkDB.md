@@ -19,7 +19,9 @@
   - [MongoDB vs RethinkDB : Why we had to choose MongoDB](http://blog.dripstat.com/mongodb-vs-rethinkdb-why-we-had-to-choose-mongodb/)
   - [RethinkDB, SageMath, Andreessen-Horowitz, Basecamp and Open Source Software](http://sagemath.blogspot.com/2016/10/rethinkdb-sagemath-andreessen-horowitz.html)
     + [on HackerNews](https://news.ycombinator.com/item?id=12663599)
-* https://news.ycombinator.com/item?id=11715288 
+* https://news.ycombinator.com/item?id=11715288
+* [RethinkDB channel on YouTube](https://www.youtube.com/channel/UC1kJkmSWt_snLDfuXgJnLnQ)
+  - [William Stein - Using RethinkDB in production at SageMathCloud](https://www.youtube.com/watch?v=WU6eSckPR7E)
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
 * [Thinky](https://thinky.io/) - A light Node.js ORM for RethinkDB
@@ -32,7 +34,6 @@
 * [Render realtime RethinkDB results in React](https://github.com/mikemintz/react-rethinkdb)
 * [Java Chat Demo (RethinkDB + Vert.x)](https://github.com/rethinkdb/java-demo)
 * [A Comprehensive Guide to Moving from SQL to RethinkDB](https://www.airpair.com/rethinkdb/posts/moving-from-sql-to-rethinkdb)
-* [William Stein - Using RethinkDB in production at SageMathCloud](https://www.youtube.com/watch?v=WU6eSckPR7E)
 * RethinkDB vs. PostgreSQL
   - [RethinkDB vs PostgreSQL](https://www.slant.co/versus/614/616/~rethinkdb_vs_postgresql)
   - [RethinkDB vs PostgreSQL](http://vschart.com/compare/rethinkdb/vs/postgresql)
