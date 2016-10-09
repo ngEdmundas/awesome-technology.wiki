@@ -2,6 +2,7 @@
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
 * Promises
   - [Three Javascript performance fundamentals that make Bluebird fast](https://reaktor.com/blog/javascript-performance-fundamentals-make-bluebird-fast/)
+  - [A quick guide to JavaScript Promises](https://www.twilio.com/blog/2016/10/guide-to-javascript-promises.html)
 * Javascript training
   - https://hackernoon.com/i-want-to-teach-you-to-build-products-using-javascript-for-free-8900dc836961 
     + https://www.youtube.com/watch?v=vkuKW_wuFq4 
