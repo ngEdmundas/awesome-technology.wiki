@@ -10,4 +10,5 @@
 * [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
 * [Why I started developing in nodejs again?](http://jjude.com/why-nodejs-again/)
 * [Node.js, TC-39, and Modules](https://hackernoon.com/node-js-tc-39-and-modules-a1118aecf95e)
+* [15 Best Node.js Tools for Developers](https://brainhub.eu/blog/2016/10/06/15-best-node-js-tools-developers/)
 
