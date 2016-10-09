@@ -17,6 +17,8 @@
   - [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
   - [RethinkDB Failure: Product, not Marketing](http://movingfulcrum.com/rethinkdb-failure-engineering-not-marketing/)
   - [MongoDB vs RethinkDB : Why we had to choose MongoDB](http://blog.dripstat.com/mongodb-vs-rethinkdb-why-we-had-to-choose-mongodb/)
+  - [RethinkDB, SageMath, Andreessen-Horowitz, Basecamp and Open Source Software](http://sagemath.blogspot.com/2016/10/rethinkdb-sagemath-andreessen-horowitz.html)
+    + [on HackerNews](https://news.ycombinator.com/item?id=12663599)
 * https://news.ycombinator.com/item?id=11715288 
 * [Java driver](https://rethinkdb.com/blog/official-java-driver/)
 * Node.js driver [RethinkDB Dash](https://github.com/neumino/rethinkdbdash)
