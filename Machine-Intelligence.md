@@ -68,6 +68,9 @@
   - [Train Your Own Visual Recognition Model and Search Any Image with Custom Training & Visual Search](http://blog.clarifai.com/train-your-own-visual-recognition-model-and-search-any-image-with-custom-training-visual-search/)
 * [**bons**ai](https://bons.ai/)
   - [AI for Everyone](https://bons.ai/blog/ai-for-everyone)
+* [PaddlePaddle](http://www.paddlepaddle.org/) by Baidu
+  - **PA**rallel **D**istributed **D**eep **LE**arning
+  - [on GitHub](https://github.com/baidu/Paddle)
 
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
