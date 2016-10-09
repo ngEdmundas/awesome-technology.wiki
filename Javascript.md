@@ -87,6 +87,7 @@
 
 ### [Vue.js](http://vuejs.org)
 * [Weex: A framework for building Mobile cross-platform UI](https://alibaba.github.io/weex/) by Alibaba
+* [Vue.js Crowdfunding on Patreon](https://www.patreon.com/evanyou)
 
 ### Frameworks
 * [Inferno](https://github.com/trueadm/inferno/tree/dev)
