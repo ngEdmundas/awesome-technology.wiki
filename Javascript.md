@@ -12,6 +12,7 @@
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 * [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
 * [A Javascript journey with only six characters](http://jazcash.com/a-javascript-journey-with-only-six-characters/) **[** **]** **(** **)** **!** **+**
+  - [JSFuck](http://www.jsfuck.com/) | [jsfuck.js](https://raw.githubusercontent.com/aemkei/jsfuck/master/jsfuck.js) | [on Wikipedia](https://en.wikipedia.org/wiki/JSFuck) | [on Esolang](https://esolangs.org/wiki/JSFuck) } [on GitHub](https://github.com/aemkei/jsfuck)
 * [Tutorialzine](http://tutorialzine.com/): 15 Interesting JavaScript and CSS Libraries for...
   - [January 2016](http://tutorialzine.com/2016/01/15-interesting-javascript-and-css-libraries-for-january-2016/)
   - [February 2016](http://tutorialzine.com/2016/02/20-interesting-javascript-and-css-libraries-for-february-2016/)
