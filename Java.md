@@ -7,6 +7,7 @@
 * Java 9
   - [Proposed schedule change for JDK 9](http://mail.openjdk.java.net/pipermail/jdk9-dev/2016-September/004887.html)
   - [The Ultimate Guide to Java 9](https://www.sitepoint.com/ultimate-guide-to-java-9/)
+  - [9 Things in JDK 9 That Aren’t Jigsaw](https://dzone.com/articles/9-things-in-jdk-9-that-arent-jigsaw)
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
 * [MigLayout](http://www.miglayout.com/)
