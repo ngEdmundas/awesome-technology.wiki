@@ -49,6 +49,7 @@
   * [Fukol](https://github.com/Heydon/fukol-grids)
 * Cards
   - http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/
+  - [Designing Card-Based User Interfaces](https://www.smashingmagazine.com/2016/10/designing-card-based-user-interfaces/)
 * Grid
   - [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C
   - [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
