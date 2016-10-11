@@ -44,13 +44,16 @@
     * [@Watson2016](https://twitter.com/watson2016)
   - [Watson enters drone business](http://www.zdnet.com/article/ibms-watson-enters-drone-business-courtesy-of-deal-with-aerialtronics/)
 * [Google TensorFlow](https://www.tensorflow.org/)
-  + https://www.oreilly.com/learning/hello-tensorflow 
-  + http://terrytangyuan.github.io/2016/08/06/tensorflow-not-just-deep-learning/ 
+  + [Awesome Tensorflow](https://github.com/jtoy/awesome-tensorflow)
+  + [Awesome TensorFlow Implementations](https://github.com/TensorFlowKR/awesome_tensorflow_implementations)
+  + [Hello TensorFlow](https://www.oreilly.com/learning/hello-tensorflow)
+  + [TensorFlow: Not Just Deep Learning](http://terrytangyuan.github.io/2016/08/06/tensorflow-not-just-deep-learning/)
   + [TensorFlow in a Nutshell](https://github.com/c0cky/TensorFlow-in-a-Nutshell)
     1. [Part One: Basics](https://medium.com/@camrongodbout/tensorflow-in-a-nutshell-part-one-basics-3f4403709c9d)
     2. [Part Two: Hybrid Learning](https://medium.com/@camrongodbout/tensorflow-in-a-nutshell-part-two-hybrid-learning-98c121d35392)
   + http://camron.xyz/
 * [Facebook Torch](http://torch.ch)
+  + [Awesome Torch](https://github.com/carpedm20/awesome-torch)
 * [Facebook FastText](https://github.com/facebookresearch/fastText)
   + https://techcrunch.com/2016/08/18/facebooks-artificial-intelligence-research-lab-releases-open-source-fasttext-on-github/ 
 * [Theano](http://deeplearning.net/software/theano/)
