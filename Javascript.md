@@ -89,6 +89,7 @@
 * https://angular.io/ 
 * [Awesome Angular 2](https://github.com/AngularClass/awesome-angular2)
 * [Awesome Angular](https://github.com/gianarb/awesome-angularjs)
+* [Building Real-Time Applications With Angular 2, LoopBack and FireLoop.io](http://mean.expert/2016/10/10/angular-2-real-time-applications/)
 * [The Ultimate Ionic 2 Cheatsheet](https://devdactic.com/ultimate-ionic-2-cheatsheet)
 * [Prototyping with AngularJS & Google Sheets](https://spin.atomicobject.com/2016/10/03/prototyping-angularjs-google-sheets/)
 * [Announcing the Ionic 2 Release Candidate!](http://blog.ionic.io/announcing-the-ionic-2-release-candidate/)
