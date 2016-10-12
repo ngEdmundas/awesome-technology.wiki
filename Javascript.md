@@ -11,6 +11,7 @@
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 * [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
+* [Front-end is 🤘 and JavaScript is 👑](https://medium.com/front-end-hacking/front-end-is-and-javascript-is-d4bc3a8edbb7)
 * [A Javascript journey with only six characters](http://jazcash.com/a-javascript-journey-with-only-six-characters/) **[** **]** **(** **)** **!** **+**
   - [JSFuck](http://www.jsfuck.com/) | [jsfuck.js](https://raw.githubusercontent.com/aemkei/jsfuck/master/jsfuck.js) | [on Wikipedia](https://en.wikipedia.org/wiki/JSFuck) | [on Esolang](https://esolangs.org/wiki/JSFuck) | [on GitHub](https://github.com/aemkei/jsfuck)
 * [Browser push notifications using JavaScript](https://medium.com/front-end-hacking/browser-push-notifications-using-javascript-10453a78110)
