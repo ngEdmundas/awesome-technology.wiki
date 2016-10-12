@@ -53,6 +53,11 @@
     + [What’s new in webpack dev server 2.0](https://medium.com/webpack/whats-new-in-webpack-dev-server-2-0-a66848c3679)
   - [WebPack tree shaking](http://www.2ality.com/2015/12/webpack-tree-shaking.html)
   - [WebPack loaders](https://webpack.github.io/docs/list-of-loaders.html)
+* [Yarn](https://yarnpkg.com/) - a collaboration between Facebook, Exponent, Google, and Tilde
+  - [on GitHub](https://github.com/yarnpkg/yarn)
+  - [@yarnpkg](https://twitter.com/yarnpkg|)
+  - [Yarn: A new package manager for JavaScript](https://code.facebook.com/posts/1840075619545360/yarn-a-new-package-manager-for-javascript/)
+  - [Why I'm Working on Yarn](http://yehudakatz.com/2016/10/11/im-excited-to-work-on-yarn-the-new-js-package-manager-2/)
 * [Babel](https://github.com/babel/babel)
 
 ### Tools
@@ -63,6 +68,8 @@
 * Ramda http://ramdajs.com/0.19.1/index.html 
   - https://www.sitepoint.com/functional-programming-with-ramda/ 
 * [Netflix Falcor.js](https://github.com/Netflix/falcor)
+* Facebook [Flow](https://flowtype.org/)
+  - [on GitHub](https://github.com/facebook/flow)
 * [I finally made sense of front end build tools. You can, too.](https://medium.freecodecamp.com/making-sense-of-front-end-build-tools-3a1b3a87043b)
 * Testing tools
   - [Jasmine](http://jasmine.github.io/)
