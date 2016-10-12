@@ -35,6 +35,7 @@
 * [Convolutions with OpenCV and Python](http://www.pyimagesearch.com/2016/07/25/convolutions-with-opencv-and-python/)
 * [A Neural Network for Machine Translation, at Production Scale](https://research.googleblog.com/2016/09/a-neural-network-for-machine.html)
   - [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
+* [Progressive neural networks](https://blog.acolyer.org/2016/10/11/progressive-neural-networks/) ([PDF](https://arxiv.org/pdf/1606.04671.pdf))
 
 ### Software
 * [IBM Watson](http://www.ibm.com/watson/)
