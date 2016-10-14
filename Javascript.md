@@ -63,6 +63,7 @@
 * [Babel](https://github.com/babel/babel)
 
 ### Tools
+* [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
   - [Streamline JavaScript Development with ESLint](https://nodesource.com/blog/streamline-javascript-development-with-eslint/)
