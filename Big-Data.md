@@ -16,6 +16,9 @@
 * [sparklyr — R interface for Apache Spark](http://spark.rstudio.com/)
   - [blog](https://blog.rstudio.org/2016/09/27/sparklyr-r-interface-for-apache-spark/)
 
+### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/) (**Ju**lia, **Pyt**hon, **R**)
+  - [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
+
 ### [Apache Spark](http://spark.apache.org/)
 * [on gitHub](https://github.com/apache/spark)
 * https://www.washingtonpost.com/news/the-switch/wp/2016/06/09/this-is-where-the-real-action-in-artificial-intelligence-takes-place/
