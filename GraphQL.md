@@ -19,6 +19,8 @@
  - https://www.youtube.com/watch?v=PHabPhgRUuU
  - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
  - [Choosing GraphQL to build Drift’s messaging platform](https://medium.com/drift-engineering/choosing-graphql-to-build-drifts-messaging-platform-8b4310facbc1)
+ - [5 benefits of static GraphQL queries](https://medium.com/apollo-stack/5-benefits-of-static-graphql-queries-b7fa90b0b69a)
+    + Predictable loading, amazing dev tools, and a common language
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
