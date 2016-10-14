@@ -1,5 +1,6 @@
 * [RethinkDB links](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [Awesome DB](https://github.com/numetriclabz/awesome-db)
+* [When to Choose SQL and When to Choose NoSQL](https://blog.jooq.org/2016/09/28/when-to-choose-sql-and-when-to-choose-nosql/)
 * [DB-engines](http://db-engines.com/en/)
   - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
 * [Firebase](http://firebase.com)
