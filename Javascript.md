@@ -120,13 +120,20 @@
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
 ### [egghead.io](https://egghead.io/) - Bite-size video tutorials for badass web developers
+* [All courses](https://egghead.io/courses)
+* [Lessons](https://egghead.io/lessons)
 * [Javascript](https://egghead.io/technologies/js)
 * [React](https://egghead.io/technologies/react)
-* [Angular 2](https://egghead.io/technologies/angular2)
+* [Angular 2](https://egghead.io/technologies/angular2) | [Angular 1.x](https://egghead.io/technologies/angularjs)
+* [Typescript](https://egghead.io/technologies/typescript)
 * [RxJs](https://egghead.io/technologies/rx)
 * [NodeJS](https://egghead.io/technologies/node)
 * [Elm](https://egghead.io/technologies/elm)
 * [D3](https://egghead.io/technologies/d3)
+* [HTML5](https://egghead.io/technologies/html)
+* [CSS](https://egghead.io/technologies/css)
+* [Tools](https://egghead.io/technologies/otherjs)
+* [User created playlists](https://egghead.io/playlists)
 
 ### Pluralsight courses
 * [Tagged 'javascript' on Pluralsight](http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new)
