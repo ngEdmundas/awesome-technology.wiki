@@ -1,3 +1,16 @@
+* [Javascript](#javascript)
+  - [ES6, ES2016, TypeScript](#es6-es2016-typescript)
+  - [Node.js](#nodejs)
+  - [Package Managers](#package-managers)
+  - [Tools](#tools)
+  - [Angular 2, Ionic 2](#angular-2-ionic-2)
+  - [Aurelia](#aurelia)
+  - [Vue.js](#vuejs)
+  - [Frameworks](#frameworks)
+  - [Data Visualization](#data-visualization)
+  - [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
+  - [Pluralsight courses](#pluralsight-courses)
+
 ### Javascript
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
 * Promises
@@ -119,6 +132,12 @@
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
+### Data Visualization
+* [Awesome Javascript Data Visualization](https://github.com/0xNacho/Awesome-Javascript-Data-Visualization)
+* D3
+  - https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals 
+  - https://app.pluralsight.com/library/courses/geospatial-mapping-d3 
+
 ### [egghead.io](https://egghead.io/) - Bite-size video tutorials for badass web developers
 * [All courses](https://egghead.io/courses)
 * [Lessons](https://egghead.io/lessons)
@@ -162,9 +181,3 @@
 * Aurelia
   - https://app.pluralsight.com/library/courses/aurelia-fundamentals 
   - https://app.pluralsight.com/library/courses/building-applications-aurelia 
-
-### Data Visualization
-* [Awesome Javascript Data Visualization](https://github.com/0xNacho/Awesome-Javascript-Data-Visualization)
-* D3
-  - https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals 
-  - https://app.pluralsight.com/library/courses/geospatial-mapping-d3 
