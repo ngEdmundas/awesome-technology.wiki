@@ -4,6 +4,7 @@
 * [Serverless Framework](https://serverless.com/)
   - [on gitHub](https://github.com/serverless/serverless)
   - [Awesome Serverless Framework](https://github.com/JustServerless/awesome-serverless)
+  - [Releasing Serverless Framework V.1 & Fundraising](https://serverless.com/blog/releasing-serverless-framework-v1-and-fundraising/)
 * [Serverless Zone](https://serverless.zone/)
 * [The Serverless Cast](http://serverlesscast.io/)
 * https://paul.kinlan.me/serverless-sync-in-web-apps/
