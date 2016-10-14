@@ -38,6 +38,7 @@
 * [Why You Need Types](http://jaysoo.ca/2016/08/23/why-you-need-types/)
 * [ES6, var vs let](http://www.jstips.co/en/keyword-var-vs-let/)
 * [Javascript: Arrays vs Objects](http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/)
+* [Recursion in JavaScript with ES6, destructuring and rest/spread](https://hackernoon.com/recursion-in-javascript-with-es6-destructuring-and-rest-spread-4b22ae5998fa)
 
 ### [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
 
