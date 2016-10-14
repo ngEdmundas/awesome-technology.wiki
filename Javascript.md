@@ -119,6 +119,15 @@
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
+### [egghead.io](https://egghead.io/) - Bite-size video tutorials for badass web developers
+* [Javascript](https://egghead.io/technologies/js)
+* [React](https://egghead.io/technologies/react)
+* [Angular 2](https://egghead.io/technologies/angular2)
+* [RxJs](https://egghead.io/technologies/rx)
+* [NodeJS](https://egghead.io/technologies/node)
+* [Elm](https://egghead.io/technologies/elm)
+* [D3](https://egghead.io/technologies/d3)
+
 ### Pluralsight courses
 * [Tagged 'javascript' on Pluralsight](http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new)
 * ES6, ES2016, Typescript
