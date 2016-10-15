@@ -15,6 +15,7 @@
 * [Awesome R](https://awesome-r.com/) [on GitHub](https://github.com/qinwf/awesome-R)
 * [sparklyr — R interface for Apache Spark](http://spark.rstudio.com/)
   - [blog](https://blog.rstudio.org/2016/09/27/sparklyr-r-interface-for-apache-spark/)
+* [Tutorial: Scalable R on Spark with SparkR, sparklyr and RevoScaleR](http://blog.revolutionanalytics.com/2016/10/tutorial-scalable-r-on-spark.html)
 
 ### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/) (**Ju**lia, **Pyt**hon, **R**)
   - [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
