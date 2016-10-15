@@ -91,6 +91,9 @@
 * [PaddlePaddle](http://www.paddlepaddle.org/) by Baidu
   - **PA**rallel **D**istributed **D**eep **LE**arning
   - [on GitHub](https://github.com/baidu/Paddle)
+* [X.ai](https://x.ai/) - personal assistant who schedules meetings for you
+  - [User profile](https://my.x.ai/)
+  - [@xdotai(https://twitter.com/xdotai)
 
 ***
 
