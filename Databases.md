@@ -21,6 +21,7 @@
   - [How Twitch Uses PostgreSQL](https://blog.twitch.tv/how-twitch-uses-postgresql-c34aa9e56f58)
 * MySQL, MariaDB, Percona
   - [MariaDB](https://mariadb.org/)
+  - [MySQL 8.0: The end of MyISAM](https://www.percona.com/blog/2016/10/11/mysql-8-0-end-myisam/)
 * [ScyllaDB](http://www.scylladb.com/)
 * [Riak](http://basho.com/products/)
 * [Apache Cassandra](http://cassandra.apache.org/)
