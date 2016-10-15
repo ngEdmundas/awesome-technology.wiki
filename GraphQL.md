@@ -1,3 +1,11 @@
+[GraphQL](#graphql)
+* [GraphiQL](#graphiql)
+* [Relay](#relay)
+* [Apollo](#apollo)
+
+***
+
+### GraphQL
 * [GraphQL](http://graphql.org/)
 * [GraphQL Introduction](https://facebook.github.io/react/blog/2015/05/01/graphql-introduction.html)
 * [Awesome GraphQL](https://github.com/chentsulin/awesome-graphql)
@@ -27,37 +35,15 @@
 * [Your First GraphQL Server](https://medium.com/the-graphqlhub/your-first-graphql-server-3c766ab4f0a2)
 * [GraphQL - A Data Query Language](https://code.facebook.com/posts/1691455094417024/graphql-a-data-query-language/)
 * [GraphQL - Your Schema](https://www.infoq.com/news/2015/10/graphql-your-schema)
-* [GraphQL Relay Specification](https://facebook.github.io/relay/docs/graphql-relay-specification.html)
 * [GraphQL Dropwizard](https://github.com/shanshan4j/graphql-dropwizard)
 * [RethinkDB Example App (via GraphQL)](https://forums.meteor.com/t/rethinkdb-example-app-via-graphql/16141)
   - [A Meteor and RethinkDB Example Using GraphQL](https://github.com/AdamBrodzinski/Meteor-RethinkDB-GraphQL)
 * [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
  - [Your First GraphQL Server](https://medium.com/@clayallsopp/your-first-graphql-server-3c766ab4f0a2)
-* Relay
- - [Relay](https://facebook.github.io/relay/)
- - [Relay](https://github.com/facebook/relay) on GitHub
- - [Relay Technical Preview](https://facebook.github.io/react/blog/2015/08/11/relay-technical-preview.html)
- - Sample apps
-    + https://github.com/fbsamples/f8app 
-    + https://github.com/kriasoft/react-starter-kit 
-    + https://github.com/relayjs/relay-starter-kit 
- - Getting Started with React, GraphQL and Relay 
-    + https://www.sitepoint.com/getting-started-with-react-graphql-and-relay-part-1-of-2
-    + https://www.sitepoint.com/react-graphql-and-relay-part-2-of-2/ 
-* Apollo http://www.apollostack.com/ 
- - https://medium.com/apollo-stack 
- - [Apollo Client](http://dev.apollodata.com/)
- - Sample apps
-    + https://github.com/nnance/f8app-apollo 
-    + https://github.com/apollostack/GitHunt 
- - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.wm6hp8y67 
- - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
- - https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055#.rlkxtvkjt 
- - https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df#.lppcxbevx 
+* [Declarative Data Fetching with GraphQL](https://css-tricks.com/declarative-data-fetching-graphql/)
 * Lokka https://github.com/kadirahq/lokka 
 * Reindex https://www.reindex.io 
 * [DataLoader](https://github.com/facebook/dataloader)
-* [GraphiQL](http://graphql-swapi.parseapp.com/graphiql/)
 * [Dgraph](https://dgraph.io/) - Scalable, Distributed, Low Latency, High Throughput Graph Database (Written in Go)
 * https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037#.4skmxehuw 
 * https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b 
@@ -65,3 +51,37 @@
 * https://voice.kadira.io/adopting-graphql-2f00dfe0fda2 
 * https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.5sdd8ltnx 
 * https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux
+
+***
+
+### [GraphiQL](http://graphql-swapi.parseapp.com/graphiql/)
+
+***
+
+### Relay
+ - [Relay](https://facebook.github.io/relay/)
+ - [Relay](https://github.com/facebook/relay) on GitHub
+ - [Relay Technical Preview](https://facebook.github.io/react/blog/2015/08/11/relay-technical-preview.html)
+ - [GraphQL Relay Specification](https://facebook.github.io/relay/docs/graphql-relay-specification.html)
+ - Sample apps
+    + https://github.com/fbsamples/f8app 
+    + https://github.com/kriasoft/react-starter-kit 
+    + https://github.com/relayjs/relay-starter-kit 
+ - Getting Started with React, GraphQL and Relay 
+    + https://www.sitepoint.com/getting-started-with-react-graphql-and-relay-part-1-of-2
+    + https://www.sitepoint.com/react-graphql-and-relay-part-2-of-2/ 
+
+***
+
+### [Apollo](http://www.apollostack.com/)
+ - [Apollo Stack](https://medium.com/apollo-stack)
+ - [Apollo Client](http://dev.apollodata.com/)
+ - Sample apps
+    + https://github.com/nnance/f8app-apollo 
+    + https://github.com/apollostack/GitHunt 
+ - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.wm6hp8y67 
+ - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
+ - https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055#.rlkxtvkjt 
+ - https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df#.lppcxbevx
+
+***
