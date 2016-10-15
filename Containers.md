@@ -1,3 +1,11 @@
+* [Containers](#containers)
+  - [Docker](#docker)
+  - [CoreOS](#coreos)
+  - [Kubernetes](#kubernetes)
+  - [Red Hat Project Atomic](#red-hat-project-atomic)
+  - [Immutable Infrastructure](#immutable-infrastructure)
+
+### Containers
 * [Awesome Linux Containers](https://github.com/Friz-zy/awesome-linux-containers)
 * [Introduction to Containers](https://medium.com/flow-ci/introduction-to-containers-concept-pros-and-cons-orchestration-docker-and-other-alternatives-9a2f1b61132c)
 * [A List of Linux Container Software](http://jvns.ca/blog/2016/10/02/a-list-of-container-software/)
@@ -18,6 +26,7 @@
   - [Introducing Docker For Windows Server 2016](https://blog.docker.com/2016/09/dockerforws2016/)
 * [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
 * [How To Dockerize Vendor Apps Like Confluence](https://blog.docker.com/2016/10/dockerizing-confluence/)
+* [A checklist for Docker in the Enterprise](https://medium.com/zwischenzugs/a-checklist-for-docker-in-the-enterprise-d69f2ae3091b)
 * Pluralsight Courses
   - https://app.pluralsight.com/library/courses/docker-getting-started 
   - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
