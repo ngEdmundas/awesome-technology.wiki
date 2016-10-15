@@ -1,4 +1,15 @@
+[Machine Intelligence](#machine-intelligence)
+* [AI](#ai)
+* [Neural Networks](#neural-networks)
+* [Software](#software)
+* [Deep Learning](#deep-learning)
+
+***
+
+### Machine Intelligence
 [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
+
+***
 
 ### AI
 * [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
@@ -29,13 +40,18 @@
 * [The stupidity of Business Intelligence and why this ‘hot’ sector needs an A.I. overhaul](http://venturebeat.com/2016/10/01/the-stupidity-of-business-intelligence-and-why-this-hot-sector-needs-an-a-i-overhaul/)
 * [Can we open the black box of AI?](http://www.nature.com/news/can-we-open-the-black-box-of-ai-1.20731)
 
-### NN
+***
+
+### Neural Networks
 * [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn)
 * https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
 * [Convolutions with OpenCV and Python](http://www.pyimagesearch.com/2016/07/25/convolutions-with-opencv-and-python/)
 * [A Neural Network for Machine Translation, at Production Scale](https://research.googleblog.com/2016/09/a-neural-network-for-machine.html)
   - [Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/abs/1609.08144)
 * [Progressive neural networks](https://blog.acolyer.org/2016/10/11/progressive-neural-networks/) ([PDF](https://arxiv.org/pdf/1606.04671.pdf))
+* [Beyond Deep Learning – 3rd Generation Neural Nets](http://www.datasciencecentral.com/profiles/blogs/beyond-deep-learning-3rd-generation-neural-nets)
+
+***
 
 ### Software
 * [IBM Watson](http://www.ibm.com/watson/)
@@ -75,6 +91,8 @@
 * [PaddlePaddle](http://www.paddlepaddle.org/) by Baidu
   - **PA**rallel **D**istributed **D**eep **LE**arning
   - [on GitHub](https://github.com/baidu/Paddle)
+
+***
 
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
@@ -122,3 +140,5 @@
   8. [Generating Image Descriptions](https://arxiv.org/pdf/1412.2306v2.pdf) - 2014
   9. [Spatial Transformer Networks](https://arxiv.org/pdf/1506.02025.pdf) - 2015
 * docker pull floydhub/dl-docker - contains TensorFlow, Caffe, Theano, Lasagne, Torch, iPython/Jupyter, Nmpy, SciPy, Pandas, Scikit Learn, Matplotlib, CUDA, cuDNN, Ubuntu 14.01
+
+***
