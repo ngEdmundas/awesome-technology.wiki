@@ -81,6 +81,7 @@
   - [@yarnpkg](https://twitter.com/yarnpkg|)
   - [Yarn: A new package manager for JavaScript](https://code.facebook.com/posts/1840075619545360/yarn-a-new-package-manager-for-javascript/)
   - [Why I'm Working on Yarn](http://yehudakatz.com/2016/10/11/im-excited-to-work-on-yarn-the-new-js-package-manager-2/)
+  - [Yarn Roundup: What you need to know about Facebook’s new JS Package Manager](https://medium.com/statuscode/roundup-of-yarn-links-npm-javascript-abad6a5ddbf6#.k048mjrry)
 * [Babel](https://github.com/babel/babel)
 
 ***
