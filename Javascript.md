@@ -130,6 +130,7 @@
 * [Prototyping with AngularJS & Google Sheets](https://spin.atomicobject.com/2016/10/03/prototyping-angularjs-google-sheets/)
 * [Announcing the Ionic 2 Release Candidate!](http://blog.ionic.io/announcing-the-ionic-2-release-candidate/)
 * [Getting Started With Ionic: Cordova](https://code.tutsplus.com/tutorials/getting-started-with-ionic-cordova--cms-27023)
+* [Using the New Release of Angular 2’s Router 3.0.0](https://medium.com/@ladyleet/figured-this-would-help-yall-a-bit-if-i-walked-through-it-72910e1497e)
 
 ***
 
