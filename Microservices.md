@@ -6,6 +6,7 @@
 * [Armor](https://armor.labstack.com/) - Simple HTTP server, supports HTTP/2 and auto TLS, written in Go
   - [on GitHub](https://github.com/labstack/armor)
 * [Are microservices for you? You might be asking the wrong question.](https://www.oreilly.com/ideas/are-microservices-for-you-you-might-be-asking-the-wrong-question)
+* [An argument against REST in microservices](http://container-solutions.com/argument-rest-microservices/)
 * [Open API Initiative](https://openapis.org/)
   - [An Open API Initiative Update](https://www.infoq.com/articles/open-api-initiative-update)
   - [The OpenAPI Specification (fka The Swagger Specification)](https://github.com/OAI/OpenAPI-Specification)
