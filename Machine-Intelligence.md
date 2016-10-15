@@ -83,6 +83,10 @@
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
+* [Skymind](https://skymind.io/) - Deep Learning for Enterprise Level Applications
+  - [Deep Learning for Java](http://deeplearning4j.org/) - Open-Source, Distributed, Deep Learning Library for the JVM
+    + [on GitHub](https://github.com/deeplearning4j/deeplearning4j)
+  - [Skymind raises $3M to bring its Java deep-learning library to the masses](https://techcrunch.com/2016/09/28/skymind-raises-3m-to-bring-its-java-deep-learning-library-to-the-masses/)
 * [The Commoditization of Deep Learning](https://medium.com/@geoff.bradway/the-commoditization-of-deep-learning-92e65197e879#.smaywoj6b)
 * [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
