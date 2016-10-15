@@ -39,6 +39,7 @@
   - Your brain does not process information, retrieve knowledge or store memories. In short: your brain is not a computer
 * [The stupidity of Business Intelligence and why this ‘hot’ sector needs an A.I. overhaul](http://venturebeat.com/2016/10/01/the-stupidity-of-business-intelligence-and-why-this-hot-sector-needs-an-a-i-overhaul/)
 * [Can we open the black box of AI?](http://www.nature.com/news/can-we-open-the-black-box-of-ai-1.20731)
+* [The AI disruption wave](https://techcrunch.com/2016/10/13/the-ai-disruption-wave/)
 
 ***
 
