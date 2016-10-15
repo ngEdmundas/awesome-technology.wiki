@@ -36,7 +36,8 @@
 * CSS
   - [Awesome CSS](https://github.com/sotayamashita/awesome-css)
   - https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
-  - http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176 
+  - http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
+  - [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
 * Flexbox
   - [Flexbox Grid](http://flexboxgrid.com/)
   - [CSS Flexible Box Layout Module Level 1](https://www.w3.org/TR/css-flexbox/) by W3C
