@@ -5,10 +5,14 @@
   - [Red Hat Project Atomic](#red-hat-project-atomic)
   - [Immutable Infrastructure](#immutable-infrastructure)
 
+***
+
 ### Containers
 * [Awesome Linux Containers](https://github.com/Friz-zy/awesome-linux-containers)
 * [Introduction to Containers](https://medium.com/flow-ci/introduction-to-containers-concept-pros-and-cons-orchestration-docker-and-other-alternatives-9a2f1b61132c)
 * [A List of Linux Container Software](http://jvns.ca/blog/2016/10/02/a-list-of-container-software/)
+
+***
 
 ### Docker
 * [Awesome Docker](https://github.com/veggiemonk/awesome-docker)
@@ -43,8 +47,12 @@
 * [InfraKit](https://github.com/docker/infrakit)
   - [Introducing InfraKit, An Open Source Toolkit For Creating And Managing Declarative, Self-Healing Infrastructure](https://blog.docker.com/2016/10/introducing-infrakit-an-open-source-toolkit-for-declarative-infrastructure/)
 
+***
+
 ### CoreOS
 * [Awesome CoreOS](https://github.com/ramitsurana/awesome-coreos)
+
+***
 
 ### Kubernetes
 * [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
@@ -62,9 +70,15 @@
 * A Service Mesh for Kubernetes
   - [Part I: Top-Line Service Metrics](https://blog.buoyant.io/2016/10/04/a-service-mesh-for-kubernetes-part-i-top-line-service-metrics/)
 
+***
+
 ### [Red Hat Project Atomic](http://www.projectatomic.io/)
 * [on GitHub](https://github.com/projectatomic/)
 * http://thenewstack.io/project-atomic-creates-infrastructure-for-linux-containers/ 
 * http://thenewstack.io/five-things-going-red-hats-project-atomic/
 
+***
+
 ### [Immutable Infrastructure](http://thenewstack.io/a-brief-look-at-immutable-infrastructure-and-why-it-is-such-a-quest/)
+
+***
