@@ -1,11 +1,40 @@
+[Web Design](#web-design)
+* [Useful Docs and Guides for Front-End Developers](#useful-docs-and-guides-for-front-end-developers)
+* [Web Components, Polymer](#web-components)
+* [Material Design, Angular Material](#material-design-angular-material)
+* [CSS](#css)
+* [Flexbox](#flexbox)
+* [Cards](#cards)
+* [Grid](#grid)
+* [Fonts](#fonts)
+* [Icons](#icons)
+* [SVG](#svg)
+* [Pluralsight courses on UX and Web Design](#pluralsight-courses-on-ux-and-web-design)
+
+***
+
+### Web Design
 * [Awesome Web Design](https://github.com/nicolesaidy/awesome-web-design)
 * [The Ultimate List of Best Free Tools & Resources for Front-End Web Developers](https://medium.com/wd-tips-tricks/the-ultimate-list-of-best-free-tools-resources-for-front-end-web-developers-983c65de3300)
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
 * [The Complete List of User Experience (UX) Resources & Tools](https://medium.freecodecamp.com/the-complete-list-of-user-experience-ux-resources-tools-7af32aa129f6#.dvl3uuryo)
 * [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
-* [Web Components](http://webcomponents.org/)
 * [Welcome to HTML 5.2](http://developer.telerik.com/featured/welcome-to-html-5-2/)
-* [Useful Docs and Guides for Front-End Developers](https://medium.com/web-development-zone/useful-docs-and-guides-for-front-end-developers-6a13fc395783)
+* [Figma](https://www.figma.com/)
+  - [Figma challenges Adobe by trying to be the Google Docs of design](http://thenextweb.com/apps/2016/09/28/figma-challenges-adobe-with-real-time-collaboration-and-sensible-design-tools/)
+* Facebook [Origami](https://facebook.github.io/origami/)
+  - [Origami Community](https://www.facebook.com/groups/origami.community/)
+* [7 New Browser Based Tools for Designers](http://www.creativebloq.com/features/7-new-browser-based-tools-for-designers)
+* The Pursuit of Great Design
+  - [Design Principles](https://uxdesign.cc/the-pursuit-of-great-design-1-2-design-principles-5523616afee3)
+  - [Designing](https://medium.com/@max_yogoro/the-pursuit-of-great-design-2-2-designing-c090ef1413aa)
+* [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
+* Conversational Interfaces
+  - [What Would Alexa Do?](https://www.linkedin.com/pulse/what-would-alexa-do-tim-o-reilly) by Tim O'Reilly
+
+***
+
+### [Useful Docs and Guides for Front-End Developers](https://medium.com/web-development-zone/useful-docs-and-guides-for-front-end-developers-6a13fc395783)
   - [Superhero.js](http://superherojs.com/)
   - [Open Web CSS Reference](http://ref.openweb.io/CSS/)
   - [OverAPI.com](http://overapi.com/)
@@ -22,62 +51,82 @@
   - [PostCSS.parts](http://postcss.parts/)
   - [jQuery Quick API Reference](https://oscarotero.com/jquery/)
   - [Git Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html#loc=index;)
-* [Figma](https://www.figma.com/)
-  - [Figma challenges Adobe by trying to be the Google Docs of design](http://thenextweb.com/apps/2016/09/28/figma-challenges-adobe-with-real-time-collaboration-and-sensible-design-tools/)
+
+***
+
+### [Web Components](http://webcomponents.org/)
 * [Polymer](https://www.polymer-project.org)
   - [on GitHub](https://github.com/Polymer/polymer)
   - [Polymer 2.0 Preview](https://www.polymer-project.org/1.0/blog/2016-09-09-polymer-2.0)
   - [Polymer library](https://www.polymer-project.org/1.0/docs/devguide/feature-overview)
   - [Polymer App Toolbox](https://www.polymer-project.org/1.0/toolbox/)
-* Material Design, Angular Material
-  - [Materialize](http://materializecss.com/)
-* Facebook [Origami](https://facebook.github.io/origami/)
-  - [Origami Community](https://www.facebook.com/groups/origami.community/)
-* CSS
-  - [Awesome CSS](https://github.com/sotayamashita/awesome-css)
-  - https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
-  - http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
-  - [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
-* Flexbox
-  - [Flexbox Grid](http://flexboxgrid.com/)
-  - [CSS Flexible Box Layout Module Level 1](https://www.w3.org/TR/css-flexbox/) by W3C
-  - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-  - [Grd](https://1000ch.github.io/grd/)
-  - [Bulma](http://bulma.io/)
-  - [Flexbox Patterns](http://www.flexboxpatterns.com/home)
-  - [Flexbox Editor](http://briandiehr.com/#/layout-editor)
-  - [Playground](http://codepen.io/enxaneta/details/adLPwv)
-  - [Flex-grow 9999 Hack](http://joren.co/flex-grow-9999-hack/)
-  * [Fukol](https://github.com/Heydon/fukol-grids)
-* Cards
-  - http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/
-  - [Designing Card-Based User Interfaces](https://www.smashingmagazine.com/2016/10/designing-card-based-user-interfaces/)
-* Grid
-  - [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C
-  - [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
-  - [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
-* http://www.creativebloq.com/features/7-new-browser-based-tools-for-designers
-* Fonts
-  - [OpenType](https://www.microsoft.com/typography/otspec/)
+
+***
+
+### Material Design, Angular Material
+* [Materialize](http://materializecss.com/)
+* [Eight don’ts for your Material Design app](https://blog.prototypr.io/common-material-design-bad-practices-to-avoid-b7995f251329)
+
+***
+
+### CSS
+* [Awesome CSS](https://github.com/sotayamashita/awesome-css)
+* https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
+* http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
+* [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
+
+***
+
+### Flexbox
+* [Flexbox Grid](http://flexboxgrid.com/)
+* [CSS Flexible Box Layout Module Level 1](https://www.w3.org/TR/css-flexbox/) by W3C
+* [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [Grd](https://1000ch.github.io/grd/)
+* [Bulma](http://bulma.io/)
+* [Flexbox Patterns](http://www.flexboxpatterns.com/home)
+* [Flexbox Editor](http://briandiehr.com/#/layout-editor)
+* [Playground](http://codepen.io/enxaneta/details/adLPwv)
+* [Flex-grow 9999 Hack](http://joren.co/flex-grow-9999-hack/)
+* [Fukol](https://github.com/Heydon/fukol-grids)
+
+***
+
+### Cards
+* http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/
+* [Designing Card-Based User Interfaces](https://www.smashingmagazine.com/2016/10/designing-card-based-user-interfaces/)
+
+***
+
+### Grid
+* [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C
+* [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+* [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
+
+***
+
+### Fonts
+* [OpenType](https://www.microsoft.com/typography/otspec/)
     + [Introducing OpenType Variable Fonts](https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369)
     + [Variable fonts, a new kind of font for flexible design](http://blog.typekit.com/2016/09/14/variable-fonts-a-new-kind-of-font-for-flexible-design/)
-  - [Google Noto Fonts](https://www.google.com/get/noto/)
+* [Google Noto Fonts](https://www.google.com/get/noto/)
     + [Google and Monotype launch Noto, an open-source typeface family for all the world’s languages](http://www.itsnicethat.com/news/google-monotype-noto-type-family-061016)
-* The Pursuit of Great Design
-  - [Design Principles](https://uxdesign.cc/the-pursuit-of-great-design-1-2-design-principles-5523616afee3)
-  - [Designing](https://medium.com/@max_yogoro/the-pursuit-of-great-design-2-2-designing-c090ef1413aa)
-* [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
-* Conversational Interfaces
-  - [What Would Alexa Do?](https://www.linkedin.com/pulse/what-would-alexa-do-tim-o-reilly) by Tim O'Reilly
-* Icons
-  - [Tips for Using Icons in Your App](https://uxplanet.org/tips-for-using-icons-in-your-app-541a6728e7d4#.rx40tkujs)
-* SVG
-  - [The SVG `path` Syntax: An Illustrated Guide](https://css-tricks.com/svg-path-syntax-illustrated-guide/)
+
+***
+
+### Icons
+* [Tips for Using Icons in Your App](https://uxplanet.org/tips-for-using-icons-in-your-app-541a6728e7d4#.rx40tkujs)
+
+***
+
+### SVG
+* [The SVG `path` Syntax: An Illustrated Guide](https://css-tricks.com/svg-path-syntax-illustrated-guide/)
 * [Paper.js](http://paperjs.org/) - The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas
   - [on GitHub](https://github.com/paperjs/paper.js)
   - [Getting Started With Paper.js](https://code.tutsplus.com/series/getting-started-with-paperjs--cms-1057)
     + [Projects and Items](https://code.tutsplus.com/tutorials/getting-started-with-paperjs-projects-and-items--cms-26481)
 * [Visual and Motion Design Work of Ben Mingo](http://abduzeedo.com/visual-and-motion-design-work-ben-mingo)
+
+***
 
 ### Pluralsight courses on UX and Web Design
 * UX
@@ -95,4 +144,6 @@
   - https://app.pluralsight.com/library/courses/css-animation-with-transition-and-transform 
 * FlexBox
   - https://app.pluralsight.com/library/courses/css-flexbox-fundamentals-2319 
-  - https://app.pluralsight.com/library/courses/modern-web-layout-flexbox-css-grid 
+  - https://app.pluralsight.com/library/courses/modern-web-layout-flexbox-css-grid
+
+***
