@@ -11,6 +11,8 @@
   - [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
   - [Pluralsight courses](#pluralsight-courses)
 
+***
+
 ### Javascript
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
 * Promises
@@ -42,6 +44,8 @@
 * [Hyper.app](https://hyper.is/) - JS/HTML/CSS Terminal
   - [on GitHub](https://github.com/zeit/hyper)
 
+***
+
 ### ES6, ES2016, TypeScript
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
 * [ES6 for Everyone!](https://es6.io/)
@@ -53,7 +57,11 @@
 * [Javascript: Arrays vs Objects](http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/)
 * [Recursion in JavaScript with ES6, destructuring and rest/spread](https://hackernoon.com/recursion-in-javascript-with-es6-destructuring-and-rest-spread-4b22ae5998fa)
 
+***
+
 ### [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
+
+***
 
 ### Package Managers
 * [Awesome WebPack](https://github.com/d3viant0ne/awesome-webpack)
@@ -75,7 +83,13 @@
   - [Why I'm Working on Yarn](http://yehudakatz.com/2016/10/11/im-excited-to-work-on-yarn-the-new-js-package-manager-2/)
 * [Babel](https://github.com/babel/babel)
 
+***
+
 ### Tools
+* [Front-end Frameworks](http://stateofjs.com/2016/frontend/)
+  - You can't go wrong with React
+  - Vue is the new up-and-comer
+  - Angular 2 > Angular
 * [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
@@ -99,7 +113,11 @@
   - [Teaspoon](https://github.com/jquense/teaspoon)
   - [Ava](https://github.com/sindresorhus/ava)
 
+***
+
 ### [Meteor links](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
+
+***
 
 ### Angular 2, Ionic 2
 * https://angular.io/ 
@@ -112,12 +130,18 @@
 * [Prototyping with AngularJS & Google Sheets](https://spin.atomicobject.com/2016/10/03/prototyping-angularjs-google-sheets/)
 * [Announcing the Ionic 2 Release Candidate!](http://blog.ionic.io/announcing-the-ionic-2-release-candidate/)
 
+***
+
 ### Aurelia
  * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/
+
+***
 
 ### [Vue.js](http://vuejs.org)
 * [Weex: A framework for building Mobile cross-platform UI](https://alibaba.github.io/weex/) by Alibaba
 * [Vue.js Crowdfunding on Patreon](https://www.patreon.com/evanyou)
+
+***
 
 ### Frameworks
 * [Inferno](https://github.com/trueadm/inferno/tree/dev)
@@ -132,11 +156,15 @@
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
+***
+
 ### Data Visualization
 * [Awesome Javascript Data Visualization](https://github.com/0xNacho/Awesome-Javascript-Data-Visualization)
 * D3
   - https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals 
   - https://app.pluralsight.com/library/courses/geospatial-mapping-d3 
+
+***
 
 ### [egghead.io](https://egghead.io/) - Bite-size video tutorials for badass web developers
 * [All courses](https://egghead.io/courses)
@@ -153,6 +181,8 @@
 * [CSS](https://egghead.io/technologies/css)
 * [Tools](https://egghead.io/technologies/otherjs)
 * [User created playlists](https://egghead.io/playlists)
+
+***
 
 ### Pluralsight courses
 * [Tagged 'javascript' on Pluralsight](http://app.pluralsight.com/tag/javascript?pageSize=48&sort=new)
@@ -181,3 +211,5 @@
 * Aurelia
   - https://app.pluralsight.com/library/courses/aurelia-fundamentals 
   - https://app.pluralsight.com/library/courses/building-applications-aurelia 
+
+***
