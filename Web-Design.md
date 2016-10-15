@@ -32,6 +32,7 @@
 * Conversational Interfaces
   - [What Would Alexa Do?](https://www.linkedin.com/pulse/what-would-alexa-do-tim-o-reilly) by Tim O'Reilly
 * [Open Images dataset](https://github.com/openimages/dataset)
+* [Essential design trends, October 2016](http://www.webdesignerdepot.com/2016/10/essential-design-trends-october-2016/)
 
 ***
 
