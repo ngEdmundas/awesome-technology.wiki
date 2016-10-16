@@ -1,8 +1,10 @@
-* [RethinkDB links](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
+### Databases
 * [Awesome DB](https://github.com/numetriclabz/awesome-db)
 * [When to Choose SQL and When to Choose NoSQL](https://blog.jooq.org/2016/09/28/when-to-choose-sql-and-when-to-choose-nosql/)
+* [Databases 101: ACID, MVCC vs Locks, Transaction Isolation Levels, and Concurrency](http://ithare.com/databases-101-acid-mvcc-vs-locks-transaction-isolation-levels-and-concurrency/)
 * [DB-engines](http://db-engines.com/en/)
   - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
+* [**RethinkDB links**](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [Firebase](http://firebase.com)
   - [Firebase alternatives](https://github.com/este/este/issues/916)
   - [Reasons not to Use Firebase](https://crisp.im/blog/why-you-should-never-use-firebase-realtime-database/)
