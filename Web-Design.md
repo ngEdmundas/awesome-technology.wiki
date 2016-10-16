@@ -93,6 +93,7 @@
 * https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
 * http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
 * [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
+* [Pure CSS Content Filter](http://csswizardry.com/2016/10/pure-css-content-filter/)
 
 ***
 
