@@ -36,6 +36,7 @@
 * [Essential design trends, October 2016](http://www.webdesignerdepot.com/2016/10/essential-design-trends-october-2016/)
 * [4 UX mistakes almost every designer makes](http://www.webdesignerdepot.com/2016/10/4-ux-mistakes-almost-every-designer-makes/)
 * [Progressive enhancement isn’t dead, but it smells funny](https://nolanlawson.com/2016/10/13/progressive-enhancement-isnt-dead-but-it-smells-funny/)
+* [Jared Spool on UX Design](https://blog.intercom.com/jared-spool-on-ux-design/)
 
 ***
 
@@ -94,6 +95,8 @@
 * http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
 * [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
 * [Pure CSS Content Filter](http://csswizardry.com/2016/10/pure-css-content-filter/)
+* [BEM](http://getbem.com/) - Block Element Modifier
+* [Simple Style Sheets](https://medium.engineering/simple-style-sheets-c3b588867899)
 
 ***
 
