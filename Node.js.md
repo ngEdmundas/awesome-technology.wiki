@@ -14,3 +14,6 @@
 * [Introducing NodeJS-Dashboard](https://formidable.com/blog/2016/10/12/introducing-nodejs-dashboard/)
   - [on GitHub](https://github.com/FormidableLabs/nodejs-dashboard)
 
+***
+
+### [µWebSockets](https://github.com/uWebSockets/uWebSockets) - Highly scalable WebSocket server & client library
