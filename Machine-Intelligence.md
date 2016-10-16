@@ -40,6 +40,7 @@
 * [The stupidity of Business Intelligence and why this ‘hot’ sector needs an A.I. overhaul](http://venturebeat.com/2016/10/01/the-stupidity-of-business-intelligence-and-why-this-hot-sector-needs-an-a-i-overhaul/)
 * [Can we open the black box of AI?](http://www.nature.com/news/can-we-open-the-black-box-of-ai-1.20731)
 * [The AI disruption wave](https://techcrunch.com/2016/10/13/the-ai-disruption-wave/)
+* [Real AI products arrive](https://www.oreilly.com/ideas/real-ai-products-arrive) (O'Reilly Bots Podcast)
 
 ***
 
@@ -96,6 +97,7 @@
 * [X.ai](https://x.ai/) - personal assistant who schedules meetings for you
   - [User profile](https://my.x.ai/)
   - [@xdotai(https://twitter.com/xdotai)
+* [Vesper](https://www.vesper.ai/) - A superhuman assistant for 5% of the cost
 
 ***
 
