@@ -35,6 +35,7 @@
 * [Open Images dataset](https://github.com/openimages/dataset)
 * [Essential design trends, October 2016](http://www.webdesignerdepot.com/2016/10/essential-design-trends-october-2016/)
 * [4 UX mistakes almost every designer makes](http://www.webdesignerdepot.com/2016/10/4-ux-mistakes-almost-every-designer-makes/)
+* [Progressive enhancement isn’t dead, but it smells funny](https://nolanlawson.com/2016/10/13/progressive-enhancement-isnt-dead-but-it-smells-funny/)
 
 ***
 
