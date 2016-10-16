@@ -27,3 +27,4 @@
 * [Watch all six episodes of the series Trust Disrupted: Bitcoin and the Blockchain](https://techcrunch.com/2016/10/15/watch-all-six-episodes-of-our-series-trust-disrupted-bitcoin-and-the-blockchain/)
   - [Trust Disrupted](https://techcrunch.com/video/trust-disrupted/)
   - [on YouTube](https://www.youtube.com/playlist?list=PLHRxVckaE8daSH4OEReWshCKWu3iIOIS-)
+* [Why Blockchain Won’t Disrupt Banks First](http://www.coindesk.com/blockchain-wont-disrupt-banks-first/)
