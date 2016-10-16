@@ -10,6 +10,7 @@
   - [Data Visualization](#data-visualization)
   - [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
   - [Pluralsight courses](#pluralsight-courses)
+  - [Open Source Collective](#open-source-collective)
 
 ***
 
@@ -76,6 +77,8 @@
     + [What’s new in webpack dev server 2.0](https://medium.com/webpack/whats-new-in-webpack-dev-server-2-0-a66848c3679)
   - [WebPack tree shaking](http://www.2ality.com/2015/12/webpack-tree-shaking.html)
   - [WebPack loaders](https://webpack.github.io/docs/list-of-loaders.html)
+  - [Sustaining webpack for the future: Part 1](https://medium.com/webpack/sustaining-webpack-for-the-future-part-1-32bea7f9e8a2)
+    + [WebPack Open Collective](https://opencollective.com/webpack)
 * [Yarn](https://yarnpkg.com/) - a collaboration between Facebook, Exponent, Google, and Tilde
   - [on GitHub](https://github.com/yarnpkg/yarn)
   - [@yarnpkg](https://twitter.com/yarnpkg|)
@@ -84,7 +87,9 @@
   - [Yarn Roundup: What you need to know about Facebook’s new JS Package Manager](https://medium.com/statuscode/roundup-of-yarn-links-npm-javascript-abad6a5ddbf6)
   - [Meet Yarn: Your New Package Manager](https://laracasts.com/lessons/meet-yarn-your-new-package-manager) (video)
   - [Questions I wish Yarn had answered on day one](https://medium.com/@boennemann/questions-i-wish-yarn-had-answered-on-day-1-ec0db7458107)
-* [Yarn Package Manager: An Improvement over npm](https://scotch.io/tutorials/yarn-package-manager-an-improvement-over-npm)
+  - [Yarn Package Manager: An Improvement over npm](https://scotch.io/tutorials/yarn-package-manager-an-improvement-over-npm)
+  - [Avoid yarn for packages for now and fully enjoy its benefits for application development](https://medium.com/@boennemann/avoid-yarn-for-packages-and-fully-enjoy-its-benefits-for-application-development-8bdd4deb33cf#.ebmfn4cj7)
+  - [Replacing npm with Yarn](https://dev.to/bugsnag/replacing-npm-with-yarn)
 * [Babel](https://github.com/babel/babel)
 
 ***
@@ -220,3 +225,5 @@
   - https://app.pluralsight.com/library/courses/building-applications-aurelia 
 
 ***
+
+### [Open Source Collective](https://opencollective.com/opensource)
