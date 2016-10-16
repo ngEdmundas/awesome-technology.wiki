@@ -19,6 +19,7 @@
 * [The React.js Way: Getting Started Tutorial](https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
 * [Comprehensive Beginner’s Guide to ReactJS](http://antjanus.com/blog/web-development-tutorials/front-end-development/comprehensive-beginners-guide-to-reactjs/)
 * [How to handle state in React](https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c)
+* [Helpful principles when starting with React](http://ignaciochavez.com/helpful-principles-starting-react/)
 * [Mixins Considered Harmful](https://facebook.github.io/react/blog/2016/07/13/mixins-considered-harmful.html)
 * [React Rocks](https://react.rocks/)
 * [The 5 Types of React Application State](http://jamesknelson.com/5-types-react-application-state/)
