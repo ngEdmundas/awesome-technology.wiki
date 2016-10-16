@@ -34,3 +34,4 @@
 * MongoDB
   - [MongoDB: The Good, The Bad, and The Ugly](https://dzone.com/articles/mongodb-the-good-the-bad-and-the-ugly)
 * [Noms](https://github.com/attic-labs/noms) - versioned, forkable, syncable database
+* [Git as a NoSql database](https://www.kenneth-truyers.net/2016/10/13/git-nosql-database/)
