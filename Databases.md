@@ -33,3 +33,4 @@
   - [Working with SQLite Databases using Python and Pandas](https://www.dataquest.io/blog/python-pandas-databases/)
 * MongoDB
   - [MongoDB: The Good, The Bad, and The Ugly](https://dzone.com/articles/mongodb-the-good-the-bad-and-the-ugly)
+* [Noms](https://github.com/attic-labs/noms) - versioned, forkable, syncable database
