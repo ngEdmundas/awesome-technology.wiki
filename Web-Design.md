@@ -1,5 +1,6 @@
 [Web Design](#web-design)
 * [Useful Docs and Guides for Front-End Developers](#useful-docs-and-guides-for-front-end-developers)
+* [Top 10 Front-End Frameworks of 2016](#top-10-front-end-frameworks-of-2016)
 * [Web Components, Polymer](#web-components)
 * [Material Design, Angular Material](#material-design-angular-material)
 * [CSS](#css)
@@ -20,7 +21,6 @@
 * [The Complete List of User Experience (UX) Resources & Tools](https://medium.freecodecamp.com/the-complete-list-of-user-experience-ux-resources-tools-7af32aa129f6#.dvl3uuryo)
 * [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
 * [Welcome to HTML 5.2](http://developer.telerik.com/featured/welcome-to-html-5-2/)
-* [Top 10 Front-End Frameworks of 2016](https://www.keycdn.com/blog/front-end-frameworks/)
 * [Figma](https://www.figma.com/)
   - [Figma challenges Adobe by trying to be the Google Docs of design](http://thenextweb.com/apps/2016/09/28/figma-challenges-adobe-with-real-time-collaboration-and-sensible-design-tools/)
 * Facebook [Origami](https://facebook.github.io/origami/)
@@ -55,6 +55,20 @@
   - [PostCSS.parts](http://postcss.parts/)
   - [jQuery Quick API Reference](https://oscarotero.com/jquery/)
   - [Git Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html#loc=index;)
+
+***
+
+### [Top 10 Front-End Frameworks of 2016](https://www.keycdn.com/blog/front-end-frameworks/)
+  1. [Bootstrap](http://getbootstrap.com/)
+  2. [Semantic-UI](http://semantic-ui.com/)
+  3. [Foundation](http://foundation.zurb.com/)
+  4. [Materialize](http://materializecss.com/)
+  5. [Material UI](http://www.material-ui.com/#/)
+  6. [Pure](http://purecss.io/)
+  7. [Skeleton](http://getskeleton.com/)
+  8. [UIKit](http://getuikit.com/)
+  9. [Milligram](https://milligram.github.io/)
+  10. [Susy](http://susy.oddbird.net/)
 
 ***
 
