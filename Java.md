@@ -10,6 +10,7 @@
   - [9 Things in JDK 9 That Aren’t Jigsaw](https://dzone.com/articles/9-things-in-jdk-9-that-arent-jigsaw)
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
+  - [20 JavaFX real-world applications](https://jaxenter.com/20-javafx-real-world-applications-123653.html)
 * [MigLayout](http://www.miglayout.com/)
   - [on GitHub](https://github.com/mikaelgrev/miglayout)
   - [MigLayout Cheatsheet](http://www.miglayout.com/cheatsheet.html)
