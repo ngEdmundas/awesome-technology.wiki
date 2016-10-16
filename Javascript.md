@@ -84,6 +84,7 @@
   - [Yarn Roundup: What you need to know about Facebook’s new JS Package Manager](https://medium.com/statuscode/roundup-of-yarn-links-npm-javascript-abad6a5ddbf6)
   - [Meet Yarn: Your New Package Manager](https://laracasts.com/lessons/meet-yarn-your-new-package-manager) (video)
   - [Questions I wish Yarn had answered on day one](https://medium.com/@boennemann/questions-i-wish-yarn-had-answered-on-day-1-ec0db7458107)
+* [Yarn Package Manager: An Improvement over npm](https://scotch.io/tutorials/yarn-package-manager-an-improvement-over-npm)
 * [Babel](https://github.com/babel/babel)
 
 ***
