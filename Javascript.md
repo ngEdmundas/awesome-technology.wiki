@@ -83,6 +83,7 @@
   - [Why I'm Working on Yarn](http://yehudakatz.com/2016/10/11/im-excited-to-work-on-yarn-the-new-js-package-manager-2/)
   - [Yarn Roundup: What you need to know about Facebook’s new JS Package Manager](https://medium.com/statuscode/roundup-of-yarn-links-npm-javascript-abad6a5ddbf6)
   - [Meet Yarn: Your New Package Manager](https://laracasts.com/lessons/meet-yarn-your-new-package-manager) (video)
+  - [Questions I wish Yarn had answered on day one](https://medium.com/@boennemann/questions-i-wish-yarn-had-answered-on-day-1-ec0db7458107)
 * [Babel](https://github.com/babel/babel)
 
 ***
