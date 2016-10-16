@@ -10,6 +10,7 @@
 ### [Julia](http://julialang.org/)
 * [JuliaBox](https://juliabox.org/)
 * [Julia: A Fast Language for Numerical Computing](https://sinews.siam.org/DetailsPage/tabid/607/ArticleID/744/Julia-A-Fast-Language-for-Numerical-Computing.aspx)
+* [Julia 0.5 Highlights](http://julialang.org/blog/2016/10/julia-0.5-highlights)
 
 ### R - [The R Project for Statistical Computing](http://www.r-project.org/)
 * [Awesome R](https://awesome-r.com/) [on GitHub](https://github.com/qinwf/awesome-R)
