@@ -16,6 +16,7 @@
 
 ### Javascript
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
+* [How it feels to learn JavaScript in 2016](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f)
 * Promises
   - [Three Javascript performance fundamentals that make Bluebird fast](https://reaktor.com/blog/javascript-performance-fundamentals-make-bluebird-fast/)
   - [A quick guide to JavaScript Promises](https://www.twilio.com/blog/2016/10/guide-to-javascript-promises.html)
