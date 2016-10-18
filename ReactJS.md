@@ -5,6 +5,9 @@
 * [React FAQ](https://github.com/timarney/react-faq)
 * YouTube channels
   - [KnowThen.com](https://www.youtube.com/channel/UC4nNCN49Fxexd30qtbzPDkg)
+* [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux) wiki pages
+* [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL) wiki pages
+* [React Axiom](https://hackernoon.com/introducing-react-axiom-84bf37a50adb)
 * [Exponent](https://exponentjs.com/)
 * [Draft.js](https://facebook.github.io/draft-js/) by Facebook
   - [on GitHub](https://github.com/facebook/draft-js)
