@@ -50,8 +50,13 @@
 
 ***
 
-### CoreOS
+### [CoreOS](https://coreos.com/) ([on GitHub](https://github.com/coreos/))
 * [Awesome CoreOS](https://github.com/ramitsurana/awesome-coreos)
+* [etcd](https://github.com/coreos/etcd/) - Consensus & Discovery
+* [rkt](https://github.com/coreos/rkt/) - Container Engine
+* [clair](https://github.com/coreos/clair/) - Vulnerability Analysis
+* [flannel](https://github.com/coreos/flannel/) - Networking
+* [CoreOS and Redspread Join to Extend Kubernetes](https://coreos.com/blog/coreos-welcomes-redspread.html)
 
 ***
 
