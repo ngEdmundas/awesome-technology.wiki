@@ -1,5 +1,6 @@
 [Redux](http://redux.js.org/)
 * [React-redux](https://github.com/reactjs/react-redux)
+* [Awesome Redux](https://github.com/xgrommx/awesome-redux)
 * [Awesome Redux](https://github.com/brillout/awesome-redux)
 * [Redux like Dan Abramov](https://medium.com/@hackupstate/redux-like-dan-abramov-7f4184979219)
 * [3 Simple steps to improve React Redux Code](https://www.ckl.io/blog/3-simple-steps-to-improve-react-redux-code/)
@@ -10,3 +11,4 @@
 * [You might not neeed Redux](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
 * [Avoiding Accidental Complexity When Structuring Your App State](https://hackernoon.com/avoiding-accidental-complexity-when-structuring-your-app-state-6e6d22ad5e2a)
 * [My journey toward a maintainable project structure for React/Redux](https://medium.com/@mmazzarolo/my-journey-toward-a-maintainable-project-structure-for-react-redux-b05dfd999b5)
+* [Redux Step by Step: A Simple and Robust Workflow for Real Life Apps](https://hackernoon.com/redux-step-by-step-a-simple-and-robust-workflow-for-real-life-apps-1fdf7df46092)
