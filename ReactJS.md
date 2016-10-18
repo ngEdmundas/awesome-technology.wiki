@@ -7,7 +7,9 @@
   - [KnowThen.com](https://www.youtube.com/channel/UC4nNCN49Fxexd30qtbzPDkg)
 * [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native) wiki pages
 * [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux) wiki pages
-* [React Axiom](https://hackernoon.com/introducing-react-axiom-84bf37a50adb)
+* [React Axiom](http://react-axiom.com/) by [@wrgoto](https://twitter.com/wrgoto) from [@periscopeco](https://twitter.com/periscopeco)
+  - [on gitHub](https://github.com/wgoto/react-axiom)
+  - [Introducing React Axiom](https://hackernoon.com/introducing-react-axiom-84bf37a50adb)
 * [Exponent](https://exponentjs.com/)
 * [Draft.js](https://facebook.github.io/draft-js/) by Facebook
   - [on GitHub](https://github.com/facebook/draft-js)
