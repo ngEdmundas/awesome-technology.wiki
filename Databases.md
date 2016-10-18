@@ -35,3 +35,8 @@
   - [MongoDB: The Good, The Bad, and The Ugly](https://dzone.com/articles/mongodb-the-good-the-bad-and-the-ugly)
 * [Noms](https://github.com/attic-labs/noms) - versioned, forkable, syncable database
 * [Git as a NoSql database](https://www.kenneth-truyers.net/2016/10/13/git-nosql-database/)
+* [Datanet](http://datanet.co/)
+  - [Datanet: A New CRDT Database That Let's You Do Bad Bad Things To Distributed Data](http://highscalability.com/blog/2016/10/17/datanet-a-new-crdt-database-that-lets-you-do-bad-bad-things.html)
+  - [CRDT](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type) - Conflict-free replicated data type
+  - [Readings in conflict-free replicated data types](http://christophermeiklejohn.com/crdt/2014/07/22/readings-in-crdts.html)
+  - [Strong Eventual Consistency and Conflict-free Replicated Data Types](https://www.microsoft.com/en-us/research/video/strong-eventual-consistency-and-conflict-free-replicated-data-types/) (video) by Marc Shapiro
