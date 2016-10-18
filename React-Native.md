@@ -1,11 +1,16 @@
 # React Native
 * [React Native](https://facebook.github.io/react-native/) by Facebook
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
+* [Docs](https://facebook.github.io/react-native/docs/getting-started.html)
+  - [Using Navigators](https://facebook.github.io/react-native/docs/using-navigators.html)
+  - [NavigatorIOS](https://facebook.github.io/react-native/docs/navigatorios.html)
 * [The React Native Log](https://medium.com/the-react-native-log)
 * [React Native for Web](https://github.com/necolas/react-native-web)
 * [NativeBase](https://scotch.io/tutorials/nativebase-the-missing-piece-of-react-native%E2%80%8B)
 * [A Glimpse Into The Future With React Native For Web](https://www.smashingmagazine.com/2016/08/a-glimpse-into-the-future-with-react-native-for-web/)
 * [The Dawn of React Native](http://thefullstack.xyz/react-native/)
+* [Interacting with APIs Using React Native Fetch](https://medium.com/@yoniweisbrod/interacting-with-apis-using-react-native-fetch-9733f28566bb#.2g2vvycp9)
+* [Things I Wish I Were Told About React Native](http://ruoyusun.com/2015/11/01/things-i-wish-i-were-told-about-react-native.html)
 * [How React Native Dies](http://codecookbook.co/text/how-react-native-dies/)
 * [Creating Universal Windows Apps With React Native](https://www.smashingmagazine.com/2016/10/creating-universal-windows-apps-with-react-native/)
 * [React Native: Idea to Product in One Week](https://medium.com/adjust-creative/prototyping-with-react-native-an-idea-to-production-in-one-week-3a6b4f474897)
