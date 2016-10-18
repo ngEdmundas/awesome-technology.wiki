@@ -72,6 +72,8 @@
     1. [Part One: Basics](https://medium.com/@camrongodbout/tensorflow-in-a-nutshell-part-one-basics-3f4403709c9d)
     2. [Part Two: Hybrid Learning](https://medium.com/@camrongodbout/tensorflow-in-a-nutshell-part-two-hybrid-learning-98c121d35392)
   + http://camron.xyz/
+* [Google Translate](https://translate.google.com/)
+  - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
 * [Facebook Torch](http://torch.ch)
   + [Awesome Torch](https://github.com/carpedm20/awesome-torch)
 * [Facebook FastText](https://github.com/facebookresearch/fastText)
