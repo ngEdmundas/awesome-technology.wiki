@@ -16,6 +16,9 @@
 
 ### Javascript
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
+* [JS Foundation](https://js.foundation/)
+  - [Projects](https://js.foundation/projects/)
+  - [The Linux Foundation Unites JavaScript Community for Open Web Development](https://js.foundation/announcements/2016/10/17/Linux-Foundation-Unites-JavaScript-Community-Open-Web-Development/)
 * [Vanilla JS](http://vanilla-js.com/)
 * [How it feels to learn JavaScript in 2016](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f)
   - [on HackerNews](https://news.ycombinator.com/item?id=12628921)
