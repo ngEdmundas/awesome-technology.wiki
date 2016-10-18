@@ -23,6 +23,7 @@
   - [Chain Open Standard](http://chain.com/os/)
 * Nasdaq Linq
   - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
+* [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
 * [Watch all six episodes of the series Trust Disrupted: Bitcoin and the Blockchain](https://techcrunch.com/2016/10/15/watch-all-six-episodes-of-our-series-trust-disrupted-bitcoin-and-the-blockchain/)
   - [Trust Disrupted](https://techcrunch.com/video/trust-disrupted/)
