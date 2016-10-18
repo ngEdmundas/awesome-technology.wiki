@@ -7,6 +7,7 @@
 * [**RethinkDB links**](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [Firebase](http://firebase.com)
   - [Firebase alternatives](https://github.com/este/este/issues/916)
+  - [Google launches Firebase Cloud Messaging for the web](http://venturebeat.com/2016/10/17/google-launches-firebase-cloud-messaging-for-the-web/)
   - [Reasons not to Use Firebase](https://crisp.im/blog/why-you-should-never-use-firebase-realtime-database/)
 * ArangoDB - document, graph, key/value NoSQL DB
   - [AQL - SQL-like query language](https://docs.arangodb.com/3.0/AQL/index.html)
