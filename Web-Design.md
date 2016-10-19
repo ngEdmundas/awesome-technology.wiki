@@ -117,6 +117,11 @@
 ### Cards
 * http://thenextweb.com/dd/2015/07/15/the-future-of-cards-in-web-design/
 * [Designing Card-Based User Interfaces](https://www.smashingmagazine.com/2016/10/designing-card-based-user-interfaces/)
+* [Why cards are the future of the web](https://blog.intercom.com/why-cards-are-the-future-of-the-web/)
+* [Twitter Cards](https://blog.twitter.com/2012/twitter-cards)
+* [Bootcards](http://bootcards.org/) ([@bootcards](https://twitter.com/bootcards))
+  - [on GitHub](https://github.com/bootcards/bootcards)
+  - [Introducing Bootcards: Bootstrap Cards Made Easy](https://www.sitepoint.com/introducing-bootcards-bootstrap-cards-made-easy/)
 
 ***
 
