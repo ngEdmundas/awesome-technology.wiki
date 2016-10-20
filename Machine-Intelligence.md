@@ -111,6 +111,8 @@
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
+* [4 Google data sets to kickstart machine learning](http://www.infoworld.com/article/3131515/artificial-intelligence/4-google-data-sets-to-kickstart-machine-learning.html)
+* [The Commoditization of Machine Learning](http://blog.niraj.io/the-commoditization-of-machine-learning)
 * [Skymind](https://skymind.io/) - Deep Learning for Enterprise Level Applications
   - [Deep Learning for Java](http://deeplearning4j.org/) - Open-Source, Distributed, Deep Learning Library for the JVM
     + [on GitHub](https://github.com/deeplearning4j/deeplearning4j)
