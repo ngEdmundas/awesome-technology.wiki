@@ -117,7 +117,9 @@
   - [Deep Learning for Java](http://deeplearning4j.org/) - Open-Source, Distributed, Deep Learning Library for the JVM
     + [on GitHub](https://github.com/deeplearning4j/deeplearning4j)
   - [Skymind raises $3M to bring its Java deep-learning library to the masses](https://techcrunch.com/2016/09/28/skymind-raises-3m-to-bring-its-java-deep-learning-library-to-the-masses/)
-* [The Commoditization of Deep Learning](https://medium.com/@geoff.bradway/the-commoditization-of-deep-learning-92e65197e879#.smaywoj6b)
+* [The Commoditization of Deep Learning](https://medium.com/@geoff.bradway/the-commoditization-of-deep-learning-92e65197e879)
+* [Approaching (Almost) Any Machine Learning Problem](http://www.iamwire.com/2016/10/approaching-almost-any-machine-learning-problem/142291)
+* [Deep Learning Key Terms, Explained](http://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html)
 * [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
 * [Google Mainstream Machine Learning](https://cloud.google.com/products/machine-learning/)
