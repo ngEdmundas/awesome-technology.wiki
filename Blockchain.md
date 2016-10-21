@@ -3,6 +3,7 @@
   - https://github.com/igorbarinov/awesome-blockchain
   - https://github.com/istinspring/awesome-blockchain
   - https://github.com/Blockchain-DC/awesome-blockchain
+  - https://github.com/McFrankline/Blockchain-stuff
 * Bitcoin
   - [Awesome Bitcoin]()
   - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
