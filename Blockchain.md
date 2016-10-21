@@ -23,6 +23,8 @@
   - [Chain sandbox](http://chain.com/sandbox/)
   - [Chain Open Standard](http://chain.com/os/)
   - [Visa and Chain introduce new global payments network](https://blog.chain.com/visa-and-chain-introduce-new-global-payments-network-56969a16744d)
+    + [Visa Introduces International B2B Payment Solution Built on Chain’s Blockchain Technology](http://pressreleases.visa.com/phoenix.zhtml?c=215693&p=irol-newsarticlePR&ID=2213700)
+    + [Visa Taps Blockchain for Cross-Border Payment Plan](http://www.wsj.com/articles/visa-taps-blockchain-for-cross-border-payment-plan-1477050830)
 * Nasdaq Linq
   - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
 * [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
