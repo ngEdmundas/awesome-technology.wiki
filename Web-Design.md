@@ -14,6 +14,10 @@
 
 ***
 
+### [Web Fundamentals](https://developers.google.com/web/fundamentals/) from Google
+
+***
+
 ### Web Design
 * [Awesome Web Design](https://github.com/nicolesaidy/awesome-web-design)
 * [The Ultimate List of Best Free Tools & Resources for Front-End Web Developers](https://medium.com/wd-tips-tricks/the-ultimate-list-of-best-free-tools-resources-for-front-end-web-developers-983c65de3300)
