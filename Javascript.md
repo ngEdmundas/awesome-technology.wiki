@@ -180,7 +180,6 @@
 * [Bringing Microsoft ChakraCore to Linux and OS X](https://blogs.windows.com/msedgedev/2016/07/27/chakracore-on-linux-osx/)
 * [Javascript Emulators](https://hackerlists.com/javascript-emulators/)
 * [Reveal.js](http://revealjs.com) [@revealjs](https://twitter.com/revealjs)
-* [D3.js](http://d3js.org)
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 * [Notification Logger](https://github.com/hkirat/notification-logger)
@@ -189,8 +188,9 @@
 
 ### Data Visualization
 * [Awesome Javascript Data Visualization](https://github.com/0xNacho/Awesome-Javascript-Data-Visualization)
-* D3
-  - https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals 
+* [D3.js](http://d3js.org)
+  - [Awesome D3](https://github.com/wbkd/awesome-d3)
+  - [D3.js Data Visualization Fundamentals](https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals)
   - https://app.pluralsight.com/library/courses/geospatial-mapping-d3 
 
 ***
