@@ -16,6 +16,7 @@
 
 ### Javascript
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
+* [Awesome Frontend](https://github.com/JingwenTian/awesome-frontend)
 * [Awesome Chrome Dev Tools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
 * [Awesome Service Workers](https://github.com/TalAter/awesome-service-workers)
 * [JS Foundation](https://js.foundation/)
