@@ -31,6 +31,7 @@
 ***
 
 ### FaaS
+* [Awesome AWS](https://github.com/donnemartin/awesome-aws)
 * [AWS Lambda](https://aws.amazon.com/lambda/)
   - https://auth0.com/blog/building-serverless-apps-with-aws-lambda/ 
   - [Do’s and Don’ts of AWS Lamda](https://medium.com/@tjholowaychuk/dos-and-don-ts-of-aws-lambda-7dfcab7ad115)
