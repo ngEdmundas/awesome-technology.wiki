@@ -163,7 +163,8 @@
 ***
 
 ### Aurelia
- * http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/
+* [Awesome Aurelia](https://github.com/behzad888/awesome-aurelia)
+* [Aurelia 1.0 is Here](http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/)
 
 ***
 
