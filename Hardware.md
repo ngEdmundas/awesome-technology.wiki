@@ -1,5 +1,7 @@
 [What’s Next in Computing?](https://medium.com/software-is-eating-the-world/what-s-next-in-computing-e54b870b80cc)
 
+### [Awesome CPUs](https://github.com/larsbrinkhoff/awesome-cpus)
+
 ### [Google Wi-Fi](https://blog.google/products/google-wifi/introducing-new-kind-wi-fi-system/)
 
 ### [Arduino](https://www.arduino.cc/)
