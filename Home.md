@@ -2,6 +2,8 @@
 
 [Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU)
 
+[Awesome Resources](https://github.com/lyfeyaj/awesome-resources)
+
 [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
 
 [Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
