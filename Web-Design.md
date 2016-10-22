@@ -159,6 +159,7 @@
 ***
 
 ### SVG
+* [Awesome SVG](https://github.com/willianjusten/awesome-svg)
 * [The SVG `path` Syntax: An Illustrated Guide](https://css-tricks.com/svg-path-syntax-illustrated-guide/)
 * [Paper.js](http://paperjs.org/) - The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas
   - [on GitHub](https://github.com/paperjs/paper.js)
