@@ -109,6 +109,7 @@
 * [Awesome Deep Learning Papers](https://github.com/terryum/awesome-deep-learning-papers)
 * [Awesome Deep Learning for Computer Vision](https://github.com/kjw0612/awesome-deep-vision)
 * [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
+* [Awesome NLP](https://github.com/keonkim/awesome-nlp)
 * [Why Deep Learning is Suddenly Changing Your Life?](http://fortune.com/ai-artificial-intelligence-deep-machine-learning/)
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
