@@ -2,7 +2,7 @@
 
 [Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU)
 
-[Awesome Resources](https://github.com/lyfeyaj/awesome-resources)
+[Awesome Resources](https://github.com/lyfeyaj/awesome-resources) | [Awesome Style Guide](https://github.com/kciter/awesome-style-guide)
 
 [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
 
