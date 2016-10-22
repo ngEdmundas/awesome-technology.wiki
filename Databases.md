@@ -20,6 +20,7 @@
 * [Dragon - A Distributed Graph Query Engine](https://code.facebook.com/posts/1737605303120405/dragon-a-distributed-graph-query-engine/)
 * [Hot Databases 2016](https://elixirforum.com/t/hot-databases-2016/311/25)
 * [PostgreSQL](https://www.postgresql.org/)
+  - [Awesome PostgreSQL](https://github.com/dhamaniasad/awesome-postgres)
   - [PostgreSQL 9.6 Released!](https://www.postgresql.org/about/news/1703/) 2016-09-29
   - [How Twitch Uses PostgreSQL](https://blog.twitch.tv/how-twitch-uses-postgresql-c34aa9e56f58)
 * MySQL, MariaDB, Percona
