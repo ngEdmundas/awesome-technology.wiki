@@ -35,6 +35,7 @@
 * [SQLite](https://www.sqlite.org/)
   - [Working with SQLite Databases using Python and Pandas](https://www.dataquest.io/blog/python-pandas-databases/)
 * MongoDB
+  - [Awesome MongoDB](https://github.com/ramnes/awesome-mongodb)
   - [MongoDB: The Good, The Bad, and The Ugly](https://dzone.com/articles/mongodb-the-good-the-bad-and-the-ugly)
 * [Noms](https://github.com/attic-labs/noms) - versioned, forkable, syncable database
 * [Git as a NoSql database](https://www.kenneth-truyers.net/2016/10/13/git-nosql-database/)
