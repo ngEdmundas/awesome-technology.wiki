@@ -1,6 +1,6 @@
 ### Welcome to the awesome-technology wiki!
 
-[Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU/edit?usp=sharing)
+[Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU)
 
 [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
 
