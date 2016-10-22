@@ -2,6 +2,8 @@
 
 ### [Awesome CPUs](https://github.com/larsbrinkhoff/awesome-cpus)
 
+### [Awesome Robotics](https://github.com/Kiloreux/awesome-robotics)
+
 ### [Google Wi-Fi](https://blog.google/products/google-wifi/introducing-new-kind-wi-fi-system/)
 
 ### [Arduino](https://www.arduino.cc/)
