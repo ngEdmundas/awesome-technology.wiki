@@ -101,6 +101,7 @@
 * [CommonJS](https://nodejs.org/docs/latest/api/modules.html)
 * [WebPack](http://webpack.github.io/) Module Bundler
   - [on GitHub](https://github.com/webpack/webpack)
+  - [Migrating to Webpack 2](http://javascriptplayground.com/blog/2016/10/moving-to-webpack-2/)
   - [WebPack Dev Middleware](https://github.com/webpack/webpack-dev-middleware)
   - [WebPack Dev Server](https://github.com/webpack/webpack-dev-server)
     + [What’s new in webpack dev server 2.0](https://medium.com/webpack/whats-new-in-webpack-dev-server-2-0-a66848c3679)
