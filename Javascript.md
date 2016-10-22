@@ -59,6 +59,7 @@
   - [October 2016](http://tutorialzine.com/2016/10/15-interesting-javascript-and-css-libraries-for-october-2016/): [Leaflet](http://leafletjs.com/index.html) | [Reflexbox](http://jxnblk.com/reflexbox/) | [Lory](http://meandmax.github.io/lory/) | [Granim](https://sarcadass.github.io/granim.js/) | [React Native Elements](https://github.com/react-native-community/React-Native-Elements) | [Reframe](https://dollarshaveclub.github.io/reframe.js/) | [Progress Bar](https://kimmobrunfeldt.github.io/progressbar.js/) | [Headroom.js](http://wicky.nillia.ms/headroom.js/) | [SpinThatShit](https://matejkustec.github.io/SpinThatShit/) | [Navigo](http://work.krasimirtsonev.com/git/navigo/) | [Wysiwyg.css](http://jgthms.com/wysiwyg.css/) | [Choreographer](https://christinecha.github.io/choreographer-js/) | [Open color](https://yeun.github.io/open-color/) | [Fuse.js](http://fusejs.io/) | [Ionicons](http://ionicons.com/)
 * [Hyper.app](https://hyper.is/) - JS/HTML/CSS Terminal
   - [on GitHub](https://github.com/zeit/hyper)
+  - [Awesome Hyper](https://github.com/bnb/awesome-hyper)
 
 ***
 
