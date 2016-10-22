@@ -1,5 +1,6 @@
 ### Big Data
 * [Awesome Big Data](https://github.com/onurakpolat/awesome-bigdata)
+* [Awesome Data Science](https://github.com/bulutyazilim/awesome-datascience)
 * [Awesome Hadoop](https://github.com/youngwookim/awesome-hadoop)
 * [Big Data University](https://bigdatauniversity.com/)
 * [The Dirtiest Little Secret about Big Data Jobs](http://www.zdnet.com/article/the-dirtiest-little-secret-about-big-data-jobs/)
