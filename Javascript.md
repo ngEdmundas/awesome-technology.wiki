@@ -20,6 +20,7 @@
 * [Awesome Progressive Web Apps](https://github.com/TalAter/awesome-progressive-web-apps)
 * [Awesome Chrome Dev Tools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
 * [Awesome Service Workers](https://github.com/TalAter/awesome-service-workers)
+* [Awesome JS Drama](https://github.com/scottcorgan/awesome-js-drama)
 * [JS Foundation](https://js.foundation/)
   - [Projects](https://js.foundation/projects/)
   - [The Linux Foundation Unites JavaScript Community for Open Web Development](https://js.foundation/announcements/2016/10/17/Linux-Foundation-Unites-JavaScript-Community-Open-Web-Development/)
