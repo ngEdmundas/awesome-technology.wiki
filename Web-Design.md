@@ -88,6 +88,7 @@
 ### [Web Components](http://webcomponents.org/)
 * [Polymer](https://www.polymer-project.org)
   - [on GitHub](https://github.com/Polymer/polymer)
+  - [Awesome Polymer](https://github.com/Granze/awesome-polymer)
   - [Polymer 2.0 Preview](https://www.polymer-project.org/1.0/blog/2016-09-09-polymer-2.0)
   - [Polymer library](https://www.polymer-project.org/1.0/docs/devguide/feature-overview)
   - [Polymer App Toolbox](https://www.polymer-project.org/1.0/toolbox/)
