@@ -1,5 +1,6 @@
 * [Javascript](#javascript)
   - [ES6, ES2016, TypeScript](#es6-es2016-typescript)
+  - [WebAssembly](#webassembly)
   - [Node.js](#nodejs)
   - [Package Managers](#package-managers)
   - [Tools](#tools)
@@ -76,6 +77,13 @@
 * [Javascript: Arrays vs Objects](http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/)
 * [Recursion in JavaScript with ES6, destructuring and rest/spread](https://hackernoon.com/recursion-in-javascript-with-es6-destructuring-and-rest-spread-4b22ae5998fa)
 * [The ECMAScript 2016 change you probably don't know](https://www.nczonline.net/blog/2016/10/the-ecmascript-2016-change-you-probably-dont-know/)
+
+***
+
+### [WebAssembly](https://www.w3.org/community/webassembly/)
+* [What is WebAssembly?](https://medium.com/javascript-scene/what-is-webassembly-the-dawn-of-a-new-era-61256ec5a8f6) - The Dawn of a New Era
+* [Why we Need WebAssembly. An Interview with Brendan Eich](https://medium.com/javascript-scene/why-we-need-webassembly-an-interview-with-brendan-eich-7fb2a60b0723#.qmvod96ns)
+* [Asm.js](http://asmjs.org/)
 
 ***
 
