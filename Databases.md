@@ -24,6 +24,7 @@
   - [PostgreSQL 9.6 Released!](https://www.postgresql.org/about/news/1703/) 2016-09-29
   - [How Twitch Uses PostgreSQL](https://blog.twitch.tv/how-twitch-uses-postgresql-c34aa9e56f58)
 * MySQL, MariaDB, Percona
+  - [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql)
   - [MariaDB](https://mariadb.org/)
   - [MySQL 8.0: The end of MyISAM](https://www.percona.com/blog/2016/10/11/mysql-8-0-end-myisam/)
 * [ScyllaDB](http://www.scylladb.com/)
