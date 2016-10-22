@@ -23,7 +23,6 @@
 ### Web Design
 * [Awesome Web Design](https://github.com/nicolesaidy/awesome-web-design)
 * [Awesome Design](https://github.com/gztchan/awesome-design)
-* [Awesome Style Guide](https://github.com/kciter/awesome-style-guide)
 * [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources)
 * [Awesome Images](https://github.com/heyalexej/awesome-images)
 * [The Ultimate List of Best Free Tools & Resources for Front-End Web Developers](https://medium.com/wd-tips-tricks/the-ultimate-list-of-best-free-tools-resources-for-front-end-web-developers-983c65de3300)
