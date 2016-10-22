@@ -1,4 +1,5 @@
 * [Awesome Java](https://github.com/akullpp/awesome-java)
+* [Awesome JVM](https://github.com/deephacks/awesome-jvm)
 * Java 8
   - [Awesome Java8](https://github.com/tedyoung/awesome-java8)
   - https://app.pluralsight.com/library/courses/java-8-whats-new 
