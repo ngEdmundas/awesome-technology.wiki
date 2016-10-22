@@ -113,6 +113,7 @@
 ***
 
 ### Flexbox
+* [Awesome Flexbox](https://github.com/afonsopacifer/awesome-flexbox)
 * [Flexbox Grid](http://flexboxgrid.com/)
 * [CSS Flexible Box Layout Module Level 1](https://www.w3.org/TR/css-flexbox/) by W3C
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
