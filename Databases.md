@@ -17,6 +17,8 @@
   - [Java client](http://www.aerospike.com/docs/client/java)
 * [InfluxDB](https://www.influxdata.com/time-series-platform/influxdb/)
   - [InfluxCloud](https://cloud.influxdata.com/)
+* [Neo4J](https://neo4j.com/)
+  - [Awesome Neo4J](https://github.com/neueda/awesome-neo4j)
 * [Dragon - A Distributed Graph Query Engine](https://code.facebook.com/posts/1737605303120405/dragon-a-distributed-graph-query-engine/)
 * [Hot Databases 2016](https://elixirforum.com/t/hot-databases-2016/311/25)
 * [PostgreSQL](https://www.postgresql.org/)
