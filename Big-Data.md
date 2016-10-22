@@ -3,6 +3,7 @@
 * [Awesome Data Science](https://github.com/bulutyazilim/awesome-datascience)
 * [Awesome Hadoop](https://github.com/youngwookim/awesome-hadoop)
 * [Awesome ElasticSearch](https://github.com/dzharii/awesome-elasticsearch)
+* [Awesome JSON Datasets](https://github.com/jdorfman/awesome-json-datasets)
 * [Big Data University](https://bigdatauniversity.com/)
 * [The Dirtiest Little Secret about Big Data Jobs](http://www.zdnet.com/article/the-dirtiest-little-secret-about-big-data-jobs/)
 * [Scalable Stream Processing](https://medium.baqend.com/real-time-stream-processors-a-survey-and-decision-guidance-6d248f692056) - A Survey of Storm, Samza, Spark and Flink
