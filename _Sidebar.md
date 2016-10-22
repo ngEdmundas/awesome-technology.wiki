@@ -1,4 +1,4 @@
-[Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU)
+[List on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU)
 
 #### [Awesome Technology](https://github.com/ngEdmundas/awesome-technology/wiki)
 * [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
