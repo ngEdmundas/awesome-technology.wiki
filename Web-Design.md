@@ -95,6 +95,7 @@
 
 ### Material Design, Angular Material
 * [Awesome Material Design](https://github.com/lightSky/Awesome-MaterialDesign)
+- [Awesome Material](https://github.com/sachin1092/awesome-material)
 * [Materialize](http://materializecss.com/)
 * [Eight don’ts for your Material Design app](https://blog.prototypr.io/common-material-design-bad-practices-to-avoid-b7995f251329)
 
