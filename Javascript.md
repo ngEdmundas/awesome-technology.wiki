@@ -16,6 +16,7 @@
 
 ### Javascript
 * [Awesome Javascript](https://github.com/sorrycc/awesome-javascript)
+* [Awesome Chrome Dev Tools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
 * [JS Foundation](https://js.foundation/)
   - [Projects](https://js.foundation/projects/)
   - [The Linux Foundation Unites JavaScript Community for Open Web Development](https://js.foundation/announcements/2016/10/17/Linux-Foundation-Unites-JavaScript-Community-Open-Web-Development/)
