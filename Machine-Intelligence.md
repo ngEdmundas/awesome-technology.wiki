@@ -106,6 +106,7 @@
 
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
+* [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
 * [Awesome Deep Learning Papers](https://github.com/terryum/awesome-deep-learning-papers)
 * [Awesome Deep Learning for Computer Vision](https://github.com/kjw0612/awesome-deep-vision)
 * [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
