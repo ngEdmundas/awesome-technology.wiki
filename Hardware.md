@@ -22,6 +22,7 @@
 * [Awesome IoT](https://github.com/phodal/awesome-iot) by phodal
 * [Awesome Open IoT](https://github.com/Agile-IoT/awesome-open-iot) by Agile-IoT
 * [Awesome IoT](https://github.com/dharmeshkakadia/awesome-IoT) by dharmeshkakadia
+* [Awesome IoT Hybrid](https://github.com/weblancaster/awesome-IoT-hybrid)
 
 ### [Johnny-Five](http://johnny-five.io/) - The JavaScript Robotics & IoT Platform by Bocoup
 
