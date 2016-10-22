@@ -1,5 +1,5 @@
 ### [Awesome Microservices](https://github.com/mfornos/awesome-microservices)
-
+* [Awesome REST](https://github.com/marmelab/awesome-rest)
 * http://www.slideshare.net/ewolff/nanoservices-and-microservices-with-java 
 * http://microservices-book.com/primer.html
 * [Microservices antipatterns and pitfalls](https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls)
