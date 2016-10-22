@@ -9,7 +9,7 @@
     + [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
   - [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
   - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
-* [Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript)
+* [Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript) | [JS on Desktop]()
   - [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
   - [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
 * [Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
