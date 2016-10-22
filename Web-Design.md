@@ -103,7 +103,7 @@
 ***
 
 ### Twitter Bootstrap
-* [Awesome Bootstrap](https://github.com/therebelrobot/awesome-bootstrap)
+* [Awesome Bootstrap Themes](https://github.com/therebelrobot/awesome-bootstrap)
 
 ***
 
