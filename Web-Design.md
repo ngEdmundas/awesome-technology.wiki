@@ -32,6 +32,8 @@
 * [The Complete List of User Experience (UX) Resources & Tools](https://medium.freecodecamp.com/the-complete-list-of-user-experience-ux-resources-tools-7af32aa129f6#.dvl3uuryo)
 * [Designing Future-Proof UI](https://medium.com/@xtianmiller/designing-future-proof-ui-1fae12e1f552)
 * [Welcome to HTML 5.2](http://developer.telerik.com/featured/welcome-to-html-5-2/)
+* [Contrast Rebellion](http://contrastrebellion.com/)
+  - [How the Web Became Unreadable](https://backchannel.com/how-the-web-became-unreadable-a781ddc711b6)
 * [Figma](https://www.figma.com/)
   - [Figma challenges Adobe by trying to be the Google Docs of design](http://thenextweb.com/apps/2016/09/28/figma-challenges-adobe-with-real-time-collaboration-and-sensible-design-tools/)
 * Facebook [Origami](https://facebook.github.io/origami/)
