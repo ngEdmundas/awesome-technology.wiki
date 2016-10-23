@@ -61,6 +61,7 @@
 ### Relay
  - [Relay](https://facebook.github.io/relay/)
  - [Relay](https://github.com/facebook/relay) on GitHub
+ - [Awesome Relay](https://github.com/expede/awesome-relay)
  - [Relay Technical Preview](https://facebook.github.io/react/blog/2015/08/11/relay-technical-preview.html)
  - [GraphQL Relay Specification](https://facebook.github.io/relay/docs/graphql-relay-specification.html)
  - Sample apps
