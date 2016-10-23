@@ -1,6 +1,8 @@
-### Welcome to the awesome-technology wiki!
+## Welcome to the Awesome Technology wiki
 
-[Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU)
+This Wiki collects several groups of technology related web resources. It includes references to curated "Awesome" lists on GitHub.
+
+#### [Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU) - a collection of Awesome lists
 
 [Awesome Resources](https://github.com/lyfeyaj/awesome-resources) | [Awesome Style Guide](https://github.com/kciter/awesome-style-guide) | [Awesome YouTube Channels](https://github.com/epoyraz/Awesome-Youtube-Channels)
 
@@ -40,3 +42,11 @@
 [XML](https://github.com/ngEdmundas/awesome-technology/wiki/XML)
 
 [Hardware](https://github.com/ngEdmundas/awesome-technology/wiki/Hardware)
+
+***
+
+Collected and maintained by [Edmundas Mišeikis](https://github.com/ngEdmundas)
+
+Twitter [@ngEdmundas](https://twitter.com/ngEdmundas)
+
+[LinkedIn profile](https://www.linkedin.com/in/miseikis)
