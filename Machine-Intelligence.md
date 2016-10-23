@@ -135,6 +135,28 @@
 * [Deep Learning Key Terms, Explained](http://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html)
 * [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
+* [Top YouTube Videos on Machine Learning, Neural Network & Deep Learning](https://www.analyticsvidhya.com/blog/2015/07/top-youtube-videos-machine-learning-neural-network-deep-learning/) 2015-07-08
+* [16 New Must Watch Tutorials, Courses on Machine Learning](https://www.analyticsvidhya.com/blog/2016/10/16-new-must-watch-tutorials-courses-on-machine-learning/)
+  1. For Newbies in Machine Learning
+    + [How to become a Data Scientist in 6 months](https://www.youtube.com/watch?v=rIofV14c0tc) by Tetiana Ivanova (56:24 mins)
+    + [PyData 101: Essential Data Science Skills For Every Programmer](https://www.youtube.com/watch?v=rudYHNAGbdk) by Andy Terrel, Christine Doig (3:23:19 hrs)
+    + [Beginners Guide to Machine Learning Competitions](https://www.youtube.com/watch?v=ys2usamKyus) (1:43:08 hrs))
+    + [7 Machine Learning Recipes](https://www.youtube.com/playlist?list=PLOU2XLYxmsIIuiBfYad6rFYQU_jL2ryal)
+  2. New Machine Learning Courses
+    + [Statistical Machine Learning](https://www.youtube.com/watch?list=PLTB9VQq8WiaCBK2XrtYn5t9uuPdsNm7YE&v=zcMnu-3wkWo) - 24 Lectures from CMU
+    + [Machine Learning Course](https://www.youtube.com/watch?v=b5NlRg8SjZg&index=1&list=PLFze15KrfxbH8SE4FgOHpMSY1h5HiRLMm) – 23 Lectures from University of Waterloo [Course Material](https://cs.uwaterloo.ca/~ppoupart/teaching/cs485-winter16/)
+    + [Practical Machine Learning Tutorial with Python](https://www.youtube.com/watch?list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v&v=OGxgnH8y2NM) (57 videos)
+    + [Neural Networks for Machine Learning] - Course by Geoff Hinton from University of Toronto (78 Lectures)
+  3. Other Useful Talks
+    + [Machine Learning With Imbalanced Data sets](https://www.youtube.com/watch?v=X9MZtvvQDR4) by Natalie Hockham (27:44 min)
+    + [Machine Learning Tutorial on Scikit-Learn](https://www.youtube.com/watch?v=OB1reY6IX-o) by Sebastian Raschka (3:03:54 hrs); [Part 2](https://www.youtube.com/watch?v=Cte8FYCpylk)
+    + [Deep Learning Tutorial - Advanced Techniques](https://www.youtube.com/watch?v=DlNR1MrK4qE) by Geoffrey French (1:36:32 hrs)
+    + [Pandas for Beginners](https://www.youtube.com/watch?v=LmiAThGNAB4) by Francisco Correoso (1:47:48 hrs)
+    + [Predictive Modeling with Python](https://www.youtube.com/watch?v=Ll6qWDbRTD0) by Olivier Grisel (58:28 min)
+  4. Machine Learning at Organizations
+    + [Machine Learning: Google's Vision](https://www.youtube.com/watch?v=Rnm83GqgqPE) (44:44 min)
+    + [Machine Learning at Pinterest](https://www.youtube.com/watch?v=mN6MrzL1i78) by Jure Leskovec (23:54 min)
+    + [Machine Learning Used by Grab Taxi](https://www.youtube.com/watch?v=XGyEVWTpJ20) by Kevin Lee (11:24)
 * [Google Mainstream Machine Learning](https://cloud.google.com/products/machine-learning/)
   - [Google Cloud Machine Learning Platform](https://cloud.google.com/ml/)
   - [Vision API](https://cloud.google.com/vision/)
