@@ -29,6 +29,12 @@
   - [Democratizing AI](http://news.microsoft.com/features/democratizing-ai/)
 * [CFI](http://lcfi.ac.uk/) - Leverhulme Centre for the Future of Intelligence
   - Future Intelligence ([@LeverhulmeCFI](https://twitter.com/LeverhulmeCFI))
+* [Google Assistant](https://assistant.google.com/) - Your own personal Google
+  - [I/O: Building the next evolution of Google](https://googleblog.blogspot.lt/2016/05/io-building-next-evolution-of-google.html) by Sundar Pichai, CEO, Google
+  - [Google Allo](https://allo.google.com/)
+    + [Say hello to Google Allo: a smarter messaging app](https://googleblog.blogspot.lt/2016/09/google-allo-smarter-messaging-app.html)
+    + [Saying 👋 to Allo and Duo: new apps for smart messaging and video calling](https://googleblog.blogspot.lt/2016/05/allo-duo-apps-messaging-video.html)
+  - [Google Assistant is the best AI we've seen. Here's how to use it](http://www.wired.co.uk/article/google-assistant-how-to)
 * [How to write with AI](https://medium.com/deep-writing/how-to-write-with-artificial-intelligence-45747ed073c)
 * [Human in A.I. Loop](https://sanealytics.com/2016/09/09/human-in-a-i-loop/)
 * [We’re Building an Open Source Self-Driving Car](https://medium.com/udacity/were-building-an-open-source-self-driving-car-ac3e973cd163) (Udacity)
