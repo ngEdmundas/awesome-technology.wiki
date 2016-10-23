@@ -1,6 +1,7 @@
 # React Native
 * [React Native](https://facebook.github.io/react-native/) by Facebook
 * [Awesome React Native](https://github.com/jondot/awesome-react-native)
+* [Awesome Rwact Native Meteor](https://github.com/meteor-factory/awesome-react-native-meteor)
 * [Docs](https://facebook.github.io/react-native/docs/getting-started.html)
   - [Using Navigators](https://facebook.github.io/react-native/docs/using-navigators.html)
   - [NavigatorIOS](https://facebook.github.io/react-native/docs/navigatorios.html)
