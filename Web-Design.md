@@ -34,6 +34,10 @@
 * [Welcome to HTML 5.2](http://developer.telerik.com/featured/welcome-to-html-5-2/)
 * [Contrast Rebellion](http://contrastrebellion.com/)
   - [How the Web Became Unreadable](https://backchannel.com/how-the-web-became-unreadable-a781ddc711b6)
+* [Ant Design](https://ant.design/) - One Design Language for UI
+  - [on GitHub](https://github.com/ant-design/ant-design)
+  - [Awesome Ant Design](https://github.com/websemantics/awesome-ant-design)
+  - [Ant Design of React](https://ant.design/docs/react/introduce) (Official Implementation)
 * [Figma](https://www.figma.com/)
   - [Figma challenges Adobe by trying to be the Google Docs of design](http://thenextweb.com/apps/2016/09/28/figma-challenges-adobe-with-real-time-collaboration-and-sensible-design-tools/)
 * Facebook [Origami](https://facebook.github.io/origami/)
