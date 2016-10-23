@@ -6,6 +6,7 @@
   - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
 * [**RethinkDB links**](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [Firebase](http://firebase.com)
+  - [Awesome Firebase](https://github.com/afonsopacifer/awesome-firebase)
   - [Firebase alternatives](https://github.com/este/este/issues/916)
   - [Google launches Firebase Cloud Messaging for the web](http://venturebeat.com/2016/10/17/google-launches-firebase-cloud-messaging-for-the-web/)
   - [Reasons not to Use Firebase](https://crisp.im/blog/why-you-should-never-use-firebase-realtime-database/)
