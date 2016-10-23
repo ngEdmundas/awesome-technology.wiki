@@ -17,6 +17,7 @@
 * BatchNorm, STN, DCGAN, DRAW, soft/hard attention, char-rnn, DeepDream, NeuralStyle, TensorFlow, ResNet, AlphaGo
 * [Artificial Intelligence Resources](http://blog.digitalmind.io/post/artificial-intelligence-resources) 		
 * [Learn AI & Deep Learning by @SeanMEverett](https://docs.google.com/spreadsheets/d/1i6WizSVbrGBEvS8_RFpUsCD6Ha5lU43wiX3NvYMKWaE/edit#gid=0)
+* [The Home of AI Info](http://homeai.info/) ([@homeAIinfo](https://twitter.com/homeAIinfo))
 * Partnership on Artificial Intelligence to Benefit People and Society
   - [Google, Facebook, Amazon, IBM, Microsoft](https://www.theguardian.com/technology/2016/sep/28/google-facebook-amazon-ibm-microsoft-partnership-on-ai-tech-firms)
 * [OpenAI](https://openai.com/)
