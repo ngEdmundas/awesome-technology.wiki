@@ -7,7 +7,8 @@
 ***
 
 ### Machine Intelligence
-[What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
+* [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
+* [Machine learning versus AI: what's the difference?](http://www.wired.co.uk/article/machine-learning-ai-explained)
 
 ***
 
@@ -50,6 +51,7 @@
 * [Can we open the black box of AI?](http://www.nature.com/news/can-we-open-the-black-box-of-ai-1.20731)
 * [The AI disruption wave](https://techcrunch.com/2016/10/13/the-ai-disruption-wave/)
 * [Real AI products arrive](https://www.oreilly.com/ideas/real-ai-products-arrive) (O'Reilly Bots Podcast)
+* [Digital Trends 10: Artificial Intelligence](http://www.digitaltrends.com/features/dt10-ai-apocalypse-a-tired-hollywood-trope-or-human-destiny/)
 
 ***
 
