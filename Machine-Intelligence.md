@@ -77,7 +77,8 @@
     + [@Watson2016](https://twitter.com/watson2016)
   - [Watson enters drone business](http://www.zdnet.com/article/ibms-watson-enters-drone-business-courtesy-of-deal-with-aerialtronics/)
   - [IBM Is Counting on Its Bet on Watson, and Paying Big Money for It](http://www.nytimes.com/2016/10/17/technology/ibm-is-counting-on-its-bet-on-watson-and-paying-big-money-for-it.html)
-  - [New IBM Watson Data Platform Puts Machine Learning Into The Hands Of Everyone](http://www.forbes.com/sites/bernardmarr/2016/10/25/new-ibm-watson-data-platform-puts-machine-learning-into-the-hands-of-everyone/)
+  - Watson Machine Learning Service
+    + [New IBM Watson Data Platform Puts Machine Learning Into The Hands Of Everyone](http://www.forbes.com/sites/bernardmarr/2016/10/25/new-ibm-watson-data-platform-puts-machine-learning-into-the-hands-of-everyone/)
 * [Google TensorFlow](https://www.tensorflow.org/)
   + [Awesome Tensorflow](https://github.com/jtoy/awesome-tensorflow)
   + [Awesome TensorFlow Implementations](https://github.com/TensorFlowKR/awesome_tensorflow_implementations)
