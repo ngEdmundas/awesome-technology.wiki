@@ -1,17 +1,20 @@
+#### Table of Contents
 * [Javascript](#javascript)
-  - [ES6, ES2016, TypeScript](#es6-es2016-typescript)
-  - [WebAssembly](#webassembly)
-  - [Node.js](#nodejs)
-  - [Package Managers](#package-managers)
-  - [Tools](#tools)
-  - [Angular 2, Ionic 2](#angular-2-ionic-2)
-  - [Aurelia](#aurelia)
-  - [Vue.js](#vuejs)
-  - [Frameworks](#frameworks)
-  - [Data Visualization](#data-visualization)
-  - [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
-  - [Pluralsight courses](#pluralsight-courses)
-  - [Open Source Collective](#open-source-collective)
+* [ES6, ES2016, TypeScript](#es6-es2016-typescript)
+* [WebAssembly](#webassembly)
+* [Node.js](#nodejs)
+* [Package Managers](#package-managers)
+* [Tools](#tools)
+* [Testing Tools](#testing-tools)
+* [Meteor Links](#meteor-links)
+* [Angular 2, Ionic 2](#angular-2-ionic-2)
+* [Aurelia](#aurelia)
+* [Vue.js](#vuejs)
+* [Frameworks](#frameworks)
+* [Data Visualization](#data-visualization)
+* [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
+* [Pluralsight courses](#pluralsight-courses)
+* [Open Source Collective](#open-source-collective)
 
 ***
 
@@ -142,7 +145,10 @@
   - [on GitHub](https://github.com/facebook/flow)
 * [Optimize.js](https://github.com/nolanlawson/optimize-js) - Optimize a JavaScript file for faster initial execution and parsing
 * [I finally made sense of front end build tools. You can, too.](https://medium.freecodecamp.com/making-sense-of-front-end-build-tools-3a1b3a87043b)
-* Testing tools
+
+***
+
+### Testing tools
   - [Jasmine](http://jasmine.github.io/)
   - [Mocha](https://mochajs.org/)
   - [Tape](https://github.com/substack/tape)
@@ -202,6 +208,15 @@
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 * [Notification Logger](https://github.com/hkirat/notification-logger)
+
+***
+
+### IDEs
+* [What is the best Javascript IDE or editor?](https://www.slant.co/topics/1686/~javascript-ide-or-editor)
+  - WebStorm, Visual Studio Code, Atom, Sublime Text, Vim, Codeanywhere, Brackets, Neovim, Codenvy, IntelliJ IDEA, NetBeans, Emacs, Cloud9, Microsoft Visual Studio, SourceLair, Light Table, Codelobster, Komodo Edit, Coda 2, Goorm IDE, Eclipse with JSDT, TextMate, Komodo IDE, Zed, BBEdit, Aptana Studio, CodeLite IDE, Chocolat, slap, Kakoune, SlickEdit
+* [Atom](https://atom.io/)
+* [Nuclide](https://nuclide.io/) by Facebook
+  - [on GitHub](https://github.com/facebook/nuclide)
 
 ***
 
