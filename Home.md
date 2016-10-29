@@ -37,7 +37,7 @@ This Wiki collects several groups of technology related web resources. It includ
 [Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
 * [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
 
-[Web Design](https://github.com/ngEdmundas/awesome-technology/wiki/Web-Design)
+* [Web Dev](https://github.com/ngEdmundas/awesome-technology/wiki/Web-Development) | [UX](https://github.com/ngEdmundas/awesome-technology/wiki/UX) | [Design](https://github.com/ngEdmundas/awesome-technology/wiki/Design)
 
 [XML](https://github.com/ngEdmundas/awesome-technology/wiki/XML)
 
