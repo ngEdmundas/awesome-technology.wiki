@@ -23,6 +23,7 @@
 * [Hyperscript](https://github.com/mlmorg/react-hyperscript)
   - [Helpers](https://github.com/Jador/react-hyperscript-helpers)
 * [The React.js Way: Getting Started Tutorial](https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
+* [Step by Step Environment Setup of the React Developer – No Legacy, 2016 Standards](http://www.zsoltnagy.eu/step-by-step-environment-setup-of-the-react-developer-no-legacy-2016-standards/)
 * [Comprehensive Beginner’s Guide to ReactJS](http://antjanus.com/blog/web-development-tutorials/front-end-development/comprehensive-beginners-guide-to-reactjs/)
 * [How to handle state in React](https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c)
 * [Helpful principles when starting with React](http://ignaciochavez.com/helpful-principles-starting-react/)
