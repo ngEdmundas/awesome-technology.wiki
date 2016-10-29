@@ -11,6 +11,7 @@
 * [Aurelia](#aurelia)
 * [Vue.js](#vuejs)
 * [Frameworks](#frameworks)
+* [IDEs](#ides)
 * [Data Visualization](#data-visualization)
 * [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
 * [Pluralsight courses](#pluralsight-courses)
