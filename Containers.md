@@ -77,6 +77,7 @@
 * [A busy Java developers guide to developing microservices on Kubernetes and docker](https://blog.fabric8.io/a-busy-java-developers-guide-to-developing-microservices-on-kubernetes-and-docker-98b7b9816fdf)
 * A Service Mesh for Kubernetes
   - [Part I: Top-Line Service Metrics](https://blog.buoyant.io/2016/10/04/a-service-mesh-for-kubernetes-part-i-top-line-service-metrics/)
+* [Top 5 Reasons to Love Kubernetes](https://www.linux.com/blog/top-5-reasons-love-kubernetes) | [5 More Reasons to Love Kubernetes](https://www.linux.com/blog/5-more-reasons-love-kubernetes)
 
 ***
 
