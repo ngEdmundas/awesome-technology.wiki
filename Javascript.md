@@ -137,6 +137,7 @@
 * [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
+  - [ESLint Plugin Unicorn](https://github.com/sindresorhus/eslint-plugin-unicorn) - Awesome ESLint Rules
   - [Streamline JavaScript Development with ESLint](https://nodesource.com/blog/streamline-javascript-development-with-eslint/)
 * Lodash, Ramda
 * Ramda http://ramdajs.com/0.19.1/index.html 
