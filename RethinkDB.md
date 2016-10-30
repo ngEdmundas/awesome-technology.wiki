@@ -34,6 +34,8 @@
 * [Render realtime RethinkDB results in React](https://github.com/mikemintz/react-rethinkdb)
 * [Java Chat Demo (RethinkDB + Vert.x)](https://github.com/rethinkdb/java-demo)
 * [A Comprehensive Guide to Moving from SQL to RethinkDB](https://www.airpair.com/rethinkdb/posts/moving-from-sql-to-rethinkdb)
+* [RethinkDB + Algolia](https://github.com/rlancer/AlgoliaRethinkDB)
+  - [Algolia](https://www.algolia.com/) - Hosted Search API
 * RethinkDB vs. PostgreSQL
   - [RethinkDB vs PostgreSQL](https://www.slant.co/versus/614/616/~rethinkdb_vs_postgresql)
   - [RethinkDB vs PostgreSQL](http://vschart.com/compare/rethinkdb/vs/postgresql)
