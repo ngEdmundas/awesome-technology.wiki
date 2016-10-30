@@ -125,6 +125,7 @@
   - [Yarn Package Manager: An Improvement over npm](https://scotch.io/tutorials/yarn-package-manager-an-improvement-over-npm)
   - [Avoid yarn for packages for now and fully enjoy its benefits for application development](https://medium.com/@boennemann/avoid-yarn-for-packages-and-fully-enjoy-its-benefits-for-application-development-8bdd4deb33cf#.ebmfn4cj7)
   - [Replacing npm with Yarn](https://dev.to/bugsnag/replacing-npm-with-yarn)
+  - [Faster, More Reliable CI Builds with Yarn](https://medium.com/javascript-scene/faster-more-reliable-ci-builds-with-yarn-7dbc0ef31580)
 * [Babel](https://github.com/babel/babel)
 
 ***
