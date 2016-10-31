@@ -1,6 +1,8 @@
 * [ReactJS](https://facebook.github.io/react/)
 * [Awesome React](https://github.com/enaqx/awesome-react)
 * [Awesome React Components](https://github.com/brillout/awesome-react-components)
+* [Awesome React Components](https://habd.as/awesome-react-components/) by Josh Habdas
+  - [Aphrodite](https://github.com/Khan/aphrodite): Inline Styles that work
 * [@ReactJS_News](https://twitter.com/ReactJS_News)
 * [React Fiber Architecture](https://github.com/acdlite/react-fiber-architecture)
 * [React FAQ](https://github.com/timarney/react-faq)
