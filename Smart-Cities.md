@@ -3,6 +3,7 @@
   * [CKAN by Data](http://www.smartbydata.no/)
 * [F5 IT](http://www.f5it.no/smartcity-framework/)
 * [FIWARE](https://www.fiware.org/)
+  - [Using the FIWARE platform for the Internet of Things - Eclipse IoT Day Grenoble 2016](https://www.youtube.com/watch?v=kRV8mK5j23U)
 * [frontierCities](http://www.fi-frontiercities.eu/)
 * [Open & Agile Smart Cities](http://oascities.org/)
 * [Open Data Vilnius](http://www.opendata.lt/)
