@@ -9,6 +9,7 @@
 
 ### GitHub repos
 * [GitHub and Government](https://government.github.com/)
+* [FIWARE](https://github.com/Fiware)
 * [Vilnius](https://github.com/vilnius)
 * [Atviras Vilnius](https://github.com/atvirasvilnius)
   - [Duomenys, kurie bus atverti](https://docs.google.com/spreadsheets/d/1zIZu4yOEVOjeqURN44phIjqvIlZLVjtsSVR0QuGPCok/edit#gid=0)
