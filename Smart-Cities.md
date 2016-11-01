@@ -20,6 +20,7 @@
   - [Install CKAN using a Docker image](http://docs.ckan.org/en/ckan-2.5.2/maintaining/installing/install-using-docker.html)
   - [ckan/ckan](https://hub.docker.com/r/ckan/ckan/) on Docker Hub
   - [Docker files for FIWARE Labs flavoured CKAN](https://github.com/okfn/docker-fiware-ckan)
+  - [CKAN API Guide](http://docs.ckan.org/en/ckan-2.5.2/api/)
 * [Urban Mapper](http://meshcrafts.com/hackathon/#/)
 * [QGIS](http://www.qgis.org/)
 
