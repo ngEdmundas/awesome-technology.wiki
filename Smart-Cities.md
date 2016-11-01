@@ -15,7 +15,11 @@
   - [Duomenys, kurie bus atverti](https://docs.google.com/spreadsheets/d/1zIZu4yOEVOjeqURN44phIjqvIlZLVjtsSVR0QuGPCok/edit#gid=0)
 
 ### Software
-* [CKAN](http://ckan.org/)
+* [CKAN](http://ckan.org/): The Open Source Data Portal Software
+  - [on GitHub](https://github.com/ckan/ckan)
+  - [Install CKAN using a Docker image](http://docs.ckan.org/en/ckan-2.5.2/maintaining/installing/install-using-docker.html)
+  - [ckan/ckan](https://hub.docker.com/r/ckan/ckan/) on Docker Hub
+  - [Docker files for FIWARE Labs flavoured CKAN](https://github.com/okfn/docker-fiware-ckan)
 * [Urban Mapper](http://meshcrafts.com/hackathon/#/)
 * [QGIS](http://www.qgis.org/)
 
