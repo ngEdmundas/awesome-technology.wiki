@@ -1,4 +1,4 @@
-### [Awesome Selfhosted](https://github.com/Kickball/awesome-selfhosted)
+### [Awesome Selfhosted](https://github.com/Kickball/awesome-selfhosted) | [Awesome Self Hosted](https://github.com/juandecarrion/awesome-self-hosted)
 
 ### [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
 
