@@ -1,3 +1,5 @@
+[Awesome World](https://github.com/planetopendata/awesome-world)
+
 [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets)
 * [Atviras Vilnius](http://www.opendata.lt/) (Open Vilnius)
   - [on GitHub](https://github.com/vilnius)
