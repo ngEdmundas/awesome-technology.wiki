@@ -26,6 +26,7 @@
   - [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
 
 ### [Apache Spark](http://spark.apache.org/)
+* [Awesome Spark](https://github.com/awesome-spark/awesome-spark)
 * [on gitHub](https://github.com/apache/spark)
 * https://www.washingtonpost.com/news/the-switch/wp/2016/06/09/this-is-where-the-real-action-in-artificial-intelligence-takes-place/
 * https://www.edx.org/course/introduction-apache-spark-uc-berkeleyx-cs105x?gclid=Cj0KEQjwhZm7BRCUyfS6ho2VjOEBEiQAumpGMsxsSGZZuglLa7NEP-oJ6DV397GAeFBkfk4-OukLlTgaAsmS8P8HAQ
