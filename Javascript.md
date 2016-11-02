@@ -24,7 +24,7 @@
 * [Awesome Frontend](https://github.com/JingwenTian/awesome-frontend)
 * [Awesome Progressive Web Apps](https://github.com/TalAter/awesome-progressive-web-apps)
 * [Awesome Chrome Dev Tools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
-* [Awesome Service Workers](https://github.com/TalAter/awesome-service-workers)
+* [Awesome Service Workers](https://github.com/TalAter/awesome-service-workers) | [Awesome Service Workers](https://github.com/mbj36/awesome-service-workers)
 * [Awesome JS Drama](https://github.com/scottcorgan/awesome-js-drama)
 * [JS Foundation](https://js.foundation/)
   - [Projects](https://js.foundation/projects/)
