@@ -21,6 +21,7 @@
 
 ### [VoCore2](http://vonger.cn/?p=2652)
 * [VoCore2 Lite](https://www.indiegogo.com/projects/vocore2-4-coin-sized-linux-computer-with-wifi) - $4 Coin-sized Linux Computer with WiFi
+* [Move over Raspberry Pi, here is a $4, coin-sized, open-source Linux computer](http://www.zdnet.com/article/move-over-raspberry-pi-here-is-a-4-coin-sized-open-source-linux-computer/)
 
 ### IoT
 * [Awesome IoT](https://github.com/HQarroum/awesome-iot) by HQarroum
