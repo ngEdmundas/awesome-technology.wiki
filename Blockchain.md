@@ -31,6 +31,9 @@
   - [on GitHub](https://github.com/zcash/zcash)
   - [Zcash begins](https://z.cash/blog/zcash-begins.html)
   - [Download](https://z.cash/download.html)
+* [Dash](https://www.dash.org/) - an open sourced, privacy-centric digital currency with instant transactions.
+  - [on GitHub](https://github.com/dashpay/dash)
+  - [@dashpay](http://twitter.com/dashpay)
 * [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
 * [Watch all six episodes of the series Trust Disrupted: Bitcoin and the Blockchain](https://techcrunch.com/2016/10/15/watch-all-six-episodes-of-our-series-trust-disrupted-bitcoin-and-the-blockchain/)
