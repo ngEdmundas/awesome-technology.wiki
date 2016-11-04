@@ -18,7 +18,8 @@
   - [on GitHub](https://github.com/facebook/draft-js)
   - A React framework for building text editors
   - [Awesome Draft.js](https://github.com/nikgraf/awesome-draft-js)
-* [Next.js](https://github.com/zeit/next.js/) - minimalistic framework for server-rendered React applications
+* [Next.js](https://zeit.co/blog/next) - minimalistic framework for server-rendered React applications
+  - [on GitHub](https://github.com/zeit/next.js/)
   - [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
 * [Internationalization in React](https://medium.freecodecamp.com/internationalization-in-react-7264738274a0)
   - [React Intl](https://github.com/yahoo/react-intl)
