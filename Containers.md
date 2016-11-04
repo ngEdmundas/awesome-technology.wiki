@@ -25,6 +25,7 @@
   - https://hub.docker.com/_/aerospike/ 
 * [Docker Datacenter](http://www.docker.com/products/docker-datacenter)
 * [Docker Flow](https://technologyconversations.com/2016/04/18/docker-flow/)
+* [Docker in Production: A History of Failure](https://thehftguy.wordpress.com/2016/11/01/docker-in-production-an-history-of-failure/)
 * [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
 * [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
 * [How to Build a Local Development Environment Using Docker](http://www.masterzendframework.com/docker-development-environment/)
