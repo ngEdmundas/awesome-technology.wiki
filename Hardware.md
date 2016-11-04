@@ -19,6 +19,9 @@
 ### [BeagleBone](http://beagleboard.org/bone)
 * [Announcing an Open Source ADC board for BeagleBone](https://research.googleblog.com/2016/07/announcing-open-source-adc-board-for.html) by Google Research
 
+### [VoCore2](http://vonger.cn/?p=2652)
+* [VoCore2 Lite](https://www.indiegogo.com/projects/vocore2-4-coin-sized-linux-computer-with-wifi) - $4 Coin-sized Linux Computer with WiFi
+
 ### IoT
 * [Awesome IoT](https://github.com/HQarroum/awesome-iot) by HQarroum
 * [Awesome IoT](https://github.com/phodal/awesome-iot) by phodal
