@@ -56,6 +56,7 @@
 * [4 UX mistakes almost every designer makes](http://www.webdesignerdepot.com/2016/10/4-ux-mistakes-almost-every-designer-makes/)
 * [Progressive enhancement isn’t dead, but it smells funny](https://nolanlawson.com/2016/10/13/progressive-enhancement-isnt-dead-but-it-smells-funny/)
 * [Jared Spool on UX Design](https://blog.intercom.com/jared-spool-on-ux-design/)
+* [UX Power Tools](https://www.uxpower.tools/) - Sketch Style Guides
 
 ***
 
