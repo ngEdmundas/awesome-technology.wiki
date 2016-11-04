@@ -28,6 +28,7 @@
 * [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources)
 * [Awesome Images](https://github.com/heyalexej/awesome-images)
 * [50 Shades of #FAFAFA](https://medium.com/@jon.moore/fifty-shades-of-fafafa-eaa903e36b9c)
+  - [Coolors](https://coolors.co/) - The super fast color schemes generator!
 * [The Ultimate List of Best Free Tools & Resources for Front-End Web Developers](https://medium.com/wd-tips-tricks/the-ultimate-list-of-best-free-tools-resources-for-front-end-web-developers-983c65de3300)
 * [75 of the Smartest Resources for Web Designers](https://medium.com/cmd-t/75-of-the-best-resources-for-web-designers-98208e8709a)
 * [The Complete List of User Experience (UX) Resources & Tools](https://medium.freecodecamp.com/the-complete-list-of-user-experience-ux-resources-tools-7af32aa129f6#.dvl3uuryo)
