@@ -177,7 +177,9 @@
 ### Icons
 * [Tips for Using Icons in Your App](https://uxplanet.org/tips-for-using-icons-in-your-app-541a6728e7d4)
 * [Nucleo](https://nucleoapp.com/) - a library of icons with super powers
-* [Nova](http://www.webalys.com/nova/) - 4,000 Material Design Icons $127, 350 Icons free pack
+* [Nova](http://www.webalys.com/nova/)
+  - 4000 Material Design Icons - $127
+  - 350 Icons free pack
 
 ***
 
