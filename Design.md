@@ -179,7 +179,7 @@
 * [Nucleo](https://nucleoapp.com/) - a library of icons with super powers
 * [Nova](http://www.webalys.com/nova/)
   - 4000 Material Design Icons - $127
-  - 350 Icons free pack
+  - [350 Icons free pack](http://www.webalys.com/nova/free-icons.html)
 
 ***
 
