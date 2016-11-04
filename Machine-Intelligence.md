@@ -130,6 +130,8 @@
 * [Why Deep Learning is Suddenly Changing Your Life?](http://fortune.com/ai-artificial-intelligence-deep-machine-learning/)
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
+* [Machine Learning: Foundations](http://hackaday.com/2016/11/02/machine-learning-foundations/)
+* [Machine Learning and Data Science Resources You Should Know About](https://www.linkedin.com/pulse/machine-learning-data-science-resources-you-should-know-elise-breda)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 * [4 Google data sets to kickstart machine learning](http://www.infoworld.com/article/3131515/artificial-intelligence/4-google-data-sets-to-kickstart-machine-learning.html)
 * [The Commoditization of Machine Learning](http://blog.niraj.io/the-commoditization-of-machine-learning)
