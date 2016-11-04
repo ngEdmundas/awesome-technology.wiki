@@ -27,6 +27,9 @@
     + [Visa Taps Blockchain for Cross-Border Payment Plan](http://www.wsj.com/articles/visa-taps-blockchain-for-cross-border-payment-plan-1477050830)
 * Nasdaq Linq
   - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
+* [Zcash](https://z.cash/) - the first open, permissionless financial system employing zero-knowledge security
+  - [Zcash begins](https://z.cash/blog/zcash-begins.html)
+  - [Download](https://z.cash/download.html)
 * [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
 * [Watch all six episodes of the series Trust Disrupted: Bitcoin and the Blockchain](https://techcrunch.com/2016/10/15/watch-all-six-episodes-of-our-series-trust-disrupted-bitcoin-and-the-blockchain/)
