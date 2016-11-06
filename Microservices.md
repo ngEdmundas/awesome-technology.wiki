@@ -1,6 +1,5 @@
 ### [Awesome Microservices](https://github.com/mfornos/awesome-microservices)
 * [Awesome REST](https://github.com/marmelab/awesome-rest)
-* [Awesome WebRTC](https://github.com/openrtc-io/awesome-webrtc)
 * [Awesome API](https://github.com/Kikobeats/awesome-api)
 * http://www.slideshare.net/ewolff/nanoservices-and-microservices-with-java 
 * http://microservices-book.com/primer.html
@@ -13,6 +12,15 @@
 * [Open API Initiative](https://openapis.org/)
   - [An Open API Initiative Update](https://www.infoq.com/articles/open-api-initiative-update)
   - [The OpenAPI Specification (fka The Swagger Specification)](https://github.com/OAI/OpenAPI-Specification)
+
+***
+
+### Peer-to-Peer
+* [Awesome Peer-to-Peer](https://github.com/kgryte/awesome-peer-to-peer)
+* [Awesome WebRTC](https://github.com/openrtc-io/awesome-webrtc)
+* [Awesome WebTorrent clones](https://github.com/DiegoRBaquero/awesome-webtorrent-clones)
+
+***
 
 ### Pluralsight Courses
 * https://app.pluralsight.com/library/courses/microservices-architecture 
