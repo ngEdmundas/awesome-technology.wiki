@@ -21,6 +21,7 @@
   - [blog](https://blog.rstudio.org/2016/09/27/sparklyr-r-interface-for-apache-spark/)
 * [Tutorial: Scalable R on Spark with SparkR, sparklyr and RevoScaleR](http://blog.revolutionanalytics.com/2016/10/tutorial-scalable-r-on-spark.html)
 * [18 New Must Read Books for Data Scientists on R and Python](https://www.analyticsvidhya.com/blog/2016/10/18-new-must-read-books-for-data-scientists-on-r-and-python/)
+* [R exercises](http://r-exercises.com/)
 
 ### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/) (**Ju**lia, **Pyt**hon, **R**)
   - [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
