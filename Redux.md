@@ -3,6 +3,11 @@
 * [Awesome Redux](https://github.com/xgrommx/awesome-redux)
 * [Awesome Redux](https://github.com/brillout/awesome-redux)
 * [Redux like Dan Abramov](https://medium.com/@hackupstate/redux-like-dan-abramov-7f4184979219)
+* [Redux-ORM](https://github.com/tommikaikkonen/redux-orm) - A small, simple and immutable ORM to manage relational data in your Redux store.
+  - Practical Redux
+    + [Part 0: Introduction](http://blog.isquaredsoftware.com/2016/10/practical-redux-part-0-introduction/)
+    + [Part 1: Redux-ORM Basics](http://blog.isquaredsoftware.com/2016/10/practical-redux-part-1-redux-orm-basics/)
+    + [Part 2: Redux-ORM Concepts and Techniques](http://blog.isquaredsoftware.com/2016/10/practical-redux-part-2-redux-orm-concepts-and-techniques/)
 * [3 Simple steps to improve React Redux Code](https://www.ckl.io/blog/3-simple-steps-to-improve-react-redux-code/)
 * [Things I wish I knew about Redux](https://medium.com/horrible-hacks/things-i-wish-i-knew-about-redux-9924abf2f9e0)
 * [Jumpsuit - A minimal React/Redux framework](https://medium.com/@tannerlinsley/jumpsuit-react-redux-made-simple-e3186ba1b077)
