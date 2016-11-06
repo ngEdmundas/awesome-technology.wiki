@@ -38,6 +38,7 @@
   - [Blockchain, a disruptive technology, transforms the world of fashion](http://investorsbuz.com/2016/11/05/transforms-the-world-of-fashion/)
 * [Lisk](https://lisk.io/) - Blockchain Applications. Written in JavaScript. Running on Sidechains.
   - [These cofounders live in separate countries and have never even met — and they're trying to create a new kind of money](http://nordic.businessinsider.com/24-year-old-raises-66-million-for-bitcoin-app-store-2016-5/)
+* [Chain of Things](http://www.chainofthings.com/)
 * [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
 * [Watch all six episodes of the series Trust Disrupted: Bitcoin and the Blockchain](https://techcrunch.com/2016/10/15/watch-all-six-episodes-of-our-series-trust-disrupted-bitcoin-and-the-blockchain/)
