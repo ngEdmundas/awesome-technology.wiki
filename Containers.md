@@ -26,6 +26,7 @@
 * [Docker Datacenter](http://www.docker.com/products/docker-datacenter)
 * [Docker Flow](https://technologyconversations.com/2016/04/18/docker-flow/)
 * [Docker in Production: A History of Failure](https://thehftguy.wordpress.com/2016/11/01/docker-in-production-an-history-of-failure/)
+  - [Docker in Production: A retort](http://patrobinson.github.io/2016/11/05/docker-in-production/)
 * [Docker is Actively Harmful to Engineering Organizations](https://www.facebook.com/notes/roy-williams/docker-is-actively-harmful-to-engineering-organizations/10154683962492203/)
 * [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
 * [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
