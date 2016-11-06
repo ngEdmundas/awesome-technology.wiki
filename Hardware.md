@@ -23,6 +23,9 @@
 * [VoCore2 Lite](https://www.indiegogo.com/projects/vocore2-4-coin-sized-linux-computer-with-wifi) - $4 Coin-sized Linux Computer with WiFi
 * [Move over Raspberry Pi, here is a $4, coin-sized, open-source Linux computer](http://www.zdnet.com/article/move-over-raspberry-pi-here-is-a-4-coin-sized-open-source-linux-computer/)
 
+### [Magic Leap](https://www.magicleap.com/)
+* [Inside Magic Leap, The Secretive $4.5 Billion Startup Changing Computing Forever](http://www.forbes.com/sites/davidewalt/2016/11/02/inside-magic-leap-the-secretive-4-5-billion-startup-changing-computing-forever/)
+
 ### IoT
 * [Awesome IoT](https://github.com/HQarroum/awesome-iot) by HQarroum
 * [Awesome IoT](https://github.com/phodal/awesome-iot) by phodal
