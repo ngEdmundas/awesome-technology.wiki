@@ -34,6 +34,8 @@
 * [Dash](https://www.dash.org/) - an open sourced, privacy-centric digital currency with instant transactions.
   - [on GitHub](https://github.com/dashpay/dash)
   - [@dashpay](http://twitter.com/dashpay)
+* [VeChain](https://vechain.com/indexen.php) - BlockChain Technology Protects Brands & Products
+  - [Blockchain, a disruptive technology, transforms the world of fashion](http://investorsbuz.com/2016/11/05/transforms-the-world-of-fashion/)
 * [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
 * [Watch all six episodes of the series Trust Disrupted: Bitcoin and the Blockchain](https://techcrunch.com/2016/10/15/watch-all-six-episodes-of-our-series-trust-disrupted-bitcoin-and-the-blockchain/)
