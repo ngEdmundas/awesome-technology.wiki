@@ -50,3 +50,5 @@
   - [CRDT](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type) - Conflict-free replicated data type
   - [Readings in conflict-free replicated data types](http://christophermeiklejohn.com/crdt/2014/07/22/readings-in-crdts.html)
   - [Strong Eventual Consistency and Conflict-free Replicated Data Types](https://www.microsoft.com/en-us/research/video/strong-eventual-consistency-and-conflict-free-replicated-data-types/) (video) by Marc Shapiro
+* Replex
+  - [Replex: A scalable, highly available multi-index data store](https://blog.acolyer.org/2016/10/27/replex-a-scalable-highly-available-multi-index-data-store/)
