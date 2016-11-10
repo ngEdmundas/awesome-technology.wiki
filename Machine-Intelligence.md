@@ -9,6 +9,7 @@
 ### Machine Intelligence
 * [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
 * [Machine learning versus AI: what's the difference?](http://www.wired.co.uk/article/machine-learning-ai-explained)
+* [What Artificial Intelligence Can and Can’t Do Right Now](https://hbr.org/2016/11/what-artificial-intelligence-can-and-cant-do-right-now) by Andrew Ng
 
 ***
 
