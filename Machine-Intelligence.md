@@ -144,12 +144,13 @@
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 * [4 Google data sets to kickstart machine learning](http://www.infoworld.com/article/3131515/artificial-intelligence/4-google-data-sets-to-kickstart-machine-learning.html)
 * [The Commoditization of Machine Learning](http://blog.niraj.io/the-commoditization-of-machine-learning)
+* [The Commoditization of Deep Learning](https://medium.com/@geoff.bradway/the-commoditization-of-deep-learning-92e65197e879)
 * [Skymind](https://skymind.io/) - Deep Learning for Enterprise Level Applications
   - [Deep Learning for Java](http://deeplearning4j.org/) - Open-Source, Distributed, Deep Learning Library for the JVM
     + [on GitHub](https://github.com/deeplearning4j/deeplearning4j)
   - [Skymind raises $3M to bring its Java deep-learning library to the masses](https://techcrunch.com/2016/09/28/skymind-raises-3m-to-bring-its-java-deep-learning-library-to-the-masses/)
-* [The Commoditization of Deep Learning](https://medium.com/@geoff.bradway/the-commoditization-of-deep-learning-92e65197e879)
 * [Approaching (Almost) Any Machine Learning Problem](http://www.iamwire.com/2016/10/approaching-almost-any-machine-learning-problem/142291)
+* [Why is machine learning 'hard'?](http://ai.stanford.edu/~zayd/why-is-machine-learning-hard.html)
 * [Deep Learning Key Terms, Explained](http://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html)
 * [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
