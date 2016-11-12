@@ -98,7 +98,9 @@
 * [Facebook Torch](http://torch.ch)
   + [Awesome Torch](https://github.com/carpedm20/awesome-torch)
 * [Facebook FastText](https://github.com/facebookresearch/fastText)
-  + https://techcrunch.com/2016/08/18/facebooks-artificial-intelligence-research-lab-releases-open-source-fasttext-on-github/ 
+  + https://techcrunch.com/2016/08/18/facebooks-artificial-intelligence-research-lab-releases-open-source-fasttext-on-github/
+* [Twitter Cortex](https://cortex.twitter.com/)
+  - [Periscope](https://www.periscope.tv/)
 * [Theano](http://deeplearning.net/software/theano/)
   - [Training Neural Networks with Theano](http://blog.asidatascience.com/training-neural-networks-with-theano/)
 * [Keras](http://keras.io/)
@@ -122,6 +124,7 @@
   - [@xdotai(https://twitter.com/xdotai)
 * [Vesper](https://www.vesper.ai/) - A superhuman assistant for 5% of the cost
 * [AI2](http://allenai.org/) - Allen Institute for Artificial Intelligence ([@allenai_org](https://twitter.com/allenai_org))
+  - [Data](http://allenai.org/data.html) - A collection of open data sets used by AI2 researchers
   - [Aristo](http://allenai.org/aristo/) - Answering science questions
     + [Demo](http://aristo-demo.allenai.org/)
   - [Semantic Scholar](https://www.semanticscholar.org/) - Semantic Literature Search
