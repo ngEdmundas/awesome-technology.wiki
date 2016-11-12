@@ -1,4 +1,5 @@
-[Machine Intelligence](#machine-intelligence)
+#### Table of Contents
+* [Machine Intelligence](#machine-intelligence)
 * [AI](#ai)
 * [Neural Networks](#neural-networks)
 * [Software](#software)
