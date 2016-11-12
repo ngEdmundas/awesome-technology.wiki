@@ -121,8 +121,27 @@
   - [User profile](https://my.x.ai/)
   - [@xdotai(https://twitter.com/xdotai)
 * [Vesper](https://www.vesper.ai/) - A superhuman assistant for 5% of the cost
-* [Semantic Scholar](https://www.semanticscholar.org/)
-  - [Scientists gain a versatile, modern search engine with the AI-powered Semantic Scholar](https://techcrunch.com/2016/11/11/scientists-gain-a-versatile-modern-search-engine-with-the-ai-powered-semantic-scholar/)
+* [AI2](http://allenai.org/) - Allen Institute for Artificial Intelligence ([@allenai_org](https://twitter.com/allenai_org))
+  - [Aristo](http://allenai.org/aristo/) - Answering science questions
+    + [Demo](http://aristo-demo.allenai.org/)
+  - [Semantic Scholar](https://www.semanticscholar.org/) - Semantic Literature Search
+    + [Scientists gain a versatile, modern search engine with the AI-powered Semantic Scholar](https://techcrunch.com/2016/11/11/scientists-gain-a-versatile-modern-search-engine-with-the-ai-powered-semantic-scholar/)
+  - [Plato](http://allenai.org/plato/) - Extracting knowledge from images, diagrams, and videos
+    + [imSitu](http://imsitu.org/) - a dataset supporting situation recognition, the problem of producing a concise summary of the situation an image depicts.
+    + [XNOR-Net](http://allenai.org/plato/xnornet) - ImageNet Classification Using Binary Convolutional Neural Networks
+    + [Forces](http://allenai.org/plato/forces) - Learning to Predict the Effect of Forces
+    + [Diagram Understanding](http://allenai.org/plato/diagram-understanding/)
+      * [Dataset](http://ai2-website.s3.amazonaws.com/data/ai2d-all.zip)
+    + [Charades](http://allenai.org/plato/charades/)
+    + [Newtonian Image Understanding](http://allenai.org/plato/newtonian-understanding)
+    + [VisKE](http://viske.allenai.org/) - VISual Knowledge Extraction and question answering system
+    + [LEVAN](http://levan.allenai.org/) - fully-automated visual concept learning program
+  - [Euclid](http://allenai.org/euclid/) - Solving math and geometry problems
+    + [Live Demo](http://euclid.allenai.org/)
+    + [GeoS](http://geometry.allenai.org/) - End-to-End Geometry Problem Solver
+      * [on GitHub](https://github.com/seominjoon/geosolver)
+      * [Interactive Demo](http://geometry.allenai.org/demo/)
+      * [G-Aligner](http://geo.dev.allenai.org:8080/vpsel/) - Aligning geometric entities in text and diagram
 
 ***
 
