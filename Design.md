@@ -104,11 +104,26 @@
 
 ***
 
-### Material Design, Angular Material
+### [Material Design](http://material.io/), Angular Material
 * [Awesome Material Design](https://github.com/lightSky/Awesome-MaterialDesign)
-- [Awesome Material](https://github.com/sachin1092/awesome-material)
+* [Awesome Material](https://github.com/sachin1092/awesome-material)
+* [Material Design](http://material.io/)
+  - [Design Is Never Done](https://design.google.com/articles/design-is-never-done/)
+  - Guidelines
+    + [Design Guidelines](https://material.io/spec/) ([Old URL](https://material.google.com/))
+    + [Icons](https://material.io/icons/)
+  - Tools
+    + [Material Early Access Program](http://material.io/earlyaccess)
+    + [Gallery](https://material.io/gallery/) - Design collaboration, simplified
+    + [Stage](https://material.io/stage/) - Define dynamic interfaces with interactive motion
+      * [Pixate](http://www.pixate.com/)
+      * [http://relativewave.com/form/](Form) by RelativeWave - Instant Native Prototypes
+    + [Remixer](https://github.com/material-foundation/material-remixer) (on GitHub)
+    + [Resizer](http://material.io/resizer/)
+    + [Device Metrics](https://material.io/devices/)
 * [Materialize](http://materializecss.com/)
 * [Eight don’ts for your Material Design app](https://blog.prototypr.io/common-material-design-bad-practices-to-avoid-b7995f251329)
+* [Google is making it easier for anyone to design beautiful apps](http://www.theverge.com/2016/10/26/13418012/google-material-design-stage-gallery-pixate)
 
 ***
 
