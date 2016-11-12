@@ -239,7 +239,7 @@
   - [Awesome D3](https://github.com/wbkd/awesome-d3)
   - [D3.js Data Visualization Fundamentals](https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals)
   - https://app.pluralsight.com/library/courses/geospatial-mapping-d3
- * [5 open source dashboard tools for visualizing data](https://opensource.com/business/16/11/open-source-dashboard-tools-visualizing-data)
+* [5 open source dashboard tools for visualizing data](https://opensource.com/business/16/11/open-source-dashboard-tools-visualizing-data)
   - [Freeboard](http://freeboard.io/), [Mozaïk](http://mozaik.rocks/), [Dashbuilder](http://dashbuilder.org/), [Grafana](http://grafana.org), [Stashboard](http://www.stashboard.org/)
 
 ***
