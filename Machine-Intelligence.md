@@ -121,6 +121,8 @@
   - [User profile](https://my.x.ai/)
   - [@xdotai(https://twitter.com/xdotai)
 * [Vesper](https://www.vesper.ai/) - A superhuman assistant for 5% of the cost
+* [Semantic Scholar](https://www.semanticscholar.org/)
+  - [Scientists gain a versatile, modern search engine with the AI-powered Semantic Scholar](https://techcrunch.com/2016/11/11/scientists-gain-a-versatile-modern-search-engine-with-the-ai-powered-semantic-scholar/)
 
 ***
 
