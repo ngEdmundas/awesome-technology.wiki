@@ -32,6 +32,7 @@
 * [Awesome Open IoT](https://github.com/Agile-IoT/awesome-open-iot) by Agile-IoT
 * [Awesome IoT](https://github.com/dharmeshkakadia/awesome-IoT) by dharmeshkakadia
 * [Awesome IoT Hybrid](https://github.com/weblancaster/awesome-IoT-hybrid)
+* [How we ditched HTTP and transitioned to MQTT!](https://blog.hypertrack.io/2016/11/10/how-we-ditched-http-and-transitioned-to-mqtt/)
 
 ### [Johnny-Five](http://johnny-five.io/) - The JavaScript Robotics & IoT Platform by Bocoup
 
