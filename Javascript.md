@@ -143,7 +143,7 @@
   - You can't go wrong with React
   - Vue is the new up-and-comer
   - Angular 2 > Angular
-* [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
+* [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (Node, NPM, Yarn, ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
   - [ESLint Plugin Unicorn](https://github.com/sindresorhus/eslint-plugin-unicorn) - Awesome ESLint Rules
