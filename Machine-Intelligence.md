@@ -146,6 +146,7 @@
       * [on GitHub](https://github.com/seominjoon/geosolver)
       * [Interactive Demo](http://geometry.allenai.org/demo/)
       * [G-Aligner](http://geo.dev.allenai.org:8080/vpsel/) - Aligning geometric entities in text and diagram
+* [Mybridge](https://www.mybridge.co/) - Reading App for Professionals
 
 ***
 
