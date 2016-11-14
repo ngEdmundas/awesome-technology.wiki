@@ -62,6 +62,6 @@
   13. Prediction Platforms & Online Gaming: [Satoshi Dice](http://www.satoshidice.com/), [Augur](https://www.augur.net/), [Deckbound](https://www.deckbound.com/)
   14. Digitization of documents and contracts: [Colu](https://www.colu.co/)
   15.  Digital Security Trading: [Symbiont](http://symbiont.io/), [Secure Asset Exchange](http://www.secureae.com/), [Bitshares](https://bitshares.org/)
-  16. Luxury and Medical Goods Authentication: [Everledger](http://www.everledger.io/), [ChainLink], (https://www.linkedin.com/company/chainlink), [Blockverify](http://www.blockverify.io/), [Provenance](https://www.provenance.org/)
+  16. Luxury and Medical Goods Authentication: [Everledger](http://www.everledger.io/), [ChainLink] (https://www.linkedin.com/company/chainlink), [Blockverify](http://www.blockverify.io/), [Provenance](https://www.provenance.org/)
   17. Govermental Services: [Bitnation](https://bitnation.co/), [Stampery](https://stampery.com/), [Shocard](https://shocard.com/)
 
