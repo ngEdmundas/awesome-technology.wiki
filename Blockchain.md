@@ -46,3 +46,4 @@
   - [on YouTube](https://www.youtube.com/playlist?list=PLHRxVckaE8daSH4OEReWshCKWu3iIOIS-)
 * [Why Blockchain Won’t Disrupt Banks First](http://www.coindesk.com/blockchain-wont-disrupt-banks-first/)
 * [Aussie Bank's 7000-Mile Blockchain Experiment Could Change Trade](https://www.bloomberg.com/news/articles/2016-10-23/cotton-bales-7-000-mile-trip-heralds-blockchain-future-in-trade)
+* [17 Blockchain Disruptive Use Cases](https://everisnext.com/2016/05/31/17-blockchain-disruptive-use-cases/)
