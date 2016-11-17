@@ -10,6 +10,7 @@
 * [Angular 2, Ionic 2](#angular-2-ionic-2)
 * [Aurelia](#aurelia)
 * [Vue.js](#vuejs)
+* [Next.js](#nextjs)
 * [Frameworks](#frameworks)
 * [IDEs](#ides)
 * [Data Visualization](#data-visualization)
@@ -206,6 +207,11 @@
 * [Vue.js Crowdfunding on Patreon](https://www.patreon.com/evanyou)
 * [Why We Chose Vue.js](https://about.gitlab.com/2016/10/20/why-we-chose-vue/) at GitLab
 * [Vue.js is easier to learn than jQuery](https://medium.com/js-dojo/vue-js-is-easier-to-learn-than-jquery-abbbb9c12cf8)
+
+***
+
+### Next.js
+* [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
 
 ***
 
