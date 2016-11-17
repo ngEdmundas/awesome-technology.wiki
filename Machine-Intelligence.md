@@ -153,6 +153,10 @@
 * [Fuzzy.ai](https://fuzzy.ai/)
 * [Mezi](http://mezi.com/) - personal assistant for travel
   - [AI-powered virtual assistant, Mezi, pivots to focus on travel](https://techcrunch.com/2016/11/15/ai-powered-virtual-assistant-mezi-pivots-to-focus-on-travel/)
+* [Salesforce Einstein](http://www.salesforce.com/einstein/)
+  - [Salesforce Introduces Salesforce Einstein—Artificial Intelligence for Everyone](http://www.salesforce.com/company/news-press/press-releases/2016/09/160919.jsp)
+  - [Salesforce Einstein Makes Bold Claims With First AI Technologies](https://www.fastcompany.com/3065693/mind-and-machine/salesforce-einstein-makes-bold-claims-with-first-ai-technologies)
+* [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) - The Stanford Question Answering Dataset
 
 ***
 
