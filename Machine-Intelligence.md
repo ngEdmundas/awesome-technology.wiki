@@ -149,6 +149,8 @@
       * [G-Aligner](http://geo.dev.allenai.org:8080/vpsel/) - Aligning geometric entities in text and diagram
 * [Mybridge](https://www.mybridge.co/) - Reading App for Professionals
 * [Fuzzy.ai](https://fuzzy.ai/)
+* [Mezi](http://mezi.com/) - personal assistant for travel
+  - [AI-powered virtual assistant, Mezi, pivots to focus on travel](https://techcrunch.com/2016/11/15/ai-powered-virtual-assistant-mezi-pivots-to-focus-on-travel/)
 
 ***
 
