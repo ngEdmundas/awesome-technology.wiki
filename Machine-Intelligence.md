@@ -30,6 +30,7 @@
   - https://gym.openai.com/docs 
   - https://github.com/openai/gym 
   - https://en.wikipedia.org/wiki/OpenAI
+  - [OpenAI and Microsoft](https://openai.com/blog/openai-and-microsoft/)
 * [Element AI](http://www.elementai.com/)
   - [AI Pioneer Yoshua Bengio is Launching Element AI, a Deep Learning Incubator](https://www.wired.com/2016/10/ai-pioneer-yoshua-bengio-launching-element-ai-deep-learning-incubator/)
 * [Microsoft AI and Research Group](http://news.microsoft.com/2016/09/29/microsoft-expands-artificial-intelligence-ai-efforts-with-creation-of-new-microsoft-ai-and-research-group)
