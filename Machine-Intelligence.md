@@ -12,6 +12,7 @@
 * [Machine learning versus AI: what's the difference?](http://www.wired.co.uk/article/machine-learning-ai-explained)
 * [What Artificial Intelligence Can and Can’t Do Right Now](https://hbr.org/2016/11/what-artificial-intelligence-can-and-cant-do-right-now) by Andrew Ng
 * [Why Deep Learning is Radically Different from Machine Learning](https://medium.com/intuitionmachine/why-deep-learning-is-radically-different-from-machine-learning-945a4a65da4d)
+* [The Non-Technical Guide to Machine Learning & Artificial Intelligence](https://medium.com/machine-learnings/a-humans-guide-to-machine-learning-e179f43b67a0)
 
 ***
 
