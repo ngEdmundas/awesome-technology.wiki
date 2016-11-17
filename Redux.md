@@ -18,3 +18,5 @@
 * [Avoiding Accidental Complexity When Structuring Your App State](https://hackernoon.com/avoiding-accidental-complexity-when-structuring-your-app-state-6e6d22ad5e2a)
 * [My journey toward a maintainable project structure for React/Redux](https://medium.com/@mmazzarolo/my-journey-toward-a-maintainable-project-structure-for-react-redux-b05dfd999b5)
 * [Redux Step by Step: A Simple and Robust Workflow for Real Life Apps](https://hackernoon.com/redux-step-by-step-a-simple-and-robust-workflow-for-real-life-apps-1fdf7df46092)
+* [Redux Stack: Modular Redux Configuration](https://medium.com/@jondot/redux-stack-modular-redux-configuration-ec96412a2262)
+  - [on GitHub](https://github.com/jondot/redux-stack)
