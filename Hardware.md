@@ -71,3 +71,8 @@ Microsoft [Project Catapult](https://www.microsoft.com/en-us/research/project/pr
 * [Microsoft's FPGA-powered supercomputers can translate Wikipedia faster than you can blink](http://www.pcworld.com/article/3124486/hardware/microsofts-fpga-powered-supercomputer-can-translate-wikipedia-faster-than-you-can-blink.html)
 * [Microsoft is retooling its datacenters with FPGA chips](http://www.winbeta.org/news/microsoft-is-retooling-its-datacenters-with-fpga-chips)
 * [Catapult in the University of Texas at Austin](https://www.tacc.utexas.edu/systems/catapult)
+
+***
+
+## History
+* [A History of Hard Drives](https://www.backblaze.com/blog/history-hard-drives/)
