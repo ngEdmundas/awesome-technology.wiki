@@ -47,6 +47,7 @@
   - [A quick guide to JavaScript Promises](https://www.twilio.com/blog/2016/10/guide-to-javascript-promises.html)
   - [JavaScript Promises: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
   - [Async functions - making promises friendly](https://developers.google.com/web/fundamentals/getting-started/primers/async-functions)
+* [An Introduction Into Lenses In JavaScript](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5) - Functional Getter/Setter
 * [https://javascriptair.com/](https://javascriptair.com/) - The live broadcast podcast all about JavaScript (**ended**)
   - 49 episodes
 * Javascript training
