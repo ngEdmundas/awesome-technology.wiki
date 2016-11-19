@@ -161,6 +161,7 @@
 * [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) - The Stanford Question Answering Dataset
 * [Dextro](https://www.dextro.co/) makes videos discoverable, searchable, and curatable using machine learning
 * [A.I. Experiments](https://aiexperiments.withgoogle.com/) (Google)
+  - [A New Google Site Lets You Play With Its Wildest AI Toys](https://www.fastcodesign.com/3065752/this-new-google-site-lets-you-play-with-its-ai-toys)
 * [Wekinator](http://www.wekinator.org/)
 * [Convnet.js](http://cs.stanford.edu/people/karpathy/convnetjs/started.html)
 * [OpenFrameworks](https://github.com/ml4a/ml4a-ofx)
