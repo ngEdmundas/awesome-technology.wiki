@@ -159,6 +159,7 @@
   - [Salesforce Einstein Makes Bold Claims With First AI Technologies](https://www.fastcompany.com/3065693/mind-and-machine/salesforce-einstein-makes-bold-claims-with-first-ai-technologies)
 * [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) - The Stanford Question Answering Dataset
 * [Dextro](https://www.dextro.co/) makes videos discoverable, searchable, and curatable using machine learning
+* [A.I. Experiments](https://aiexperiments.withgoogle.com/) (Google)
 
 ***
 
