@@ -143,6 +143,7 @@
 * [HUE.CSS](http://evankarageorgos.github.io/hue/grid.html) - A huge collection of CSS backdrops
 * [Stunning Examples of CSS Loaders](http://www.catswhocode.com/blog/stunning-examples-of-css-loaders)
 * [15kb of CSS is all you’ll ever need ⚡️](https://medium.com/@philipardeljan/15kb-of-css-is-all-youll-ever-need-%EF%B8%8F-634da7258338)
+* [Top 20 Best Free CSS3 Frameworks for Web Development](https://medium.com/web-development-zone/top-20-best-free-css3-frameworks-for-web-development-6d1bdf7bfd6e)
 
 ***
 
