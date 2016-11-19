@@ -109,7 +109,8 @@
 * [Theano](http://deeplearning.net/software/theano/)
   - [Training Neural Networks with Theano](http://blog.asidatascience.com/training-neural-networks-with-theano/)
 * [Keras](http://keras.io/)
-  + https://github.com/matthiasplappert/keras-rl 
+  + https://github.com/matthiasplappert/keras-rl
+  + [keras.js](https://github.com/transcranial/keras-js)
   + [Deep Learning with Keras](https://github.com/leriomaggio/deep-learning-keras-euroscipy2016)
 * [Comma.io](https://github.com/commaai/research)
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
@@ -160,6 +161,9 @@
 * [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) - The Stanford Question Answering Dataset
 * [Dextro](https://www.dextro.co/) makes videos discoverable, searchable, and curatable using machine learning
 * [A.I. Experiments](https://aiexperiments.withgoogle.com/) (Google)
+* [Wekinator](http://www.wekinator.org/)
+* [Convnet.js](http://cs.stanford.edu/people/karpathy/convnetjs/started.html)
+* [OpenFrameworks](https://github.com/ml4a/ml4a-ofx)
 
 ***
 
