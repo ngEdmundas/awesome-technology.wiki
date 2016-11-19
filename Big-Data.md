@@ -42,5 +42,8 @@
 ### Apache Kafka
 * [Apache Kafka: Online Talk Series](http://www.confluent.io/apache-kafka-talk-series)
 
+### [Apache Solr](https://lucene.apache.org/solr/)
+* [10 Reasons to Choose Apache Solr Over Elasticsearch](https://dzone.com/articles/10-reasons-to-choose-apache-solr-over-elasticsearc)
+
 ### Visualization
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
