@@ -229,6 +229,9 @@
 * [Layzr.js](http://callmecavs.com/layzr.js/) - A small, fast, and modern library for lazy loading images
   - [Who Needs AMP? How to Lazy Load Responsive Images Quick and Easy with Layzr.js](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 * [Notification Logger](https://github.com/hkirat/notification-logger)
+* [mo.js](http://mojs.io/) - Motion Graphics for the Web
+  - [on GitHub](https://github.com/legomushroom/mojs)
+  - [An Introduction to mo.js](https://css-tricks.com/introduction-mo-js/)
 
 ***
 
