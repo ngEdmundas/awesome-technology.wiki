@@ -30,6 +30,8 @@
  - [5 benefits of static GraphQL queries](https://medium.com/apollo-stack/5-benefits-of-static-graphql-queries-b7fa90b0b69a)
     + Predictable loading, amazing dev tools, and a common language
   - [Navigating your transition to GraphQL](https://dev-blog.apollodata.com/navigating-your-transition-to-graphql-28a4dfa3acfb?gi=b9d433e62e42) - The GraphQL-First development process
+  - [GraphQL Seems Like We Do Not Want To Do The Hard Work Of API Design](http://apievangelist.com/2016/08/30/graphql-seems-like-we-do-not-want-to-do-the-hard-work-of-api-design/)
+    + [GraphQL: The next generation of API design](https://dev-blog.apollodata.com/graphql-the-next-generation-of-api-design-f24b1689756a)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
@@ -78,6 +80,8 @@
 ### [Apollo](http://www.apollostack.com/)
  - [Apollo Stack](https://medium.com/apollo-stack)
  - [Apollo Client](http://dev.apollodata.com/)
+ - [Optics](https://apollodata.com/optics) - Analytics for GraphQL
+ - [graphql-tools](http://dev.apollodata.com/tools/graphql-tools/index.html)
  - Sample apps
     + https://github.com/nnance/f8app-apollo 
     + https://github.com/apollostack/GitHunt 
