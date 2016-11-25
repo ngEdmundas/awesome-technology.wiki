@@ -20,3 +20,4 @@
 * [Redux Step by Step: A Simple and Robust Workflow for Real Life Apps](https://hackernoon.com/redux-step-by-step-a-simple-and-robust-workflow-for-real-life-apps-1fdf7df46092)
 * [Redux Stack: Modular Redux Configuration](https://medium.com/@jondot/redux-stack-modular-redux-configuration-ec96412a2262)
   - [on GitHub](https://github.com/jondot/redux-stack)
+* [Tips For a Better Redux Architecture: Lessons for Enterprise Scale](https://hashnode.com/post/tips-for-a-better-redux-architecture-lessons-for-enterprise-scale-civrlqhuy0keqc6539boivk2f)
