@@ -145,6 +145,8 @@
   - You can't go wrong with React
   - Vue is the new up-and-comer
   - Angular 2 > Angular
+  - [Top 10 JavaScript Frameworks for Modern Web Apps](https://javascriptwebentwicklung.wordpress.com/2016/11/22/javascript-web-app-development/)
+    + Angular, React, Ember, Aurelia, Meteor, Backbone, Polymer, Knockout, Vue, Mercury
 * [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (Node, NPM, Yarn, ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
