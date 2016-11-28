@@ -62,6 +62,7 @@
 * [Digital Trends 10: Artificial Intelligence](http://www.digitaltrends.com/features/dt10-ai-apocalypse-a-tired-hollywood-trope-or-human-destiny/)
 * [7 Ways to Introduce AI into Your Organization](https://hbr.org/2016/10/7-ways-to-introduce-ai-into-your-organization)
 * [We Don't Always Know What AI Is Thinking—And That Can Be Scary](https://www.fastcompany.com/3064368/mind-and-machine/we-dont-always-know-what-ai-is-thinking-and-that-can-be-scary)
+* [Relax, artificial intelligence isn’t coming for your job](https://techcrunch.com/2016/11/27/relax-artificial-intelligence-isnt-coming-for-your-job/)
 
 ***
 
