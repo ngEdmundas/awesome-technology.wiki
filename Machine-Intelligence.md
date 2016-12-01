@@ -14,6 +14,17 @@
 * [Why Deep Learning is Radically Different from Machine Learning](https://medium.com/intuitionmachine/why-deep-learning-is-radically-different-from-machine-learning-945a4a65da4d)
 * [The Non-Technical Guide to Machine Learning & Artificial Intelligence](https://medium.com/machine-learnings/a-humans-guide-to-machine-learning-e179f43b67a0)
 * [The What, How, and Why of Artificial Intelligence, Machine Learning, and Self-Driving Cars](http://blog.udacity.com/2016/11/artificial-intelligence-machine-learning-self-driving-cars.html)
+* [The 10 Best AI, Data Science and Machine Learning Podcasts](https://medium.com/startup-grind/the-10-best-ai-data-science-and-machine-learning-podcasts-d7495cfb127c)
+  - [The Data Sceptic](http://dataskeptic.com/)
+  - [Linear Digressions](http://lineardigressions.com/)
+  - [Talking Machines](http://www.thetalkingmachines.com/)
+  - [The O'Reilly Data Show](https://www.oreilly.com/topics/oreilly-data-show-podcast)
+  - [The O'Reilly Bots Podcast](https://www.oreilly.com/topics/oreilly-bots-podcast)
+  - [Concerning AI](https://concerning.ai/)
+  - [This Week in Machine Learning & AI](https://twimlai.com/)
+  - [Data Stories](http://datastori.es/)
+  - [Learning Machines 101](http://www.learningmachines101.com/)
+  - [Partially Derivative](http://www.partiallyderivative.com/)
 
 ***
 
