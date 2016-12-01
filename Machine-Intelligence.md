@@ -138,6 +138,8 @@
     + [Demo](http://aristo-demo.allenai.org/)
   - [Semantic Scholar](https://www.semanticscholar.org/) - Semantic Literature Search
     + [Scientists gain a versatile, modern search engine with the AI-powered Semantic Scholar](https://techcrunch.com/2016/11/11/scientists-gain-a-versatile-modern-search-engine-with-the-ai-powered-semantic-scholar/)
+  - [IRIS.AI](https://the.iris.ai/)
+    + [Artificial Intelligence Could Dig Up Cures Buried Online](https://www.wired.com/2016/11/artificial-intelligence-dig-cures-buried-online/)
   - [Plato](http://allenai.org/plato/) - Extracting knowledge from images, diagrams, and videos
     + [imSitu](http://imsitu.org/) - a dataset supporting situation recognition, the problem of producing a concise summary of the situation an image depicts.
     + [XNOR-Net](http://allenai.org/plato/xnornet) - ImageNet Classification Using Binary Convolutional Neural Networks
