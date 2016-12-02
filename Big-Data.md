@@ -47,3 +47,4 @@
 
 ### Visualization
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
+* [Superset](https://github.com/airbnb/superset)
