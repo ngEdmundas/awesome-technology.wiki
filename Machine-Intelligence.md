@@ -181,6 +181,10 @@
 * [Wekinator](http://www.wekinator.org/)
 * [Convnet.js](http://cs.stanford.edu/people/karpathy/convnetjs/started.html)
 * [OpenFrameworks](https://github.com/ml4a/ml4a-ofx)
+* General Electric
+  - [GE Wants To Be The Next Artificial Intelligence Powerhouse](https://www.fastcompany.com/3065692/mind-and-machine/ge-wants-to-be-the-next-artificial-intelligence-powerhouse)
+  - [Predix](https://www.ge.com/digital/predix)
+  - [Wise.io](http://www.wise.io/)
 
 ***
 
