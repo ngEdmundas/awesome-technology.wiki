@@ -52,6 +52,5 @@
   - [Strong Eventual Consistency and Conflict-free Replicated Data Types](https://www.microsoft.com/en-us/research/video/strong-eventual-consistency-and-conflict-free-replicated-data-types/) (video) by Marc Shapiro
 * Replex
   - [Replex: A scalable, highly available multi-index data store](https://blog.acolyer.org/2016/10/27/replex-a-scalable-highly-available-multi-index-data-store/)
-* [RocksDB](http://rocksdb.org/)
-  - [Rocksplicator](https://github.com/pinterest/rocksplicator) (Facebook Open Source)
-
+* [RocksDB](http://rocksdb.org/) (Facebook Open Source)
+  - [Rocksplicator](https://github.com/pinterest/rocksplicator) (Pinterest)
