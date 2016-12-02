@@ -25,6 +25,7 @@
   - [Data Stories](http://datastori.es/)
   - [Learning Machines 101](http://www.learningmachines101.com/)
   - [Partially Derivative](http://www.partiallyderivative.com/)
+* [Do machines actually beat doctors?](https://lukeoakdenrayner.wordpress.com/2016/11/27/do-computers-already-outperform-doctors/)
 
 ***
 
