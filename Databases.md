@@ -55,3 +55,6 @@
 * [RocksDB](http://rocksdb.org/) (Facebook Open Source)
   - [Rocksplicator](https://github.com/pinterest/rocksplicator) (Pinterest)
 * [GUN](https://github.com/amark/gun)
+* [CloudBoost](https://cloudboost.io/)
+* [kvstore.io](http://www.kvstore.io/)
+* [Hypertable](http://www.hypertable.org/)
