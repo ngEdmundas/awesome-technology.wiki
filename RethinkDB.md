@@ -32,6 +32,7 @@
 * https://app.pluralsight.com/library/courses/rethinkdb-fundamentals 
 * docker pull rethinkdb
 * [Render realtime RethinkDB results in React](https://github.com/mikemintz/react-rethinkdb)
+* [How to build real-time applications using Node.js and RethinkDB](https://blog.jscrambler.com/building-real-time-applications-using-node-js-rethinkdb/)
 * [Java Chat Demo (RethinkDB + Vert.x)](https://github.com/rethinkdb/java-demo)
 * [A Comprehensive Guide to Moving from SQL to RethinkDB](https://www.airpair.com/rethinkdb/posts/moving-from-sql-to-rethinkdb)
 * [RethinkDB + Algolia](https://github.com/rlancer/AlgoliaRethinkDB)
