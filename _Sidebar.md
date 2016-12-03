@@ -13,7 +13,7 @@
   - [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
   - [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
 * [Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
-  - [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
+  - [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB) | [GUN](https://github.com/ngEdmundas/awesome-technology/wiki/GUN)
 * [Machine Intelligence](https://github.com/ngEdmundas/awesome-technology/wiki/Machine-Intelligence)
 * [Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
 * [Big Data](https://github.com/ngEdmundas/awesome-technology/wiki/Big-Data) | [Open Data](https://github.com/ngEdmundas/awesome-technology/wiki/Open-Data)
