@@ -64,6 +64,7 @@
   - [Offline with GunDB](https://www.youtube.com/watch?v=NYiArgkAklE) - Eposode 102 on The Web Platform Podcast
   - [gun-level](https://github.com/PsychoLlama/gun-level) - LevelDB storage plugin for gunDB
   - [gun-server](https://www.npmjs.com/package/gun-server)
+  - [Gun Starter App](https://github.com/gundb/gun-starter-app) - application boilerplate
   - [Gun.Java](https://github.com/anubiann00b/Gun.Java)
   - [#gundb](https://twitter.com/hashtag/gundb)
   - [Specific questions about gunDB as a standalone DB for a Cordova project](http://stackoverflow.com/questions/37863163/specific-questions-about-gundb-as-a-standalone-db-for-a-cordova-project)
