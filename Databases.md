@@ -61,6 +61,7 @@
   - Tutorials
     + [Think](http://gun.js.org/think.html) - ToDo App Tutorial
     + [Converse](http://gun.js.org/converse.html) Tutorial
+  - [gunDB](https://www.youtube.com/channel/UCQAtpf-zi9Pp4__2nToOM8g) on YouTube
   - [Offline with GunDB](https://www.youtube.com/watch?v=NYiArgkAklE) - Eposode 102 on The Web Platform Podcast
   - [gun-level](https://github.com/PsychoLlama/gun-level) - LevelDB storage plugin for gunDB
   - [gun-server](https://www.npmjs.com/package/gun-server)
