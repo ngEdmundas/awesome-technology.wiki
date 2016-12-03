@@ -54,7 +54,7 @@
   - [Replex: A scalable, highly available multi-index data store](https://blog.acolyer.org/2016/10/27/replex-a-scalable-highly-available-multi-index-data-store/)
 * [RocksDB](http://rocksdb.org/) (Facebook Open Source)
   - [Rocksplicator](https://github.com/pinterest/rocksplicator) (Pinterest)
-* [GUN](http://gun.js.org/)
+* [GUN](http://gun.js.org/) - Graph Universe Node
   - [on GitHub](https://github.com/amark/gun)
   - [Wiki](https://github.com/amark/gun/wiki)
     + [Getting Started](https://github.com/amark/gun/wiki/Getting-Started-%28v0.3.x%29)
