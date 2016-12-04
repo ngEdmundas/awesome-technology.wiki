@@ -67,6 +67,7 @@
   - [The Ultimate Flexbox Cheat Sheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
   - [Adobe Web Platform](http://webplatform.adobe.com/)
   - [HTML5 Cheat Sheet](http://websitesetup.org/html5-cheat-sheet/)
+  - [What’s New in HTML 5.1](https://www.sitepoint.com/whats-new-in-html-5-1/)
   - [Sass Guidelines](http://sass-guidelin.es/)
   - [The Elements of HTML](http://rawgithub.com/w3c/elements-of-html/master/index.html)
   - [Codrops CSS Reference](http://tympanus.net/codrops/css_reference/)
