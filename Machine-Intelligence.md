@@ -196,6 +196,15 @@
 * [Awesome Deep Learning for Computer Vision](https://github.com/kjw0612/awesome-deep-vision)
 * [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
 * [Awesome NLP](https://github.com/keonkim/awesome-nlp)
+* [Getting Up to Speed on Deep Learning](https://medium.com/the-mission/getting-up-to-speed-on-deep-learning-20-resources-efec21e0aaf9) - 2016-04-28 on [The Mission](https://medium.com/the-mission) Medium blog by Isaac Madan
+  - [June Update](https://medium.com/the-mission/up-to-speed-on-deep-learning-june-update-bb0f17ccaf0b) - 2016-06-20
+  - [July Update](https://medium.com/the-mission/up-to-speed-on-deep-learning-july-update-6c1d9e6741cf) - 2016-07-18
+  - [July Update, Part 2](https://medium.com/the-mission/up-to-speed-on-deep-learning-july-update-part-2-baacc835d8ab) - 2016-08-02
+  - [August Update, Part 1](https://medium.com/the-mission/up-to-speed-on-deep-learning-august-update-part-1-25afc11aea6b) - 2016-08-16
+  - [August Update, Part 2](https://medium.com/the-mission/up-to-speed-on-deep-learning-august-update-part-2-bfb1554f885) - 2016-08-31
+  - [September Update, Part 1](https://medium.com/the-mission/up-to-speed-on-deep-learning-september-update-part-1-ca27a6ed03cd) - 2016-09-20
+  - [September, Part 2, and October, Part 1](https://medium.com/the-mission/up-to-speed-on-deep-learning-september-part-2-and-october-part-1-d72d7e5df1ea) - 2016-10-17
+  - [November Update](https://medium.com/the-mission/up-to-speed-on-deep-learning-november-update-c93663b59923)
 * [Why Deep Learning is Suddenly Changing Your Life?](http://fortune.com/ai-artificial-intelligence-deep-machine-learning/)
 * http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
