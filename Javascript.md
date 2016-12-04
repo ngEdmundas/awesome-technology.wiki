@@ -205,6 +205,7 @@
 ### Aurelia
 * [Awesome Aurelia](https://github.com/behzad888/awesome-aurelia)
 * [Aurelia 1.0 is Here](http://blog.durandal.io/2016/07/27/aurelia-1-0-is-here/)
+* [Managing State in Aurelia: How to Use Aurelia with Redux](https://www.sitepoint.com/managing-state-aurelia-with-redux/)
 
 ***
 
