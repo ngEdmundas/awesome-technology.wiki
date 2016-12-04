@@ -169,6 +169,7 @@
 * [Stunning Examples of CSS Loaders](http://www.catswhocode.com/blog/stunning-examples-of-css-loaders)
 * [15kb of CSS is all you’ll ever need ⚡️](https://medium.com/@philipardeljan/15kb-of-css-is-all-youll-ever-need-%EF%B8%8F-634da7258338)
 * [Using CSS Variables in Site Development](http://thenewcode.com/1161/Using-CSS-Variables-in-Site-Development)
+* [Pure CSS Horizontal Scrolling](https://css-tricks.com/pure-css-horizontal-scrolling/)
 
 ***
 
