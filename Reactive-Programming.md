@@ -58,12 +58,25 @@ Reactive Programming
   - [RxJava2: An Early Preview](https://medium.com/@theMikhail/rxjava2-an-early-preview-5b05de46b07)
     + [JavaDoc](http://reactivex.io/RxJava/2.x/javadoc/)
     + [What's Different in 2.0](https://github.com/ReactiveX/RxJava/wiki/What%27s-different-in-2.0)
+    + [Exploring RxJava 2 for Android](https://realm.io/news/gotocph-jake-wharton-exploring-rxjava2-android/) - 2016-11-30 at [GOTO Copenehagen 2016](https://gotocon.com/cph-2016/)
+      * [on YouTube](https://www.youtube.com/watch?v=htIXKI5gOQU)
   - [Awesome RxJava](https://github.com/lzyzsd/Awesome-RxJava) | [Awesome RxJava](https://github.com/eleventigers/awesome-rxjava)
   - [Wiki](https://github.com/ReactiveX/RxJava/wiki)
   - https://app.pluralsight.com/library/courses/reactive-programming-java-8-rxjava
   - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
   - [RxJava by Example](https://www.infoq.com/articles/rxjava-by-example)
   - [Reactive Programming with RxAndroid](http://www.androidauthority.com/reactive-programming-with-rxandroid-711104/)
+
+***
+
+### [Realm](https://realm.io/) [@realm](https://twitter.com/realm)
+* [Realm Mobile Platform](https://realm.io/products/realm-mobile-platform)
+* [Realm Mobile Database](https://realm.io/products/realm-mobile-database)
+  - Swift, Objective-C, Java, Xamarin, React Native, Node.js
+  - [The First Object Database for Node: Introducing Realm Node.js](https://realm.io/news/first-object-database-realm-node-js-server/) - 2016-11-16
+    + [Demo](https://github.com/realm/realm-js/tree/master/examples/NodeInterprocess)
+* [Docs](https://realm.io/docs/)
+* [Exploring Realm after 6 years with Core Data](https://medium.com/@ishabazz/exploring-realm-after-6-years-with-core-data-fc48a8a26605)
 
 ***
 
