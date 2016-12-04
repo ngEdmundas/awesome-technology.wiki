@@ -35,7 +35,8 @@
 * [Awesome AWS](https://github.com/donnemartin/awesome-aws)
 * [AWS Lambda](https://aws.amazon.com/lambda/)
   - https://auth0.com/blog/building-serverless-apps-with-aws-lambda/ 
-  - [Do’s and Don’ts of AWS Lamda](https://medium.com/@tjholowaychuk/dos-and-don-ts-of-aws-lambda-7dfcab7ad115)
+  - [Do’s and Don’ts of AWS Lambda](https://medium.com/@tjholowaychuk/dos-and-don-ts-of-aws-lambda-7dfcab7ad115)
+  - [Claudia.js](https://claudiajs.com/) - Deploy Node.js projects to AWS Lambda easily
 * [AWS Kinesis](https://aws.amazon.com/kinesis/)
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
