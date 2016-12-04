@@ -2,6 +2,7 @@ Reactive Programming
 * [The Reactive Manifesto](#the-reactive-manifesto)
 * [Other Wiki Pages for Reactive Technologies](#other-wiki-pages-for-reactive-technologies)
 * [Reactive Programming](#reactive-programming)
+* [Reactive programming vs. Reactive systems](https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems) by Jonas Bonér and Viktor Klang
 * [Elm](#elm)
 * [ReactiveX](#reactivex)
 * [JavaFX](#javafx)
