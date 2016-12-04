@@ -2,6 +2,7 @@ Reactive Programming
 * [The Reactive Manifesto](#the-reactive-manifesto)
 * [Other Wiki Pages for Reactive Technologies](#other-wiki-pages-for-reactive-technologies)
 * [Reactive Programming](#reactive-programming)
+* [Functional Reactive Animation](http://conal.net/papers/icfp97/) ([PDF](http://conal.net/papers/icfp97/icfp97.pdf)) 1997, by Conal Elliott (Microsoft) and Paul Hudak (Yale)
 * [Reactive programming vs. Reactive systems](https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems) by Jonas Bonér and Viktor Klang
 * [Elm](#elm)
 * [ReactiveX](#reactivex)
@@ -26,7 +27,10 @@ Reactive Programming
 * [Awesome FRP JS](https://github.com/stoeffel/awesome-frp-js)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) by André Staltz
 * [Introduction to Reactive Programming](https://egghead.io/series/introduction-to-reactive-programming) on Egghead.io - by André Staltz
-* [Reactive Streams](https://github.com/reactive-streams/reactive-streams-jvm)
+* [Reactive Streams](http://reactive-streams.org/)
+  - [on GitHub](https://github.com/reactive-streams/reactive-streams-jvm)
+* [Bacon.js](https://baconjs.github.io/)
+  - [on GitHub](https://github.com/baconjs/bacon.js)
 * [Akka.io](http://akka.io/)
   - [Akka Main in Java](https://www.lightbend.com/activator/template/akka-sample-main-java)
   - [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
