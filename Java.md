@@ -1,5 +1,8 @@
 * [Awesome Java](https://github.com/akullpp/awesome-java)
 * [Awesome JVM](https://github.com/deephacks/awesome-jvm)
+* Maybe I Was Wrong about Java
+  - [Part 1](https://www.sitepoint.com/maybe-i-was-wrong-about-java-i/)
+  - [Part 2](https://www.sitepoint.com/maybe-i-was-wrong-about-java-part-ii/)
 * Java 8
   - [Awesome Java8](https://github.com/tedyoung/awesome-java8)
   - https://app.pluralsight.com/library/courses/java-8-whats-new 
