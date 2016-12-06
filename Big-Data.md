@@ -24,7 +24,9 @@
 * [R exercises](http://r-exercises.com/)
 
 ### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/) (**Ju**lia, **Pyt**hon, **R**)
-  - [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
+* [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
+* [nteract](https://nteract.io/)
+  - [Blueprint for nteract](https://medium.com/nteract/nteract-building-on-top-of-jupyter-9cfbccdd4c1d)
 
 ### [Apache Spark](http://spark.apache.org/)
 * [Awesome Spark](https://github.com/awesome-spark/awesome-spark)
