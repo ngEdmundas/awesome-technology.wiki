@@ -39,10 +39,17 @@
 * Partnership on Artificial Intelligence to Benefit People and Society
   - [Google, Facebook, Amazon, IBM, Microsoft](https://www.theguardian.com/technology/2016/sep/28/google-facebook-amazon-ibm-microsoft-partnership-on-ai-tech-firms)
 * [OpenAI](https://openai.com/)
-  - https://gym.openai.com/ 
-  - https://gym.openai.com/docs 
-  - https://github.com/openai/gym 
-  - https://en.wikipedia.org/wiki/OpenAI
+  - [Gym](https://gym.openai.com/)
+    + [Docs](https://gym.openai.com/docs)
+    + [on GitHub](https://github.com/openai/gym)
+  - [Universe](https://universe.openai.com/)
+    + [on GitHub](https://github.com/openai/universe)
+    + [Universe launch blog post](https://openai.com/blog/universe/)
+    + [A new tool lets artificially intelligent algorithms control computers the way a human would](http://qz.com/851600/a-new-tool-lets-artificially-intelligent-algorithms-control-computers-the-way-a-human-would/)
+    + [Elon Musk's OpenAI and Google's DeepMind release their AI playgrounds to everyone](http://www.wired.co.uk/article/deepmind-labs-google-code-ai)
+  - [Clever Hans](https://github.com/openai/cleverhans)
+    + [Elon Musk’s OpenAI has a new tool that could keep hackers from wrecking a self-driving car](http://qz.com/789071/elon-musk-and-sam-altmans-openai-and-pennsylvania-state-university-made-a-tool-to-protect-artificial-intelligence-from-hacks/)
+  - [on Wikipedia](https://en.wikipedia.org/wiki/OpenAI)
   - [OpenAI and Microsoft](https://openai.com/blog/openai-and-microsoft/)
 * [Element AI](http://www.elementai.com/)
   - [AI Pioneer Yoshua Bengio is Launching Element AI, a Deep Learning Incubator](https://www.wired.com/2016/10/ai-pioneer-yoshua-bengio-launching-element-ai-deep-learning-incubator/)
@@ -77,6 +84,7 @@
 * [Relax, artificial intelligence isn’t coming for your job](https://techcrunch.com/2016/11/27/relax-artificial-intelligence-isnt-coming-for-your-job/)
 * [The Future of Surgery Is Robotic, Data-Driven, and Artificially Intelligent](http://singularityhub.com/2016/10/11/the-future-of-surgery-is-robotic-data-driven-and-artificially-intelligent/)
   - [Verb Surgical](http://www.verbsurgical.com/) - founded by Verily from Google and Ethicon from Johnson & Johnson
+* [Artificial intelligence and the evolution of the fractal economy](https://techcrunch.com/2016/12/04/artificial-intelligence-and-the-evolution-of-the-fractal-economy/)
 
 ***
 
@@ -102,6 +110,10 @@
   - [IBM Is Counting on Its Bet on Watson, and Paying Big Money for It](http://www.nytimes.com/2016/10/17/technology/ibm-is-counting-on-its-bet-on-watson-and-paying-big-money-for-it.html)
   - Watson Machine Learning Service
     + [New IBM Watson Data Platform Puts Machine Learning Into The Hands Of Everyone](http://www.forbes.com/sites/bernardmarr/2016/10/25/new-ibm-watson-data-platform-puts-machine-learning-into-the-hands-of-everyone/)
+* DeepMind
+  - DeepMind Lab | [on GitHub](https://github.com/deepmind/lab) | [PDF](DeepMind Lab paper)
+    + [Google DeepMind Makes AI Training Platform Publicly Available](https://www.bloomberg.com/news/articles/2016-12-05/google-deepmind-makes-ai-training-platform-publicly-available)
+    + [Elon Musk's OpenAI and Google's DeepMind release their AI playgrounds to everyone](http://www.wired.co.uk/article/deepmind-labs-google-code-ai)
 * [Google TensorFlow](https://www.tensorflow.org/)
   + [Awesome Tensorflow](https://github.com/jtoy/awesome-tensorflow)
   + [Awesome TensorFlow Implementations](https://github.com/TensorFlowKR/awesome_tensorflow_implementations)
