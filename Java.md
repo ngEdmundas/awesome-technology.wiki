@@ -36,4 +36,12 @@
     + http://redpill-linpro.com/sv/blogpost/use-wildfly-create-real-time-java-web-apps 
   - Atmosphere https://github.com/Atmosphere/atmosphere 
     + http://async-io.org/ 
-    + Nettosphere https://github.com/Atmosphere/nettosphere 
+    + Nettosphere https://github.com/Atmosphere/nettosphere
+* [Netflix Hollow](https://github.com/Netflix/hollow)
+  - Hollow is a java library and comprehensive toolset for harnessing small to moderately sized in-memory datasets which are disseminated from a single producer to many consumers for read-only access.
+  - [Docs](http://hollow.how/)
+    - [Quick Start Guide](http://hollow.how/quick-start)
+  - [NetflixOSS: Announcing Hollow](http://techblog.netflix.com/2016/12/netflixoss-announcing-hollow.html)
+  - [Hollow, world! Netflix premieres Java in-memory database toolkit](http://www.theregister.co.uk/2016/12/05/netflix_java_inmemory_database_toolkit/)
+  - [on Gitter](https://gitter.im/Netflix/hollow)
+  - [Move over Memcached and Redis, here comes Netflix's Hollow](http://www.infoworld.com/article/3147370/open-source-tools/move-over-memcached-and-redis-here-comes-netflixs-hollow.html)
