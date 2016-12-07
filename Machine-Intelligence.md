@@ -296,3 +296,4 @@
 * docker pull floydhub/dl-docker - contains TensorFlow, Caffe, Theano, Lasagne, Torch, iPython/Jupyter, Nmpy, SciPy, Pandas, Scikit Learn, Matplotlib, CUDA, cuDNN, Ubuntu 14.01
 
 ***
+
