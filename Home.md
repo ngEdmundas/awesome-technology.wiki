@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ## Welcome to the Awesome Technology wiki
 
 This Wiki collects several groups of technology related web resources. It includes references to curated "Awesome" lists on GitHub.
@@ -53,6 +52,3 @@ Collected and maintained by [Edmundas Mišeikis](https://github.com/ngEdmundas)
 Twitter [@ngEdmundas](https://twitter.com/ngEdmundas)
 
 [LinkedIn profile](https://www.linkedin.com/in/miseikis)
-=======
-Welcome to the awesome-technology wiki!
->>>>>>> refs/remotes/origin/master
