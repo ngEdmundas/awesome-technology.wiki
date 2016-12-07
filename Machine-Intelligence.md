@@ -26,6 +26,7 @@
   - [Learning Machines 101](http://www.learningmachines101.com/)
   - [Partially Derivative](http://www.partiallyderivative.com/)
 * [Do machines actually beat doctors?](https://lukeoakdenrayner.wordpress.com/2016/11/27/do-computers-already-outperform-doctors/)
+* [The 10 Best AI, Data Science and Machine Learning Podcasts](https://medium.com/startup-grind/the-10-best-ai-data-science-and-machine-learning-podcasts-d7495cfb127c)
 
 ***
 
