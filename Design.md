@@ -58,6 +58,9 @@
 * [Progressive enhancement isn’t dead, but it smells funny](https://nolanlawson.com/2016/10/13/progressive-enhancement-isnt-dead-but-it-smells-funny/)
 * [Jared Spool on UX Design](https://blog.intercom.com/jared-spool-on-ux-design/)
 * [UX Power Tools](https://www.uxpower.tools/) - Sketch Style Guides
+* [Facebook Yoga](https://facebook.github.io/yoga/) - A cross-platform layout engine
+  - [on GitHub](https://github.com/facebook/yoga)
+  - [Yoga: A cross-platform layout engine](https://code.facebook.com/posts/1751945575131606)
 
 ***
 
