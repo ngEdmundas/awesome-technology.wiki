@@ -141,6 +141,9 @@
   + [keras.js](https://github.com/transcranial/keras-js)
   + [Deep Learning with Keras](https://github.com/leriomaggio/deep-learning-keras-euroscipy2016)
 * [Comma.io](https://github.com/commaai/research)
+  - [OpenPilot](https://github.com/commaai/openpilot)
+  - [Neo](http://github.com/commaai/neo)
+* [Open Source Car Control](https://github.com/PolySync/OSCC)
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
 * [api.ai](https://api.ai/) - Conversational UX Platform
 * [clarif**ai**](https://clarifai.com/) - Image and Video Recognition API
