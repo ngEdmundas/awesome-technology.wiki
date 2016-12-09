@@ -53,7 +53,12 @@
 * Conversational Interfaces
   - [What Would Alexa Do?](https://www.linkedin.com/pulse/what-would-alexa-do-tim-o-reilly) by Tim O'Reilly
 * [Open Images dataset](https://github.com/openimages/dataset)
-* [Essential design trends, October 2016](http://www.webdesignerdepot.com/2016/10/essential-design-trends-october-2016/)
+* Essential design trends by Carrie Cousins on [Webdesigner Depot](http://www.webdesignerdepot.com/)
+  - [December 2016](http://www.webdesignerdepot.com/2016/11/essential-design-trends-december-2016/)
+  - [November 2016](http://www.webdesignerdepot.com/2016/10/essential-design-trends-november-2016/)
+  - [October 2016](http://www.webdesignerdepot.com/2016/10/essential-design-trends-october-2016/)
+  - [August 2016](http://www.webdesignerdepot.com/2016/08/essential-design-trends-august-2016/)
+  - [Older...](http://www.webdesignerdepot.com/?s=essential)
 * [4 UX mistakes almost every designer makes](http://www.webdesignerdepot.com/2016/10/4-ux-mistakes-almost-every-designer-makes/)
 * [Progressive enhancement isn’t dead, but it smells funny](https://nolanlawson.com/2016/10/13/progressive-enhancement-isnt-dead-but-it-smells-funny/)
 * [Jared Spool on UX Design](https://blog.intercom.com/jared-spool-on-ux-design/)
