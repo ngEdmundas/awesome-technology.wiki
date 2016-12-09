@@ -165,6 +165,9 @@
 * [Setting up a Minimal, Yet Useful JavaScript Dev Environment](https://dev.to/corgibytes/setting-up-a-minimal-yet-useful-javascript-dev-environment)
 * [JSON-Splora](https://github.com/wellsjo/JSON-Splora) - a GUI for editing, visualizing, and manipulating JSON data with jq or JavaScript.
 * [jid](https://github.com/simeji/jid) - Json Incremental Digger
+* [Immutable.js](https://facebook.github.io/immutable-js/) by Facebook - Immutable collections for JavaScript
+  - [on GitHub](https://github.com/facebook/immutable-js/)
+  - [Immutable.js, persistent data structures and structural sharing](https://medium.com/@dtinth/immutable-js-persistent-data-structures-and-structural-sharing-6d163fbd73d2)
 
 ***
 
