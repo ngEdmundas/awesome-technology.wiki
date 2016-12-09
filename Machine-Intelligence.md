@@ -247,6 +247,8 @@
 * [Deep Learning Key Terms, Explained](http://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html)
 * [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
+* [Deep Audio Classification](https://github.com/despoisj/DeepAudioClassification)
+  - [Finding the genre of a song with Deep Learning](https://chatbotslife.com/finding-the-genre-of-a-song-with-deep-learning-da8f59a61194) - A step-by-step guide to make your computer a music expert
 * [Top YouTube Videos on Machine Learning, Neural Network & Deep Learning](https://www.analyticsvidhya.com/blog/2015/07/top-youtube-videos-machine-learning-neural-network-deep-learning/) 2015-07-08
 * [16 New Must Watch Tutorials, Courses on Machine Learning](https://www.analyticsvidhya.com/blog/2016/10/16-new-must-watch-tutorials-courses-on-machine-learning/)
   1. For Newbies in Machine Learning
