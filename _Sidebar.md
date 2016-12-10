@@ -2,6 +2,7 @@
 
 #### [Awesome Technology](https://github.com/ngEdmundas/awesome-technology/wiki)
 * [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
+* [Cloud](https://github.com/ngEdmundas/awesome-technology/wiki/Cloud)
 * [Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
 * [Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
   - [ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
