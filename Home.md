@@ -8,6 +8,8 @@ This Wiki collects several groups of technology related web resources. It includ
 
 [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers)
 
+[Cloud](https://github.com/ngEdmundas/awesome-technology/wiki/Cloud)
+
 [Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
 
 [Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
