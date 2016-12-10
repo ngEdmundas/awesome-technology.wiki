@@ -1,7 +1,7 @@
 ## User Experience
 * [The 6 best new UX tools of 2016](http://www.creativebloq.com/inspiration/the-6-best-new-ux-tools-of-2016)
   - [Adobe Experience Design](http://www.adobe.com/uk/products/experience-design.html) - Free in beta
-  - [Affinity Designer 1.5](https://affinity.serif.com/en-gb/) - £29.99
+  - [Affinity Designer 1.5](https://affinity.serif.com/) - £29.99
   - [Pattern Lab 2](http://patternlab.io/) - Free
   - [Fractal](http://fractal.build/) - Free
   - [Fuse](https://www.fusetools.com/) - Free
