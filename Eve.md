@@ -21,8 +21,8 @@
   3. [Throwing off our scope chains](https://hackernoon.com/throwing
 -off-our-scope-chains-7567beb2d0b6)
   4. [Smalltalk and protein programming](https://hackernoon.com/smalltalk-and-protein-programming-4da245ac93e2)
-  5. The rock-solid foundation for Eve’s big vision
-  6. Why Eve will be perfect for realtime apps
+  5. [The rock-solid foundation for Eve’s big vision](https://hackernoon.com/the-rock-solid-foundation-for-eves-big-vision-225b80b91e11)
+  6. [Why Eve will be perfect for realtime apps](https://hackernoon.com/why-eve-will-be-perfect-for-realtime-apps-92b965b80ad)
 
 ### [Yazz](https://github.com/zubairq/yazz)
 
