@@ -169,6 +169,7 @@
 * [Immutable.js](https://facebook.github.io/immutable-js/) by Facebook - Immutable collections for JavaScript
   - [on GitHub](https://github.com/facebook/immutable-js/)
   - [Immutable.js, persistent data structures and structural sharing](https://medium.com/@dtinth/immutable-js-persistent-data-structures-and-structural-sharing-6d163fbd73d2)
+* [8 BEST JAVASCRIPT ANIMATION ENGINE](http://gojquery.com/8-best-javascript-animation-engine/)
 
 ***
 
