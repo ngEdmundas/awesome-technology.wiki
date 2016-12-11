@@ -191,6 +191,12 @@
 * [Salesforce Einstein](http://www.salesforce.com/einstein/)
   - [Salesforce Introduces Salesforce Einstein—Artificial Intelligence for Everyone](http://www.salesforce.com/company/news-press/press-releases/2016/09/160919.jsp)
   - [Salesforce Einstein Makes Bold Claims With First AI Technologies](https://www.fastcompany.com/3065693/mind-and-machine/salesforce-einstein-makes-bold-claims-with-first-ai-technologies)
+  - [Artificial Intelligence Software Is Booming. But Why Now?](http://www.nytimes.com/2016/09/19/technology/artificial-intelligence-software-is-booming-but-why-now.html)
+* [Numenta](http://numenta.com/)
+  - [NuPIC](http://numenta.org/) - Open Source Platform and Community for Machine Intelligence based on HTM Theory
+* [Cortical.io](http://www.cortical.io/)
+  - [Retina Library](http://www.cortical.io/product_retina_library.html) - Search and analyze Big Text Data repositories cost-efficiently
+  - [Retina API](http://www.cortical.io/product_retina_api.html) - Compare the semantic content of two texts with a single call to the API
 * [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) - The Stanford Question Answering Dataset
 * [Dextro](https://www.dextro.co/) makes videos discoverable, searchable, and curatable using machine learning
 * [A.I. Experiments](https://aiexperiments.withgoogle.com/) (Google)
