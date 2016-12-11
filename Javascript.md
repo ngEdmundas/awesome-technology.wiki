@@ -11,7 +11,7 @@
 * [Aurelia](#aurelia)
 * [Vue.js](#vuejs)
 * [Next.js](#nextjs)
-* [Frameworks](#frameworks)
+* [Frameworks](#frameworks)jso
 * [IDEs](#ides)
 * [Data Visualization](#data-visualization)
 * [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
@@ -56,6 +56,7 @@
 * Free Javascript books
   - [YDKJS - You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS)
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
+* [An Introduction to JSON](https://www.digitalocean.com/community/tutorials/an-introduction-to-json)
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 * [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
 * [Front-end is 🤘 and JavaScript is 👑](https://medium.com/front-end-hacking/front-end-is-and-javascript-is-d4bc3a8edbb7)
