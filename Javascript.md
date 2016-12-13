@@ -237,6 +237,7 @@
 
 ### Frameworks
 * [Inferno](https://github.com/trueadm/inferno/tree/dev)
+  - [nferno - Blazing fast, React-like UI library - Interview with Dominic Gannaway](http://survivejs.com/blog/inferno-interview/)
 * tabris.js, Fuse, NativeScript
   - [tabris.js](http://tabrisjs.com)
   - [Fuse](http://fusetools.com)
