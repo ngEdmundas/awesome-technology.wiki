@@ -86,6 +86,8 @@
 * [The Future of Surgery Is Robotic, Data-Driven, and Artificially Intelligent](http://singularityhub.com/2016/10/11/the-future-of-surgery-is-robotic-data-driven-and-artificially-intelligent/)
   - [Verb Surgical](http://www.verbsurgical.com/) - founded by Verily from Google and Ethicon from Johnson & Johnson
 * [Artificial intelligence and the evolution of the fractal economy](https://techcrunch.com/2016/12/04/artificial-intelligence-and-the-evolution-of-the-fractal-economy/)
+* [9 Artificial Intelligence Stats That Will Blow You Away](http://www.foxbusiness.com/markets/2016/12/10/artificial-intelligence-stats-that-will-blow-away.html)
+* [Artificial Intelligence Just Broke Steve Jobs’ Wall of Secrecy](https://www.wired.com/2016/12/artificial-intelligence-just-broke-steve-jobs-wall-secrecy/)
 
 ***
 
