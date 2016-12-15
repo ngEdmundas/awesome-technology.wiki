@@ -5,6 +5,7 @@
 * http://www.slideshare.net/ewolff/nanoservices-and-microservices-with-java 
 * http://microservices-book.com/primer.html
 * [Microservices antipatterns and pitfalls](https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls)
+* [REST in Peace: Monolith vs Microservices in examples](https://medium.com/@rdsubhas/rest-in-peace-to-microservices-or-not-6d097b6c8279)
 * [Spring Boot](http://projects.spring.io/spring-boot/)
 * [Armor](https://armor.labstack.com/) - Simple HTTP server, supports HTTP/2 and auto TLS, written in Go
   - [on GitHub](https://github.com/labstack/armor)
