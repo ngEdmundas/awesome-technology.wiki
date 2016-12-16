@@ -66,3 +66,13 @@
 * [List of NoSQL Databases](http://nosql-database.org/)
 * [NoSQL Databases](http://nosql457.rssing.com/chan-63429449/all_p1.html)
 * [NoSQL Databases](http://nosql-databases.blogspot.com/)
+
+### Graph Databases
+* [A Survey on Graph Databases for Java Developers](https://dzone.com/articles/survey-graph-databases-java)
+* [neo4j](https://neo4j.com/)
+* [HyperGraphDB](http://hypergraphdb.org/)
+* [bitsy](https://bitbucket.org/lambdazen/bitsy/wiki/Home)
+
+### In-Memory Databases
+* [Popular In-Memory Databases](https://githubreviews.com/explore/databases/popular-in-memory)
+* Google [JIMFS](https://github.com/google/jimfs) - in-memory file system for Java 7+
