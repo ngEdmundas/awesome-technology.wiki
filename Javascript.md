@@ -132,6 +132,7 @@
   - [WebPack loaders](https://webpack.github.io/docs/list-of-loaders.html)
   - [Sustaining webpack for the future: Part 1](https://medium.com/webpack/sustaining-webpack-for-the-future-part-1-32bea7f9e8a2)
     + [WebPack Open Collective](https://opencollective.com/webpack)
+  - [Webpack Performance Budgets](https://medium.com/webpack/webpack-performance-budgets-13d4880fbf6d)
 * [Yarn](https://yarnpkg.com/) - a collaboration between Facebook, Exponent, Google, and Tilde
   - [on GitHub](https://github.com/yarnpkg/yarn)
   - [@yarnpkg](https://twitter.com/yarnpkg|)
@@ -177,6 +178,8 @@
   - [on GitHub](https://github.com/facebook/immutable-js/)
   - [Immutable.js, persistent data structures and structural sharing](https://medium.com/@dtinth/immutable-js-persistent-data-structures-and-structural-sharing-6d163fbd73d2)
 * [8 Best JavaScript Animation Engine](http://gojquery.com/8-best-javascript-animation-engine/)
+* [TypeORM](https://typeorm.github.io/) - Data-Mapper ORM for TypeScript, ES7, ES6, ES5. Supports MySQL, PostgreSQL, MariaDB, SQLite, MS SQL Server, Oracle databases.
+  - [on GitHub](https://github.com/typeorm/typeorm)
 
 ***
 
