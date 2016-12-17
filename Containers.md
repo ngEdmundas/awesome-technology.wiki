@@ -69,6 +69,11 @@
 * [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
 * [Kubernetes Dashboard](http://github.com/kubernetes/dashboard)
 * [Take the Kubernetes API for a Spin](http://thenewstack.io/taking-kubernetes-api-spin/)
+* [Minikube](https://github.com/kubernetes/minikube) - Run Kubernetes locally
+  - [Minikube features](http://kubernetes.io/docs/getting-started-guides/minikube/)
+  - [Getting Started with Kubernetes via Minikube](https://medium.com/@claudiopro/getting-started-with-kubernetes-via-minikube-ada8c7a29620)
+  - [Configuring the Ultimate Development Environment for Kubernetes](http://thenewstack.io/tutorial-configuring-ultimate-development-environment-kubernetes/)
+  - [Local Django on Kubernetes with Minikube](https://medium.com/google-cloud/local-django-on-kubernetes-with-minikube-89f5ad100378)
 * [Kubernetes Blog](http://blog.kubernetes.io/)
   - [Dynamic Provisioning and Storage Classes in Kubernetes](http://blog.kubernetes.io/2016/10/dynamic-provisioning-and-storage-in-kubernetes.html) - 2016-10-04
   - [Kubernetes 1.4](http://blog.kubernetes.io/2016/09/kubernetes-1.4-making-it-easy-to-run-on-kuberentes-anywhere.html)
