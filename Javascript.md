@@ -181,15 +181,18 @@
 ***
 
 ### Testing tools
-  - [Jasmine](http://jasmine.github.io/)
-  - [Mocha](https://mochajs.org/)
-  - [Tape](https://github.com/substack/tape)
-    + https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4  
-  - [Dirty Chai](https://github.com/prodatakey/dirty-chai)
-  - [Chai as Promised](https://github.com/domenic/chai-as-promised)
-  - [Airbnb Enzyme](https://github.com/airbnb/enzyme)
-  - [Teaspoon](https://github.com/jquense/teaspoon)
-  - [Ava](https://github.com/sindresorhus/ava)
+* [Jasmine](http://jasmine.github.io/)
+* [Mocha](https://mochajs.org/)
+* [Tape](https://github.com/substack/tape)
+  - https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4  
+* [Dirty Chai](https://github.com/prodatakey/dirty-chai)
+* [Chai as Promised](https://github.com/domenic/chai-as-promised)
+* [Airbnb Enzyme](https://github.com/airbnb/enzyme)
+* [Teaspoon](https://github.com/jquense/teaspoon)
+* [Ava](https://github.com/sindresorhus/ava)
+* Facebook [Jest](http://facebook.github.io/jest/) - Painless JavaScript Testing
+  - [on GitHub](https://github.com/facebook/jest)
+  - [2016 in Jest](https://facebook.github.io/jest/blog/2016/12/15/2016-in-jest.html)
 
 ***
 
