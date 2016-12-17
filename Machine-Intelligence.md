@@ -129,6 +129,7 @@
       2. [Part Two: Hybrid Learning](https://medium.com/@camrongodbout/tensorflow-in-a-nutshell-part-two-hybrid-learning-98c121d35392)
       3. [Part Three: All the Models](http://camron.xyz/index.php/2016/10/03/nutshell-all-the-models/)
   + [Getting to know TensorFlow](https://hackernoon.com/machine-learning-with-tensorflow-8873fdee2b68)
+  + [TensorFlow: A system for large-scale machine learning](https://blog.acolyer.org/2016/12/16/tensorflow-a-system-for-large-scale-machine-learning/)
 * [Google Translate](https://translate.google.com/)
   - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
 * [Facebook Torch](http://torch.ch)
