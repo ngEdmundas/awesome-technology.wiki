@@ -101,6 +101,7 @@
 * [Progressive neural networks](https://blog.acolyer.org/2016/10/11/progressive-neural-networks/) ([PDF](https://arxiv.org/pdf/1606.04671.pdf))
 * [Beyond Deep Learning – 3rd Generation Neural Nets](http://www.datasciencecentral.com/profiles/blogs/beyond-deep-learning-3rd-generation-neural-nets)
 * [Command Line Neural Network](https://github.com/hugorut/neural-cli)
+* [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
 
 ***
 
