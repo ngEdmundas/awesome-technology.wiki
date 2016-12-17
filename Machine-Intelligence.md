@@ -214,6 +214,8 @@
   - [GE Wants To Be The Next Artificial Intelligence Powerhouse](https://www.fastcompany.com/3065692/mind-and-machine/ge-wants-to-be-the-next-artificial-intelligence-powerhouse)
   - [Predix](https://www.ge.com/digital/predix)
   - [Wise.io](http://www.wise.io/)
+* [Rocket AI](http://rocketai.org/) - Temporally Recurrent Optimal Learning™
+  - [Rocket AI: 2016’s Most Notorious AI Launch and the Problem with AI Hype](https://medium.com/the-mission/rocket-ai-2016s-most-notorious-ai-launch-and-the-problem-with-ai-hype-d7908013f8c9)
 
 ***
 
