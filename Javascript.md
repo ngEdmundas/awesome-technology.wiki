@@ -11,7 +11,7 @@
 * [Aurelia](#aurelia)
 * [Vue.js](#vuejs)
 * [Next.js](#nextjs)
-* [Frameworks](#frameworks)jso
+* [Frameworks](#frameworks)
 * [IDEs](#ides)
 * [Data Visualization](#data-visualization)
 * [egghead.io](#eggheadio---bite-size-video-tutorials-for-badass-web-developers)
