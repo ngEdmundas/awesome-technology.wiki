@@ -218,6 +218,7 @@
   - [Wise.io](http://www.wise.io/)
 * [Rocket AI](http://rocketai.org/) - Temporally Recurrent Optimal Learning™
   - [Rocket AI: 2016’s Most Notorious AI Launch and the Problem with AI Hype](https://medium.com/the-mission/rocket-ai-2016s-most-notorious-ai-launch-and-the-problem-with-ai-hype-d7908013f8c9)
+* [Scientificly](http://scientific.ly/) - A cutting edge platform that uses image recognition + machine learning to connect the relationships between customers and products.
 
 ***
 
