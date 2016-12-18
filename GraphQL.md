@@ -62,7 +62,7 @@
 
 ***
 
-### [PostGraphQL](https://github.com/calebmer/postgraphql)
+### [PostGraphQL](https://github.com/calebmer/postgraphql) - A GraphQL schema created by reflection over a PostgreSQL schema
 * [PostGraphQL: PostgreSQL meets GraphQL](https://www.compose.com/articles/postgraphql-postgresql-meets-graphql/)
 
 ***
