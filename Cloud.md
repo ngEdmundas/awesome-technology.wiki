@@ -1,5 +1,8 @@
 ### Cloud
 * [The End of Cloud Computing](http://a16z.com/2016/12/16/the-end-of-cloud-computing/) by Peter Levine from Andreessen Horowitz
+  - Edge Intelligence
+  - Inside the Edge: Sense-Infer-Act
+  - Cloud: Learn
 * Virtual Private Servers
   - [Digital Ocean](https://www.digitalocean.com/)
   - [Amazon Lightsail](https://amazonlightsail.com/)
