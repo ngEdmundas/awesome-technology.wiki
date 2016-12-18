@@ -235,6 +235,7 @@
 * [Vue.js Crowdfunding on Patreon](https://www.patreon.com/evanyou)
 * [Why We Chose Vue.js](https://about.gitlab.com/2016/10/20/why-we-chose-vue/) at GitLab
 * [Vue.js is easier to learn than jQuery](https://medium.com/js-dojo/vue-js-is-easier-to-learn-than-jquery-abbbb9c12cf8)
+* [5 Free VueJS 2 Tutorials](https://hackernoon.com/5-free-vuejs-tutorials-3caa8ff865e9)
 
 ***
 
