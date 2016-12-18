@@ -1,3 +1,9 @@
+* [Databases](#databases)
+* [NoSQL Databases](#nosqldatabases)
+* [Graph Databases](#graph-databases)
+* [In-Memory Databases](#in-memory-databases)
+* [Offline First](#offline-first)
+
 ### Databases
 * [Awesome DB](https://github.com/numetriclabz/awesome-db)
 * [When to Choose SQL and When to Choose NoSQL](https://blog.jooq.org/2016/09/28/when-to-choose-sql-and-when-to-choose-nosql/)
@@ -76,3 +82,8 @@
 ### In-Memory Databases
 * [Popular In-Memory Databases](https://githubreviews.com/explore/databases/popular-in-memory)
 * Google [JIMFS](https://github.com/google/jimfs) - in-memory file system for Java 7+
+
+### Offline First
+* [Offline First](http://offlinefirst.org/)
+* [On GitHub](https://github.com/offlinefirst)
+* [RxDB](https://github.com/pubkey/rxdb)
