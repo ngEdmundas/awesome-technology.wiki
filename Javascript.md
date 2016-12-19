@@ -239,6 +239,9 @@
 * [Why We Chose Vue.js](https://about.gitlab.com/2016/10/20/why-we-chose-vue/) at GitLab
 * [Vue.js is easier to learn than jQuery](https://medium.com/js-dojo/vue-js-is-easier-to-learn-than-jquery-abbbb9c12cf8)
 * [5 Free VueJS 2 Tutorials](https://hackernoon.com/5-free-vuejs-tutorials-3caa8ff865e9)
+* [Nuxt.js](https://nuxtjs.org/) - A minimalistic framework for server-rendered Vue.js applications (inspired by Next.js) [@nuxt_js](https://twitter.com/nuxt_js)
+  - [on GitHub](https://github.com/nuxt/nuxt.js)
+  - [Guide](https://nuxtjs.org/guide)
 
 ***
 
