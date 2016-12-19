@@ -46,3 +46,4 @@
   - [Hollow, world! Netflix premieres Java in-memory database toolkit](http://www.theregister.co.uk/2016/12/05/netflix_java_inmemory_database_toolkit/)
   - [on Gitter](https://gitter.im/Netflix/hollow)
   - [Move over Memcached and Redis, here comes Netflix's Hollow](http://www.infoworld.com/article/3147370/open-source-tools/move-over-memcached-and-redis-here-comes-netflixs-hollow.html)
+* [Improving code quality with Object Calisthenics](https://dev.to/0x13a/improving-code-quality-with-object-calisthenics)
