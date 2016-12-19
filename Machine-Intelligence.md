@@ -90,6 +90,7 @@
 * [Artificial intelligence and the evolution of the fractal economy](https://techcrunch.com/2016/12/04/artificial-intelligence-and-the-evolution-of-the-fractal-economy/)
 * [9 Artificial Intelligence Stats That Will Blow You Away](http://www.foxbusiness.com/markets/2016/12/10/artificial-intelligence-stats-that-will-blow-away.html)
 * [Artificial Intelligence Just Broke Steve Jobs’ Wall of Secrecy](https://www.wired.com/2016/12/artificial-intelligence-just-broke-steve-jobs-wall-secrecy/)
+* [AI: Why Now?](http://avc.com/2016/12/ai-why-now/)
 
 ***
 
