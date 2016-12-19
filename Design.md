@@ -66,6 +66,7 @@
 * [Facebook Yoga](https://facebook.github.io/yoga/) - A cross-platform layout engine
   - [on GitHub](https://github.com/facebook/yoga)
   - [Yoga: A cross-platform layout engine](https://code.facebook.com/posts/1751945575131606)
+* [18 web design trends for 2017](https://webflow.com/blog/18-web-design-trends-for-2017)
 
 ***
 
