@@ -219,6 +219,7 @@
 * [Using the New Release of Angular 2’s Router 3.0.0](https://medium.com/@ladyleet/figured-this-would-help-yall-a-bit-if-i-walked-through-it-72910e1497e)
 * [Please stop worrying about Angular 3](https://toddmotto.com/please-stop-worrying-about-angular-3)
 * [Angular 2 is terrible](https://meebleforp.com/blog/36/angular-2-is-terrible)
+* [Bye 2k16 and Bye Angular](https://medium.com/@bhatt.shashwat/bye-2k16-and-bye-angular-ca627861839)
 
 ***
 
