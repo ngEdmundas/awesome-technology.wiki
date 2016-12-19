@@ -9,6 +9,7 @@
 * [Scalable Stream Processing](https://medium.baqend.com/real-time-stream-processors-a-survey-and-decision-guidance-6d248f692056) - A Survey of Storm, Samza, Spark and Flink
 * [Google Data Studio](https://www.google.com/analytics/data-studio/)
   - [beta](https://datastudio.google.com/)
+* [50+ Data Science, Machine Learning Cheat Sheets, updated](http://www.kdnuggets.com/2016/12/data-science-machine-learning-cheat-sheets-updated.html)
 
 ### [Julia](http://julialang.org/)
 * [JuliaBox](https://juliabox.org/)
