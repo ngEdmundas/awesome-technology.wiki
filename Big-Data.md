@@ -50,3 +50,4 @@
 ### Visualization
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
 * [Superset](https://github.com/airbnb/superset)
+* [[Video] 23 Visualizations and When to Use Them](https://blog.dominodatalab.com/video-23-visualizations-use/)
