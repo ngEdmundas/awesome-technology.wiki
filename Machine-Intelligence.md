@@ -29,6 +29,9 @@
 * [The 10 Best AI, Data Science and Machine Learning Podcasts](https://medium.com/startup-grind/the-10-best-ai-data-science-and-machine-learning-podcasts-d7495cfb127c)
 * [The Great A.I. Awakening](http://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html)
 * [Why bees could be the secret to superhuman intelligence](http://www.bbc.com/future/story/20161215-why-bees-could-be-the-secret-to-superhuman-intelligence)
+* The Artificial Intelligence Revolution by Tim Urban (January 2015)
+  - Part 1: [The Road to Superintelligence](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html)
+  - Part 2: [Our Immortality or Extinction](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html)
 
 ***
 
