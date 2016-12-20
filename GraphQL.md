@@ -40,6 +40,7 @@
 * [GraphQL - A Data Query Language](https://code.facebook.com/posts/1691455094417024/graphql-a-data-query-language/)
 * [GraphQL - Your Schema](https://www.infoq.com/news/2015/10/graphql-your-schema)
 * [GraphQL Dropwizard](https://github.com/shanshan4j/graphql-dropwizard)
+* [GraphQL: Tips after a year in production](https://medium.com/@matt.krick/graphql-tips-after-a-year-in-production-419341db52e3)
 * [RethinkDB Example App (via GraphQL)](https://forums.meteor.com/t/rethinkdb-example-app-via-graphql/16141)
   - [A Meteor and RethinkDB Example Using GraphQL](https://github.com/AdamBrodzinski/Meteor-RethinkDB-GraphQL)
 * [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
