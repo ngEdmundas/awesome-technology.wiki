@@ -143,8 +143,11 @@
 * [Awesome Material](https://github.com/sachin1092/awesome-material)
 * [Material Design](http://material.io/)
   - [Design Is Never Done](https://design.google.com/articles/design-is-never-done/)
-  - Guidelines
-    + [Design Guidelines](https://material.io/spec/) ([Old URL](https://material.google.com/))
+  - [Material Components](https://material.io/components/)
+    + [on GitHub](https://github.com/material-components/material-components-web)
+  - [Material Design Lite](https://getmdl.io/)
+    + [on GitHub](https://github.com/google/material-design-lite)
+  - [Guidelines](https://material.io/guidelines/) ([Old URL](https://material.google.com/))
     + [Icons](https://material.io/icons/)
   - Tools
     + [Material Early Access Program](http://material.io/earlyaccess)
