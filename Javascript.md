@@ -242,6 +242,7 @@
 * [Nuxt.js](https://nuxtjs.org/) - A minimalistic framework for server-rendered Vue.js applications (inspired by Next.js) [@nuxt_js](https://twitter.com/nuxt_js)
   - [on GitHub](https://github.com/nuxt/nuxt.js)
   - [Guide](https://nuxtjs.org/guide)
+* [Vue vs. React](https://hackernoon.com/vue-vs-react-254a874d74ab)
 
 ***
 
