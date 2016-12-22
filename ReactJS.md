@@ -26,7 +26,8 @@
 * [Internationalization in React](https://medium.freecodecamp.com/internationalization-in-react-7264738274a0)
   - [React Intl](https://github.com/yahoo/react-intl)
     * [Yahoo Format.js](http://formatjs.io/)
-* [MobX - Simple, scalable state management](https://github.com/mobxjs/mobx)
+* [MobX](https://mobxjs.github.io/mobx/) - Simple, scalable state management
+  - [on GitHub](https://github.com/mobxjs/mobx)
 * [Hyperscript](https://github.com/mlmorg/react-hyperscript)
   - [Helpers](https://github.com/Jador/react-hyperscript-helpers)
 * [The React.js Way: Getting Started Tutorial](https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
