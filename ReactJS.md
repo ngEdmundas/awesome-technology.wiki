@@ -22,6 +22,7 @@
 * [Next.js](https://zeit.co/blog/next) - minimalistic framework for server-rendered React applications
   - [on GitHub](https://github.com/zeit/next.js/)
   - [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
+* [React Form](https://github.com/tannerlinsley/react-form) - A simple and powerful form builder for React
 * [Internationalization in React](https://medium.freecodecamp.com/internationalization-in-react-7264738274a0)
   - [React Intl](https://github.com/yahoo/react-intl)
     * [Yahoo Format.js](http://formatjs.io/)
