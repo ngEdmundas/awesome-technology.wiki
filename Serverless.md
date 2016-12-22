@@ -8,6 +8,7 @@
 * http://martinfowler.com/bliki/Serverless.html
 * [Awesome Serverless](https://github.com/anaibol/awesome-serverless)
 * [Awesome Serverless](https://github.com/JustServerless/awesome-serverless)
+* [Serverless Technologies & Architectures](https://github.com/ServerlessHeroes/serverless-resources)
 * [Serverless Framework](https://serverless.com/)
   - [on gitHub](https://github.com/serverless/serverless)
   - [Awesome Serverless Framework](https://github.com/JustServerless/awesome-serverless)
