@@ -17,6 +17,7 @@
 * [Netflix Conductor](https://netflix.github.io/conductor/)
   - [on GitHub](https://github.com/Netflix/conductor)
   - [Netflix Conductor : A microservices orchestrator](http://techblog.netflix.com/2016/12/netflix-conductor-microservices.html)
+  - [Netflix Conductor, an Orchestration Engine for Microservices](https://www.infoq.com/news/2016/12/netflix-conductor)
 * [Microservice Communication with Queues](https://blog.codeship.com/microservice-communication-queues/)
 
 ***
