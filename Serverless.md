@@ -41,7 +41,11 @@
 * [AWS Kinesis](https://aws.amazon.com/kinesis/)
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
-* [Azure Function](https://azure.microsoft.com/en-us/services/functions/)
+* [Azure Functions](https://azure.microsoft.com/en-us/services/functions/)
+* [Iron Worker](https://www.iron.io/platform/ironworker/)
+* Joyent [Manta Functions](https://www.joyent.com/manta)
+* [PubNub BLOCKS](https://www.pubnub.com/)
+* [Serverless Docker](https://github.com/bfirsh/serverless-docker)
 * Apache [OpenWhisk](http://openwhisk.org/) [@openwhisk](https://twitter.com/openwhisk)
   - [on GitHub](https://github.com/openwhisk)
   * IBM BlueMix [OpenWhisk](https://developer.ibm.com/openwhisk/) - a serverless event-based programming service
