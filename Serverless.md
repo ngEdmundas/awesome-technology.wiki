@@ -41,6 +41,9 @@
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
 * [Azure Function](https://azure.microsoft.com/en-us/services/functions/)
+* Apache [OpenWhisk](http://openwhisk.org/) [@openwhisk](https://twitter.com/openwhisk)
+  - [on GitHub](https://github.com/openwhisk)
+  * IBM BlueMix [OpenWhisk](https://developer.ibm.com/openwhisk/) - a serverless event-based programming service
 * [webtask.io](https://webtask.io/)
 * [OpenLambda](http://www.open-lambda.org/)
   - https://github.com/open-lambda/open-lambda 
