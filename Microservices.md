@@ -19,6 +19,9 @@
   - [Netflix Conductor : A microservices orchestrator](http://techblog.netflix.com/2016/12/netflix-conductor-microservices.html)
   - [Netflix Conductor, an Orchestration Engine for Microservices](https://www.infoq.com/news/2016/12/netflix-conductor)
 * [Microservice Communication with Queues](https://blog.codeship.com/microservice-communication-queues/)
+* Amazon Dynamo
+  - [Dynamo: Amazon’s Highly Available Key-value Store](http://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) whitepaper
+  - Netflix [Dynomite](https://github.com/Netflix/dynomite) - A generic dynamo implementation for different k-v storage engines
 
 ***
 
