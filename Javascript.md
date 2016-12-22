@@ -1,7 +1,7 @@
 #### Table of Contents
 * [Javascript](#javascript)
 * [ES6, ES2016, TypeScript](#es6-es2016-typescript)
-* [WebAssembly](#webassembly)animat
+* [WebAssembly](#webassembly)
 * [Node.js](#nodejs)
 * [Package Managers](#package-managers)
 * [Tools](#tools)
@@ -243,6 +243,7 @@
   - [on GitHub](https://github.com/nuxt/nuxt.js)
   - [Guide](https://nuxtjs.org/guide)
 * [Vue vs. React](https://hackernoon.com/vue-vs-react-254a874d74ab)
+* [First impressions on Vue.js 2.0](https://www.vincit.fi/en/blog/first-impressions-vue-js-2-0/)
 
 ***
 
