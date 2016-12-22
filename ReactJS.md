@@ -59,6 +59,7 @@
   - [Part 3 — Offline support and network resilience](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-3-offline-support-and-network-resilience-c84db889162c)
 * [Getting Started With React and JSX](https://code.tutsplus.com/tutorials/getting-started-with-react-and-jsx--cms-27352)
 * [React Elements VS React Components](https://medium.freecodecamp.com/react-elements-vs-react-components-fdc776705880)
+* [React "Aha" Moments](https://tylermcginnis.com/react-aha-moments/)
 
 ### [Electrode](http://www.electrode.io/) - UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
