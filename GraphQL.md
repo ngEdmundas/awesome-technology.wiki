@@ -92,9 +92,10 @@
  - Sample apps
     + https://github.com/nnance/f8app-apollo 
     + https://github.com/apollostack/GitHunt 
- - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.wm6hp8y67 
+ - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807 
  - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
- - https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055#.rlkxtvkjt 
- - https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df#.lppcxbevx
+ - https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055 
+ - https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df
+ - [Learn Apollo: Build GraphQL Apps with React, React Native or Exponent](https://dev-blog.apollodata.com/learn-apollo-build-graphql-apps-with-react-react-native-or-exponent-4787269a4747)
 
 ***
