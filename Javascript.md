@@ -222,6 +222,7 @@
 * [Please stop worrying about Angular 3](https://toddmotto.com/please-stop-worrying-about-angular-3)
 * [Angular 2 is terrible](https://meebleforp.com/blog/36/angular-2-is-terrible)
 * [Bye 2k16 and Bye Angular](https://medium.com/@bhatt.shashwat/bye-2k16-and-bye-angular-ca627861839)
+* [Angular Material Beta Release, New Flex-Layout library](http://angularjs.blogspot.com/2016/12/angular-material-beta-release-new-flex.html)
 
 ***
 
