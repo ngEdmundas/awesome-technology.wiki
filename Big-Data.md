@@ -52,3 +52,4 @@
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
 * [Superset](https://github.com/airbnb/superset)
 * [[Video] 23 Visualizations and When to Use Them](https://blog.dominodatalab.com/video-23-visualizations-use/)
+* [The 10 Best Data Visualization Articles of 2016 (and Why They Were Awesome)](https://medium.com/@EvanSinar/the-10-best-data-visualization-articles-of-2016-and-why-they-were-awesome-ce30618ea06a)
