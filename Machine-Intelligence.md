@@ -32,6 +32,7 @@
 * The Artificial Intelligence Revolution by Tim Urban (January 2015)
   - Part 1: [The Road to Superintelligence](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html)
   - Part 2: [Our Immortality or Extinction](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html)
+* [Researchers "Translate" Bat Talk. Turns Out, They Argue—A Lot](http://www.smithsonianmag.com/smart-news/researchers-translate-bat-talk-and-they-argue-lot-180961564/)
 
 ***
 
