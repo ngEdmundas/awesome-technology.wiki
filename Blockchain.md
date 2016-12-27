@@ -49,6 +49,7 @@
 * [IBM goes all-in on blockchain: Launches app-making ecosystem](http://venturebeat.com/2016/12/06/ibm-goes-all-in-on-blockchain-launches-app-making-ecosystem/)
 * [Blockchain – The Next Big Thing for Middleware](https://www.infoq.com/articles/blockchain-middleware)
 * [How Blockchains Could Transform Artificial Intelligence](http://dataconomy.com/2016/12/blockchains-for-artificial-intelligence/)
+* [Google’s DeepMind Healthcare A.I. Will Use Blockchain](https://news.bitcoin.com/deepmind-healthcare-ai-blockchain/)
 * [17 Blockchain Disruptive Use Cases](https://everisnext.com/2016/05/31/17-blockchain-disruptive-use-cases/)
   1. Peer-to-Peer Payments and Lending: [Abra](https://www.goabra.com/), [BTC Jam](https://btcjam.com/), [Bitbond](https://www.bitbond.com/), [Circle](https://www.circle.com/), [Plutus](https://plutus.it/how-it-works)
   2. Internet of Things (IoT): [Chimera-inc](http://www.chimera-inc.io/), [Filament](http://filament.com/)
