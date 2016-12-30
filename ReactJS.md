@@ -64,6 +64,7 @@
 * [React "Aha" Moments](https://tylermcginnis.com/react-aha-moments/)
 * [Animating 2048 SVG nodes in React, Preact, Inferno, and Vue2 – a side-by-side comparison](https://swizec.com/blog/animating-svg-nodes-react-preact-inferno-vue/swizec/7311)
 * [React or Vue: Which Javascript UI Library Should You Be Using?](https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d)
+* [I’m Sticking With React (For Now)](https://hackernoon.com/im-sticking-with-react-for-now-47b792be555d)
 
 ### [Electrode](http://www.electrode.io/) - UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
