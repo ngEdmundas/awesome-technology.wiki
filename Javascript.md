@@ -248,6 +248,7 @@
   - [Guide](https://nuxtjs.org/guide)
 * [Vue vs. React](https://hackernoon.com/vue-vs-react-254a874d74ab)
 * [First impressions on Vue.js 2.0](https://www.vincit.fi/en/blog/first-impressions-vue-js-2-0/)
+* [Vue-Socket.io](https://github.com/MetinSeylan/Vue-Socket.io)
 
 ***
 
