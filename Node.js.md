@@ -14,6 +14,7 @@
 * [Four Node.js Gotchas that Operations Teams Should Know about](http://thenewstack.io/top-four-items-operations-performance-team-know-implementing-node-js/)
 * [Introducing NodeJS-Dashboard](https://formidable.com/blog/2016/10/12/introducing-nodejs-dashboard/)
   - [on GitHub](https://github.com/FormidableLabs/nodejs-dashboard)
+* [Node.js Best Practices - How to Become a Better Developer in 2017](https://blog.risingstack.com/node-js-best-practices-2017/)
 
 ***
 
