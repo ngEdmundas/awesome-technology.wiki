@@ -198,6 +198,7 @@
 * [Playground](http://codepen.io/enxaneta/details/adLPwv)
 * [Flex-grow 9999 Hack](http://joren.co/flex-grow-9999-hack/)
 * [Fukol](https://github.com/Heydon/fukol-grids)
+* [Flexbox Patterns: The Ultimate CSS Flexbox Code Library](http://www.hongkiat.com/blog/flexbox-patterns/)
 
 ***
 
