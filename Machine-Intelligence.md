@@ -269,6 +269,7 @@
 * [Approaching (Almost) Any Machine Learning Problem](http://www.iamwire.com/2016/10/approaching-almost-any-machine-learning-problem/142291)
 * [Why is machine learning 'hard'?](http://ai.stanford.edu/~zayd/why-is-machine-learning-hard.html)
 * [Deep Learning Key Terms, Explained](http://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html)
+* [The Most Popular Language For Machine Learning Is ...](https://www.ibm.com/developerworks/community/blogs/jfp/entry/What_Language_Is_Best_For_Machine_Learning_And_Data_Science)
 * [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
 * [Deep Audio Classification](https://github.com/despoisj/DeepAudioClassification)
