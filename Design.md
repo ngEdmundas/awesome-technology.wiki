@@ -199,6 +199,7 @@
 * [Flex-grow 9999 Hack](http://joren.co/flex-grow-9999-hack/)
 * [Fukol](https://github.com/Heydon/fukol-grids)
 * [Flexbox Patterns](http://www.flexboxpatterns.com/home)
+  - [on GitHub](https://github.com/cjcenizal/flexbox-patterns)
   - [Flexbox Patterns: The Ultimate CSS Flexbox Code Library](http://www.hongkiat.com/blog/flexbox-patterns/)
 
 ***
