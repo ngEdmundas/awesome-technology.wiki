@@ -141,7 +141,7 @@
   + [TensorFlow: A system for large-scale machine learning](https://blog.acolyer.org/2016/12/16/tensorflow-a-system-for-large-scale-machine-learning/)
 * [Google Translate](https://translate.google.com/)
   - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
-* [Facebook Torch](http://torch.ch)
+* [Facebook Torch](http://torch.ch) [@TorchML](https://twitter.com/TorchML)
   + [Awesome Torch](https://github.com/carpedm20/awesome-torch)
 * [Facebook FastText](https://github.com/facebookresearch/fastText)
   + https://techcrunch.com/2016/08/18/facebooks-artificial-intelligence-research-lab-releases-open-source-fasttext-on-github/
@@ -159,16 +159,19 @@
 * [Open Source Car Control](https://github.com/PolySync/OSCC)
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
 * [api.ai](https://api.ai/) - Conversational UX Platform
-* [clarif**ai**](https://clarifai.com/) - Image and Video Recognition API
+* [clarif**ai**](https://clarifai.com/) - Image and Video Recognition API [@clarifai](https://twitter.com/clarifai)
   - [Developer Preview](https://vimeo.com/184750627)
   - [Introducing Custom Training & Visual Search, Clarifai’s AI-powered tools to unlock machine learning for everyone](https://medium.com/@mattzeiler/introducing-custom-training-visual-search-clarifais-ai-powered-tools-to-unlock-machine-learning-d43047c4f575)
   - [Califai Wants You to Correct AI's Biggest Gaffes](https://www.wired.com/2016/10/clarifai-wants-correct-ais-biggest-gaffes/)
   - [Train Your Own Visual Recognition Model and Search Any Image with Custom Training & Visual Search](http://blog.clarifai.com/train-your-own-visual-recognition-model-and-search-any-image-with-custom-training-visual-search/)
 * [**bons**ai](https://bons.ai/)
   - [AI for Everyone](https://bons.ai/blog/ai-for-everyone)
+* [Nervana](https://www.nervanasys.com/) [@nervanasys](https://twitter.com/nervanasys)
+  - [neon](https://github.com/NervanaSystems/neon) - Fast, scalable, easy-to-use Python based Deep Learning Framework by Nervana™
 * [PaddlePaddle](http://www.paddlepaddle.org/) by Baidu
   - **PA**rallel **D**istributed **D**eep **LE**arning
   - [on GitHub](https://github.com/baidu/Paddle)
+* [Enlitic](http://www.enlitic.com/) [@enlitic](https://twitter.com/enlitic)
 * [X.ai](https://x.ai/) - personal assistant who schedules meetings for you
   - [User profile](https://my.x.ai/)
   - [@xdotai(https://twitter.com/xdotai)
