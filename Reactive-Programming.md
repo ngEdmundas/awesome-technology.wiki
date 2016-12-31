@@ -1,6 +1,5 @@
 Reactive Programming
 * [The Reactive Manifesto](#the-reactive-manifesto)
-* [Why Reactive?](https://www.oreilly.com/learning/why-reactive)
 * [Other Wiki Pages for Reactive Technologies](#other-wiki-pages-for-reactive-technologies)
 * [Reactive Programming](#reactive-programming)
 * [Functional Reactive Animation](http://conal.net/papers/icfp97/) ([PDF](http://conal.net/papers/icfp97/icfp97.pdf)) 1997, by Conal Elliott (Microsoft) and Paul Hudak (Yale)
@@ -28,6 +27,7 @@ Reactive Programming
 * [Awesome FRP JS](https://github.com/stoeffel/awesome-frp-js)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) by André Staltz
 * [Introduction to Reactive Programming](https://egghead.io/series/introduction-to-reactive-programming) on Egghead.io - by André Staltz
+* [Why Reactive?](https://www.oreilly.com/learning/why-reactive)
 * [Reactive Streams](http://reactive-streams.org/)
   - [on GitHub](https://github.com/reactive-streams/reactive-streams-jvm)
 * [Bacon.js](https://baconjs.github.io/)
