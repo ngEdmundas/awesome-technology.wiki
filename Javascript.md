@@ -41,6 +41,7 @@
 * [What programming language should you learn first? ʇdıɹɔsɐʌɐɾ :ɹǝʍsuɐ](https://medium.freecodecamp.com/what-programming-language-should-i-learn-first-ʇdıɹɔsɐʌɐɾ-ɹǝʍsuɐ-19a33b0a467d)
 * [Who said javascript was easy ?](https://hackernoon.com/who-said-javascript-easy-f4a1d5b399b8)
 * [Making Your JavaScript More Functional](https://adam.merrifield.ca/2016/11/01/making-your-javascript-more-functional/)
+* [Exploring functional JavaScript](https://gziolo.pl/2016/12/21/exploring-functional-javascript/)
 * [Different ways to debug JavaScript code](https://medium.com/@sandeep.scet/different-ways-to-debug-javascript-code-579e7f58cf10)
   - alert(), Breakpoints, debugger;, Object.observe(), debug(), monitor(), monitorEvents()
  - console.*(): assert, clear, count, debug, dir, dirxml, error, group, groupCollapsed, groupEnd, info, log, profile, profileEnd, time, timeEnd, timeStamp, trace, warn
