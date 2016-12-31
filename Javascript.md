@@ -102,6 +102,7 @@
 * [Recursion in JavaScript with ES6, destructuring and rest/spread](https://hackernoon.com/recursion-in-javascript-with-es6-destructuring-and-rest-spread-4b22ae5998fa)
 * [The ECMAScript 2016 change you probably don't know](https://www.nczonline.net/blog/2016/10/the-ecmascript-2016-change-you-probably-dont-know/)
 * [ES6 Iterators and Generators in Practice](http://www.zsoltnagy.eu/es6-iterators-and-generators-in-practice/)
+* [Let’s use `const`! Here’s why.](https://ponyfoo.com/articles/var-let-const)
 
 ***
 
