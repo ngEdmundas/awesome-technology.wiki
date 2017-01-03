@@ -38,6 +38,7 @@
 * [How To Dockerize Vendor Apps Like Confluence](https://blog.docker.com/2016/10/dockerizing-confluence/)
 * [A checklist for Docker in the Enterprise](https://medium.com/zwischenzugs/a-checklist-for-docker-in-the-enterprise-d69f2ae3091b)
 * [A Comparative Study of Docker Engine on Windows Server Vs Linux Platform](http://collabnix.com/archives/1965)
+* [Is that a Docker Engine in your pocket??](http://blog.alexellis.io/docker-engine-in-your-pocket/)
 * Pluralsight Courses
   - https://app.pluralsight.com/library/courses/docker-getting-started 
   - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
