@@ -29,6 +29,7 @@
   - [Docker in Production: A retort](http://patrobinson.github.io/2016/11/05/docker-in-production/)
 * [Docker is Actively Harmful to Engineering Organizations](https://www.facebook.com/notes/roy-williams/docker-is-actively-harmful-to-engineering-organizations/10154683962492203/)
 * [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
+* [Why Native Docker Orchestration is the Best Orchestration](https://www.linux.com/news/event/linuxcon/2016/why-native-docker-orchestration-best-orchestration)
 * [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
 * [How to Build a Local Development Environment Using Docker](http://www.masterzendframework.com/docker-development-environment/)
 * [Docker/Microsoft Partnership](https://blog.docker.com/2016/09/docker-microsoft-partnership/)
