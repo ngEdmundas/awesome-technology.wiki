@@ -56,6 +56,7 @@
 * https://voice.kadira.io/adopting-graphql-2f00dfe0fda2 
 * https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.5sdd8ltnx 
 * https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux
+* [Use GraphQL to load from any database in your Meteor app](https://blog.meteor.com/use-graphql-to-load-from-any-database-in-your-meteor-app-ab458925da78)
 
 ***
 
