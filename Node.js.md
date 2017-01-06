@@ -15,6 +15,7 @@
 * [Introducing NodeJS-Dashboard](https://formidable.com/blog/2016/10/12/introducing-nodejs-dashboard/)
   - [on GitHub](https://github.com/FormidableLabs/nodejs-dashboard)
 * [Node.js Best Practices - How to Become a Better Developer in 2017](https://blog.risingstack.com/node-js-best-practices-2017/)
+* [How to Host a Node.js App on Digital Ocean](https://scotch.io/tutorials/how-to-host-a-node-js-app-on-digital-ocean)
 
 ***
 
