@@ -37,6 +37,7 @@
   - [on HackerNews](https://news.ycombinator.com/item?id=12628921)
   - [on Reddit](https://www.reddit.com/r/programming/comments/55okik/how_it_feels_to_learn_javascript_in_2016_xpost/)
   - [Stop blaming on JavaScript when all you want is to talk about Front End](https://hackernoon.com/stop-blaming-on-javascript-when-all-you-want-is-to-talk-about-front-end-73ff19fef861)
+* [Clean code Javascript](https://github.com/ryanmcdermott/clean-code-javascript)
 * [Javascript Fatigue](https://medium.com/@ericclemmons/javascript-fatigue-48d4011b6fc4)
   - [How JavaScript Fatigue simplifies coding and increases revenue](https://hackernoon.com/how-javascript-fatigue-simplifies-coding-and-increases-revenue-46925c7efd47)
 * [What programming language should you learn first? ʇdıɹɔsɐʌɐɾ :ɹǝʍsuɐ](https://medium.freecodecamp.com/what-programming-language-should-i-learn-first-ʇdıɹɔsɐʌɐɾ-ɹǝʍsuɐ-19a33b0a467d)
