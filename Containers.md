@@ -16,49 +16,6 @@
 
 ***
 
-### Docker
-* [Awesome Docker](https://github.com/veggiemonk/awesome-docker)
-* [It's the Future](https://circleci.com/blog/its-the-future/)
-* Official Docker images
-  - https://hub.docker.com/_/rethinkdb/ 
-  - https://hub.docker.com/_/arangodb/ 
-  - https://hub.docker.com/_/aerospike/ 
-* [Docker Datacenter](http://www.docker.com/products/docker-datacenter)
-* [Docker Flow](https://technologyconversations.com/2016/04/18/docker-flow/)
-* [Docker in Production: A History of Failure](https://thehftguy.wordpress.com/2016/11/01/docker-in-production-an-history-of-failure/)
-  - [Docker in Production: A retort](http://patrobinson.github.io/2016/11/05/docker-in-production/)
-* [Docker is Actively Harmful to Engineering Organizations](https://www.facebook.com/notes/roy-williams/docker-is-actively-harmful-to-engineering-organizations/10154683962492203/)
-* [Thinking with containers: 3 tips for moving to Docker](https://www.oreilly.com/ideas/thinking-with-containers--3-tips-for-moving-to-docker)
-* [Why Native Docker Orchestration is the Best Orchestration](https://www.linux.com/news/event/linuxcon/2016/why-native-docker-orchestration-best-orchestration)
-* [Forking Docker Not](https://www.linkedin.com/pulse/forking-docker-daniel-riek)
-* [How to Build a Local Development Environment Using Docker](http://www.masterzendframework.com/docker-development-environment/)
-* [Docker/Microsoft Partnership](https://blog.docker.com/2016/09/docker-microsoft-partnership/)
-  - [Introducing Docker For Windows Server 2016](https://blog.docker.com/2016/09/dockerforws2016/)
-* [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
-* [How To Dockerize Vendor Apps Like Confluence](https://blog.docker.com/2016/10/dockerizing-confluence/)
-* [A checklist for Docker in the Enterprise](https://medium.com/zwischenzugs/a-checklist-for-docker-in-the-enterprise-d69f2ae3091b)
-* [A Comparative Study of Docker Engine on Windows Server Vs Linux Platform](http://collabnix.com/archives/1965)
-* [Is that a Docker Engine in your pocket??](http://blog.alexellis.io/docker-engine-in-your-pocket/)
-* Pluralsight Courses
-  - https://app.pluralsight.com/library/courses/docker-getting-started 
-  - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
-  - https://app.pluralsight.com/library/courses/docker-web-development 
-  - https://app.pluralsight.com/library/courses/play-by-play-docker-web-developers-john-papa-dan-wahlin 
-  - https://app.pluralsight.com/library/courses/docker-deep-dive 
-  - https://app.pluralsight.com/library/courses/docker-swarm-native-docker-clustering 
-  - https://app.pluralsight.com/library/courses/integrating-docker-with-devops-automated-workflows 
-  - https://app.pluralsight.com/library/courses/docker-ansible-continuous-delivery 
-* [Dockercast](https://soundcloud.com/docker-run)
-  - https://blog.docker.com/2016/08/introducing-dockercast-the-docker-podcast/
-* [DockerCon 2016](https://www.youtube.com/playlist?list=PLkA60AVN3hh9gnrYwNO6zTb9U3i1Y9FMY)
-* [Exoframe](https://hackernoon.com/simplifying-docker-management-with-exoframe-9275e92c7406)
-* [InfraKit](https://github.com/docker/infrakit)
-  - [Introducing InfraKit, An Open Source Toolkit For Creating And Managing Declarative, Self-Healing Infrastructure](https://blog.docker.com/2016/10/introducing-infrakit-an-open-source-toolkit-for-declarative-infrastructure/)
-* [Using Docker and Docker Compose for Local Development and Small Deployments](https://www.codementor.io/jquacinella/tutorials/docker-and-docker-compose-for-local-development-and-small-deployments-ph4p434gb)
-* [DevLab](https://github.com/technologyadvice/devlab) - Containerize your development workflow.
-* [Portainer](http://www.portainer.io/) [@portainerio](https://twitter.com/portainerio)
-  - [Portainer, a UI for Docker](https://media-glass.es/portainer-the-ui-for-docker-d067f6335f23)
-* [Top Docker Content Of 2016](https://blog.docker.com/2016/12/top-docker-content-2016/)
 
 ***
 
