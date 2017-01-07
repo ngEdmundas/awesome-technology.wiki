@@ -1,5 +1,5 @@
 * [Containers](#containers)
-  - [Docker](#docker)
+  - [Docker](https://github.com/ngEdmundas/awesome-technology/wiki/Docker)
   - [CoreOS](#coreos)
   - [Kubernetes](#kubernetes)
   - [Red Hat Project Atomic](#red-hat-project-atomic)
@@ -13,9 +13,6 @@
 * [Introduction to Containers](https://medium.com/flow-ci/introduction-to-containers-concept-pros-and-cons-orchestration-docker-and-other-alternatives-9a2f1b61132c)
 * [A List of Linux Container Software](http://jvns.ca/blog/2016/10/02/a-list-of-container-software/)
 * [Secure Your Containers with this One Weird Trick](http://rhelblog.redhat.com/2016/10/17/secure-your-containers-with-this-one-weird-trick/)
-
-***
-
 
 ***
 
