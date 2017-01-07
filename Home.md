@@ -13,9 +13,9 @@ This Wiki collects several groups of technology related web resources. It includ
 [Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
 
 [Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
-- [ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
+- [React](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS) | [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
+
   + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
-  + [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
 - [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
 - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
 
