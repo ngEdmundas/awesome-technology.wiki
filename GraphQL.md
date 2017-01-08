@@ -33,6 +33,7 @@
   - [Navigating your transition to GraphQL](https://dev-blog.apollodata.com/navigating-your-transition-to-graphql-28a4dfa3acfb?gi=b9d433e62e42) - The GraphQL-First development process
   - [GraphQL Seems Like We Do Not Want To Do The Hard Work Of API Design](http://apievangelist.com/2016/08/30/graphql-seems-like-we-do-not-want-to-do-the-hard-work-of-api-design/)
     + [GraphQL: The next generation of API design](https://dev-blog.apollodata.com/graphql-the-next-generation-of-api-design-f24b1689756a)
+  - [Give it a REST: use GraphQL for your APIs!](https://medium.com/@davidcelis/give-it-a-rest-use-graphql-for-your-apis-40a2761e6336)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
