@@ -12,6 +12,7 @@
   - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
 * [**RethinkDB links**](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [**GUN links**](https://github.com/ngEdmundas/awesome-technology/wiki/GUN)
+* [CockroachDB](https://www.cockroachlabs.com/)
 * [PipelineDB](https://www.pipelinedb.com/)
 * [OrientDB](http://orientdb.com/)
   - [LiveQuery](http://orientdb.com/livequery/)
