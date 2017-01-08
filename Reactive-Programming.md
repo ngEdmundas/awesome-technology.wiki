@@ -6,6 +6,8 @@ Reactive Programming
 * [Reactive programming vs. Reactive systems](https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems) by Jonas Bonér and Viktor Klang
 * [Elm](#elm)
 * [ReactiveX](#reactivex)
+* [Reactive Streams for JVM](#reactive-streams-for-jvm)
+* [Realm](#realm-realm)
 * [JavaFX](#javafx)
 
 ***
@@ -67,6 +69,13 @@ Reactive Programming
   - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
   - [RxJava by Example](https://www.infoq.com/articles/rxjava-by-example)
   - [Reactive Programming with RxAndroid](http://www.androidauthority.com/reactive-programming-with-rxandroid-711104/)
+
+***
+
+### [Reactive Streams](http://www.reactive-streams.org/) for JVM
+* [on GitHub](https://github.com/reactive-streams/reactive-streams-jvm)
+* [Specification](https://github.com/reactive-streams/reactive-streams-jvm#specification)
+* [Java API docs](http://www.reactive-streams.org/reactive-streams-1.0.0-javadoc/)
 
 ***
 
