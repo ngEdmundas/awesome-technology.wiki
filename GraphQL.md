@@ -16,15 +16,15 @@
 * [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
 * [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
 * Articles by Jonas Helfer
- - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8#.hy242oig6 
- - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807#.t0g58ijzj 
- - https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01#.4utob9e8m 
- - https://medium.com/apollo-stack/graphql-explained-5844742f195e#.6af4vkxvi 
+ - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8
+ - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807
+ - https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01
+ - https://medium.com/apollo-stack/graphql-explained-5844742f195e
 * Other articles
- - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78#.vkxtkwvsp 
- - https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.y4d1tzfos 
- - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d#.kvt5h4haj 
- - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu 
+ - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78
+ - https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b
+ - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
+ - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu
  - https://www.youtube.com/watch?v=PHabPhgRUuU
  - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
  - [Choosing GraphQL to build Drift’s messaging platform](https://medium.com/drift-engineering/choosing-graphql-to-build-drifts-messaging-platform-8b4310facbc1)
@@ -34,6 +34,7 @@
   - [GraphQL Seems Like We Do Not Want To Do The Hard Work Of API Design](http://apievangelist.com/2016/08/30/graphql-seems-like-we-do-not-want-to-do-the-hard-work-of-api-design/)
     + [GraphQL: The next generation of API design](https://dev-blog.apollodata.com/graphql-the-next-generation-of-api-design-f24b1689756a)
   - [Give it a REST: use GraphQL for your APIs!](https://medium.com/@davidcelis/give-it-a-rest-use-graphql-for-your-apis-40a2761e6336)
+  - [GraphQL Concepts Visualized](https://dev-blog.apollodata.com/the-concepts-of-graphql-bc68bd819be3)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
