@@ -13,6 +13,8 @@
   - [Proposed schedule change for JDK 9](http://mail.openjdk.java.net/pipermail/jdk9-dev/2016-September/004887.html)
   - [The Ultimate Guide to Java 9](https://www.sitepoint.com/ultimate-guide-to-java-9/)
   - [9 Things in JDK 9 That Aren’t Jigsaw](https://dzone.com/articles/9-things-in-jdk-9-that-arent-jigsaw)
+  - [JEP 266](http://openjdk.java.net/jeps/266): More Concurrency Updates
+    + [The Essential Java 9 Feature You Probably Never Heard Of](http://blog.takipi.com/the-essential-java-9-feature-you-probably-never-heard-of/) - JEP266 CompletableFuture and java.util.concurrent.Flow
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
   - [20 JavaFX real-world applications](https://jaxenter.com/20-javafx-real-world-applications-123653.html)
