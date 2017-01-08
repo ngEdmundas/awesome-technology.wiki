@@ -24,6 +24,8 @@
   - [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
 * [React Form](https://github.com/tannerlinsley/react-form) - A simple and powerful form builder for React
 * [Inferno](https://www.infernojs.org/)
+  - [on GitHub](https://github.com/infernojs/inferno)
+  - [on Medium](https://medium.com/inferno-js)
   - [Introducing Inferno 1.0](https://medium.com/inferno-js/introducing-inferno-1-0-f3da5c4e773b)
 * [Internationalization in React](https://medium.freecodecamp.com/internationalization-in-react-7264738274a0)
   - [React Intl](https://github.com/yahoo/react-intl)
