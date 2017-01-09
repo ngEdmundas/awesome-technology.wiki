@@ -5,7 +5,7 @@
 * [Cloud](https://github.com/ngEdmundas/awesome-technology/wiki/Cloud)
 * [Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
 * [Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
-  - [React](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS) | [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
+  - [React](https://github.com/ngEdmundas/awesome-technology/wiki/React) | [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
     + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
   - [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
   - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
