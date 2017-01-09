@@ -1,4 +1,4 @@
-* [ReactJS](https://facebook.github.io/react/)
+* [React](https://facebook.github.io/react/)
 * [Awesome React](https://github.com/enaqx/awesome-react)
 * [Awesome React Components](https://github.com/brillout/awesome-react-components)
 * [Awesome React Components](https://habd.as/awesome-react-components/) by Josh Habdas
