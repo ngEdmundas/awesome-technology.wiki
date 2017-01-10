@@ -74,6 +74,7 @@
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
 * [What is Electrode?](http://www.electrode.io/docs/what_is_electrode.html)
 * [Electrode Boilerplate](https://github.com/electrode-io/electrode-boilerplate-universal-react-node)
+* [Build a React.js Application with User Login and Authentication](https://www.sitepoint.com/tutorial-build-a-react-js-application-with-user-login-and-authentication/)
 
 ### Pluralsight training
   - http://app.pluralsight.com/tag/react.js?pageSize=48&sort=new 
