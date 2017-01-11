@@ -97,6 +97,7 @@
 * [Artificial Intelligence Just Broke Steve Jobs’ Wall of Secrecy](https://www.wired.com/2016/12/artificial-intelligence-just-broke-steve-jobs-wall-secrecy/)
 * [AI: Why Now?](http://avc.com/2016/12/ai-why-now/)
 * [Artificial Intelligence in the UK: Landscape and learnings from 226 startups](https://medium.com/mmc-writes/artificial-intelligence-in-the-uk-landscape-and-learnings-from-226-startups-70b9551f3e4c)
+* [Poker: Brains vs. AI](https://www.riverscasino.com/pittsburgh/BrainsVsAI)
 
 ***
 
