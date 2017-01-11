@@ -1,3 +1,10 @@
+
+Table of Contents
+* [Docker](#docker)
+* [Pluralsight Courses](#pluralsight-courses)
+
+***
+
 ### Docker
 * [Awesome Docker](https://github.com/veggiemonk/awesome-docker)
 * [It's the Future](https://circleci.com/blog/its-the-future/)
@@ -21,15 +28,8 @@
 * [A checklist for Docker in the Enterprise](https://medium.com/zwischenzugs/a-checklist-for-docker-in-the-enterprise-d69f2ae3091b)
 * [A Comparative Study of Docker Engine on Windows Server Vs Linux Platform](http://collabnix.com/archives/1965)
 * [Is that a Docker Engine in your pocket??](http://blog.alexellis.io/docker-engine-in-your-pocket/)
-* Pluralsight Courses
-  - https://app.pluralsight.com/library/courses/docker-getting-started 
-  - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
-  - https://app.pluralsight.com/library/courses/docker-web-development 
-  - https://app.pluralsight.com/library/courses/play-by-play-docker-web-developers-john-papa-dan-wahlin 
-  - https://app.pluralsight.com/library/courses/docker-deep-dive 
-  - https://app.pluralsight.com/library/courses/docker-swarm-native-docker-clustering 
-  - https://app.pluralsight.com/library/courses/integrating-docker-with-devops-automated-workflows 
-  - https://app.pluralsight.com/library/courses/docker-ansible-continuous-delivery 
+* [What I have learned about Docker in the past few days](https://mhdzaherghaibeh.name/2016/12/30/what-i-have-learned-about-docker-in-the-past-few-days/)
+* [Docker, Containerd & Standalone Runtimes — Here’s What You Should Know](https://hackernoon.com/docker-containerd-standalone-runtimes-heres-what-you-should-know-b834ef155426)
 * [Dockercast](https://soundcloud.com/docker-run)
   - https://blog.docker.com/2016/08/introducing-dockercast-the-docker-podcast/
 * [DockerCon 2016](https://www.youtube.com/playlist?list=PLkA60AVN3hh9gnrYwNO6zTb9U3i1Y9FMY)
@@ -41,3 +41,15 @@
 * [Portainer](http://www.portainer.io/) [@portainerio](https://twitter.com/portainerio)
   - [Portainer, a UI for Docker](https://media-glass.es/portainer-the-ui-for-docker-d067f6335f23)
 * [Top Docker Content Of 2016](https://blog.docker.com/2016/12/top-docker-content-2016/)
+
+***
+
+### Pluralsight Courses
+  - https://app.pluralsight.com/library/courses/docker-getting-started 
+  - https://app.pluralsight.com/library/courses/docker-containers-big-picture 
+  - https://app.pluralsight.com/library/courses/docker-web-development 
+  - https://app.pluralsight.com/library/courses/play-by-play-docker-web-developers-john-papa-dan-wahlin 
+  - https://app.pluralsight.com/library/courses/docker-deep-dive 
+  - https://app.pluralsight.com/library/courses/docker-swarm-native-docker-clustering 
+  - https://app.pluralsight.com/library/courses/integrating-docker-with-devops-automated-workflows 
+  - https://app.pluralsight.com/library/courses/docker-ansible-continuous-delivery 
