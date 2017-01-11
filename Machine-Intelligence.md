@@ -98,6 +98,7 @@
 * [AI: Why Now?](http://avc.com/2016/12/ai-why-now/)
 * [Artificial Intelligence in the UK: Landscape and learnings from 226 startups](https://medium.com/mmc-writes/artificial-intelligence-in-the-uk-landscape-and-learnings-from-226-startups-70b9551f3e4c)
 * [Poker: Brains vs. AI](https://www.riverscasino.com/pittsburgh/BrainsVsAI)
+  - [Meet the New AI Challenging Human Poker Pros](http://spectrum.ieee.org/automaton/robotics/artificial-intelligence/meet-the-new-ai-challenging-human-poker-pros?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrumFullText+(IEEE+Spectrum+Full+Text))
 
 ***
 
