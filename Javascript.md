@@ -231,6 +231,8 @@
 * [Angular 2 is terrible](https://meebleforp.com/blog/36/angular-2-is-terrible)
 * [Bye 2k16 and Bye Angular](https://medium.com/@bhatt.shashwat/bye-2k16-and-bye-angular-ca627861839)
 * [Angular Material Beta Release, New Flex-Layout library](http://angularjs.blogspot.com/2016/12/angular-material-beta-release-new-flex.html)
+* [Angular 2 Code Tutorials by Envato Tuts+-](https://code.tutsplus.com/categories/angular-2)
+  - [How to Build an Angular 2 Service](https://code.tutsplus.com/tutorials/how-to-build-an-angular-2-service--cms-27943)
 
 ***
 
