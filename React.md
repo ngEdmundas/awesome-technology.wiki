@@ -53,6 +53,7 @@
 * [React Forms](https://blog.risingstack.com/handling-react-forms-with-mobx-observables/)
 * [React.js in Patterns](http://krasimirtsonev.com/blog/article/react-js-in-design-patterns)
   - [on GitHub](https://github.com/krasimir/react-in-patterns)
+  - [Children in JSX](http://krasimirtsonev.com/blog/article/children-in-jsx)
 * [Create React App](https://github.com/facebookincubator/create-react-app)
   - [Facebook's new open source project makes it easier to get started with React](https://techcrunch.com/2016/07/22/facebooks-new-open-source-project-makes-it-easier-to-get-started-with-react/)
 * [Bridging React With Other Popular Web Languages (PHP, Rails. Meteor](http://code.tutsplus.com/tutorials/bridging-react-with-other-popular-web-languages--cms-25205)
