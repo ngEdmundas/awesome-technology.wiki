@@ -70,6 +70,7 @@
 * [React or Vue: Which Javascript UI Library Should You Be Using?](https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d)
 * [I’m Sticking With React (For Now)](https://hackernoon.com/im-sticking-with-react-for-now-47b792be555d)
 * [Creating Reusable Development Tooling](https://github.com/insin/ad-hoc-reckons/blob/master/CreatingReusableDevelopmentTooling.md#creating-reusable-development-tooling)
+* [Crafting a high-performance TV user interface using React](http://techblog.netflix.com/2017/01/crafting-high-performance-tv-user.html) on [The Netflix Tech Blog](http://techblog.netflix.com/)
 
 ### [Electrode](http://www.electrode.io/) - UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
