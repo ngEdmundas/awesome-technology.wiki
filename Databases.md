@@ -21,6 +21,7 @@
   - [Firebase alternatives](https://github.com/este/este/issues/916)
   - [Google launches Firebase Cloud Messaging for the web](http://venturebeat.com/2016/10/17/google-launches-firebase-cloud-messaging-for-the-web/)
   - [Reasons not to Use Firebase](https://crisp.im/blog/why-you-should-never-use-firebase-realtime-database/)
+  - [Firebase: the great, the meh, and the ugly](https://medium.com/@Pier/firebase-the-great-the-meh-and-the-ugly-a07252fbcf15)
 * ArangoDB - document, graph, key/value NoSQL DB
   - [AQL - SQL-like query language](https://docs.arangodb.com/3.0/AQL/index.html)
   - [Foxx - JS framework](https://www.arangodb.com/why-arangodb/foxx/) - write microservices in ArangoDB, powered by V8
