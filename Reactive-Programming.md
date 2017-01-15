@@ -69,7 +69,6 @@ Reactive Programming
   - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
   - [RxJava by Example](https://www.infoq.com/articles/rxjava-by-example)
   - [Reactive Programming with RxAndroid](http://www.androidauthority.com/reactive-programming-with-rxandroid-711104/)
-  - [Using @RxJava to bind #JavaFX ObservableList<R> to an ObservableList<T> with live transformations between them](https://github.com/ReactiveX/RxJavaFX/issues/46#issuecomment-272519090)
 
 ***
 
@@ -102,5 +101,6 @@ Reactive Programming
 * [Reactive programming with JavaFX](http://www.adam-bien.com/roller/abien/entry/reactive_programming_with_javafx) by Adam Bien
 * [ReactFX](https://github.com/TomasMikula/ReactFX)
 * [RxJavaFX](https://github.com/ReactiveX/RxJavaFX)
+  - [Using @RxJava to bind #JavaFX ObservableList<R> to an ObservableList<T> with live transformations between them](https://github.com/ReactiveX/RxJavaFX/issues/46#issuecomment-272519090)
 
 ***
