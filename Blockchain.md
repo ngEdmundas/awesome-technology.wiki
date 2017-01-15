@@ -27,6 +27,26 @@
     + [Visa Taps Blockchain for Cross-Border Payment Plan](http://www.wsj.com/articles/visa-taps-blockchain-for-cross-border-payment-plan-1477050830)
 * Nasdaq Linq
   - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
+* [BigchainDB](https://www.bigchaindb.com/) - A Scalable Blockchain Database
+  - [on Github](https://github.com/bigchaindb)
+  - [@BigchainDB](https://twitter.com/BigchainDB)
+  - [Whitepaper](https://www.bigchaindb.com/whitepaper/) ([PDF](https://www.bigchaindb.com/whitepaper/bigchaindb-whitepaper.pdf))
+    + 1M writes/sec
+    + PB capacity
+    + Linear scaling
+    + Native Support for Multiassets
+    + Big Data Query
+    + Custom assets, transactions, permissions and transparency
+    + Permissions at transaction level
+    + Federation Consensus Model - super-peer P2P network
+    + Open Source
+    + Public or Private
+  - [How it Works?](https://www.bigchaindb.com/features/)
+  - [Roadmap](https://github.com/bigchaindb/org/blob/master/ROADMAP.md)
+  - [Docker image](https://store.docker.com/community/images/bigchaindb/bigchaindb)
+* [IPDB](https://ipdb.foundation/) - A new kind of database: everywhere, for everyone
+  - [@IPDBFoundation](https://twitter.com/IPDBFoundation)
+  - A planetary-scale blockchain database demands new answers to old questions
 * [Zcash](https://z.cash/) - the first open, permissionless financial system employing zero-knowledge security
   - [on GitHub](https://github.com/zcash/zcash)
   - [Zcash begins](https://z.cash/blog/zcash-begins.html)
