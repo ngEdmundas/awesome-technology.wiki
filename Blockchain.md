@@ -43,6 +43,10 @@
     + Public or Private
   - [How it Works?](https://www.bigchaindb.com/features/)
   - [Roadmap](https://github.com/bigchaindb/org/blob/master/ROADMAP.md)
+  - [Blog](https://blog.bigchaindb.com/)
+    + [BigchainDB Features, Present & Future](https://blog.bigchaindb.com/bigchaindb-features-present-future-2cc6cdb93ddd) - A Guideline for Developers
+    + [Blockchains for Big Data](https://blog.bigchaindb.com/blockchains-for-big-data-from-data-audit-trails-to-a-universal-data-exchange-cf9956ec58ea) - From Data Audit Trails to a Universal Data Exchange
+    + [Blockchains for Artificial Intelligence](https://blog.bigchaindb.com/blockchains-for-artificial-intelligence-ec63b0284984) - From Decentralized Model Exchanges to Model Audit Trails
   - [Docker image](https://store.docker.com/community/images/bigchaindb/bigchaindb)
 * [IPDB](https://ipdb.foundation/) - A new kind of database: everywhere, for everyone
   - [@IPDBFoundation](https://twitter.com/IPDBFoundation)
