@@ -59,6 +59,7 @@
     + [Elon Musk’s OpenAI has a new tool that could keep hackers from wrecking a self-driving car](http://qz.com/789071/elon-musk-and-sam-altmans-openai-and-pennsylvania-state-university-made-a-tool-to-protect-artificial-intelligence-from-hacks/)
   - [on Wikipedia](https://en.wikipedia.org/wiki/OpenAI)
   - [OpenAI and Microsoft](https://openai.com/blog/openai-and-microsoft/)
+  - [#define CTO OpenAI](https://blog.gregbrockman.com/define-cto-openai)
 * [Element AI](http://www.elementai.com/)
   - [AI Pioneer Yoshua Bengio is Launching Element AI, a Deep Learning Incubator](https://www.wired.com/2016/10/ai-pioneer-yoshua-bengio-launching-element-ai-deep-learning-incubator/)
 * [Microsoft AI and Research Group](http://news.microsoft.com/2016/09/29/microsoft-expands-artificial-intelligence-ai-efforts-with-creation-of-new-microsoft-ai-and-research-group)
