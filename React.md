@@ -73,6 +73,7 @@
 * [Creating Reusable Development Tooling](https://github.com/insin/ad-hoc-reckons/blob/master/CreatingReusableDevelopmentTooling.md#creating-reusable-development-tooling)
 * [Crafting a high-performance TV user interface using React](http://techblog.netflix.com/2017/01/crafting-high-performance-tv-user.html) on [The Netflix Tech Blog](http://techblog.netflix.com/)
 * [Why and How to Use PureComponent in React.js](https://60devs.com/pure-component-in-react.html)
+* [Web Components, the React way](https://hackernoon.com/web-components-the-react-way-8ed5b6f4f942)
 
 ### [Electrode](http://www.electrode.io/) - UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
