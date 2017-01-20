@@ -1,3 +1,12 @@
+* [Client side rendering](#client-side-rendering)
+* [Server side rendering](#server-side-rendering)
+* [Electrode](#electrode)
+* [PluralSight training](#pluralsight-training)
+
+***
+
+### Client side rendering
+
 * [React](https://facebook.github.io/react/)
 * [Awesome React](https://github.com/enaqx/awesome-react)
 * [Awesome React Components](https://github.com/brillout/awesome-react-components)
@@ -19,9 +28,6 @@
   - [on GitHub](https://github.com/facebook/draft-js)
   - A React framework for building text editors
   - [Awesome Draft.js](https://github.com/nikgraf/awesome-draft-js)
-* [Next.js](https://zeit.co/blog/next) - minimalistic framework for server-rendered React applications
-  - [on GitHub](https://github.com/zeit/next.js/)
-  - [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
 * [React Form](https://github.com/tannerlinsley/react-form) - A simple and powerful form builder for React
 * [Inferno](https://www.infernojs.org/)
   - [on GitHub](https://github.com/infernojs/inferno)
@@ -75,7 +81,18 @@
 * [Why and How to Use PureComponent in React.js](https://60devs.com/pure-component-in-react.html)
 * [Web Components, the React way](https://hackernoon.com/web-components-the-react-way-8ed5b6f4f942)
 
-### [Electrode](http://www.electrode.io/) - UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
+***
+
+### Server side rendering
+
+* [Next.js](https://zeit.co/blog/next) - minimalistic framework for server-rendered React applications
+  - [on GitHub](https://github.com/zeit/next.js/)
+  - [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
+* Alibaba [RAX](http://rax.taobaofed.org/) - A universal React-compatible render engine
+  - [on GitHub](https://github.com/alibaba/rax)
+
+### [Electrode](http://www.electrode.io/)
+* UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
 * [What is Electrode?](http://www.electrode.io/docs/what_is_electrode.html)
 * [Electrode Boilerplate](https://github.com/electrode-io/electrode-boilerplate-universal-react-node)
