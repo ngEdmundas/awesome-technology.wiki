@@ -4,6 +4,8 @@
 * [Awesome Redux](https://github.com/brillout/awesome-redux)
 * [Redux like Dan Abramov](https://medium.com/@hackupstate/redux-like-dan-abramov-7f4184979219)
 * [Redux-ORM](https://github.com/tommikaikkonen/redux-orm) - A small, simple and immutable ORM to manage relational data in your Redux store.
+* [redux-inputs](https://www.zillow.com/engineering/redux-inputs-library-react-forms/): A library for taming forms in React
+  - [on GitHub](https://github.com/zillow/redux-inputs)
 * [Practical Redux](http://blog.isquaredsoftware.com/series/practical-redux/)
   - Part 0: [Introduction](http://blog.isquaredsoftware.com/2016/10/practical-redux-part-0-introduction/)
   - Part 1: [Redux-ORM Basics](http://blog.isquaredsoftware.com/2016/10/practical-redux-part-1-redux-orm-basics/)
