@@ -69,6 +69,7 @@
 * [18 web design trends for 2017](https://webflow.com/blog/18-web-design-trends-for-2017)
 * [Basic UI color guide](https://blog.prototypr.io/basic-ui-color-guide-7612075cc71a)
 * [Color Theory 101: The Basics](http://line25.com/articles/color-theory-101-basics)
+* [Ultimate Guide to Non-Rectangular Headers (Part 1)](https://codepen.io/ahmadnassri/post/non-rectangular-headers-part-1)
 
 ***
 
