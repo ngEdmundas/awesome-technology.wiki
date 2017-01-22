@@ -66,6 +66,7 @@
 * [Working with data in React: Properties & State](https://www.sitepoint.com/working-with-data-in-react-properties-state/)
 * [Elegant Form Validation Using React](https://spin.atomicobject.com/2016/10/05/form-validation-react/)
 * [Building Your Own React Clone in Five Easy Steps](http://blog.javascripting.com/2016/10/05/building-your-own-react-clone-in-five-easy-steps/)
+* [React.JS Top 10 Articles of The Year (v.2017)](https://medium.mybridge.co/react-js-top-10-articles-of-the-year-v-2017-e95092964e49)
 * Progressive Web Apps with React.js
   - [Part I — Introduction](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-i-introduction-50679aef2b12)
   - [Part 2 — Page Load Performance](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-2-page-load-performance-33b932d97cf2)
