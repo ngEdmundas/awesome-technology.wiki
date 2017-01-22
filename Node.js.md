@@ -1,4 +1,5 @@
 ### Node.js
+* [The 21 Most Awesome Awesome Lists for Node.js Developers](https://nodesource.com/blog/the-21-most-awesome-awesome-lists-for-node-js-developers/)
 * [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs) by Sindre Sorhus
   - [node.cool](https://node.cool/)
 * [Awesome Node.js](https://github.com/vndmtrx/awesome-nodejs) by Eduardo Rolim
