@@ -8,6 +8,8 @@
 * [Awesome DB](https://github.com/numetriclabz/awesome-db)
 * [When to Choose SQL and When to Choose NoSQL](https://blog.jooq.org/2016/09/28/when-to-choose-sql-and-when-to-choose-nosql/)
 * [Databases 101: ACID, MVCC vs Locks, Transaction Isolation Levels, and Concurrency](http://ithare.com/databases-101-acid-mvcc-vs-locks-transaction-isolation-levels-and-concurrency/)
+* [11 cutting-edge databases worth exploring now](http://www.infoworld.com/article/2984469/database/11-cutting-edge-databases-worth-exploring-now.html)
+  - [FaunaDB](http://faunadb.com/) | [ArangoDB](https://github.com/arangodb/arangodb) | [OrientDB](http://orientdb.com/) | [Crate.io](https://crate.io/) | [CockroachDBhttp://www.cockroachlabs.com/) | [RethinkDB](http://rethinkdb.com/)| [InfluxDB](http://www.influxdb.com/) | [Clustrix](http://www.clustrix.com/) | [NuoDB](http://www.nuodb.com/) | [VoltDB](http://voltdb.com/) | [MemSQL](http://www.memsql.com/)
 * [DB-engines](http://db-engines.com/en/)
   - [ArangoDB vs. Realm vs. RethinkDB](http://db-engines.com/en/system/ArangoDB%3BRealm%3BRethinkDB)
 * [**RethinkDB links**](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
