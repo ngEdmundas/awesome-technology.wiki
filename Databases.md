@@ -40,6 +40,10 @@
   - [Awesome PostgreSQL](https://github.com/dhamaniasad/awesome-postgres)
   - [PostgreSQL 9.6 Released!](https://www.postgresql.org/about/news/1703/) 2016-09-29
   - [How Twitch Uses PostgreSQL](https://blog.twitch.tv/how-twitch-uses-postgresql-c34aa9e56f58)
+  - [Postage](https://github.com/workflowproducts/postage) - a fast replacement for PGAdmin
+  - [Postico](https://eggerapps.at/postico/) - A Modern PostgreSQL Client for the Mac
+  - [pgModeler](https://github.com/pgmodeler/pgmodeler) - open source data modeling tool designed for PostgreSQL
+  - [repmgr](http://repmgr.org/) - Replication Manager for PostgreSQL clusters- 
 * MySQL, MariaDB, Percona
   - [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql)
   - [MariaDB](https://mariadb.org/)
@@ -71,6 +75,12 @@
 * [CloudBoost](https://cloudboost.io/)
 * [kvstore.io](http://www.kvstore.io/)
 * [Hypertable](http://www.hypertable.org/)
+* [RavenDB](https://ravendb.net/)
+* [DBeaver](http://dbeaver.jkiss.org/) - Universal SQL Client
+  - Free multi-platform database tool for developers, SQL programmers, database administrators and analysts
+  - Supports all popular databases: MySQL, PostgreSQL, SQLite, Oracle, DB2, SQL Server, Sybase, Teradata, MongoDB, Cassandra, Redis, etc.
+* [ToroDB](https://github.com/torodb/torodb) - Open source NoSQL database that runs on top of a RDBMS
+  - Compatible with MongoDB protocol and APIs, but with support for native SQL, atomic operations and reliable and durable backends like PostgreSQL
 
 ### NoSQL Databases
 * [List of NoSQL Databases](http://nosql-database.org/)
