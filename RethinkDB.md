@@ -18,6 +18,7 @@
   - [MongoDB vs RethinkDB : Why we had to choose MongoDB](http://blog.dripstat.com/mongodb-vs-rethinkdb-why-we-had-to-choose-mongodb/)
   - [RethinkDB, SageMath, Andreessen-Horowitz, Basecamp and Open Source Software](http://sagemath.blogspot.com/2016/10/rethinkdb-sagemath-andreessen-horowitz.html)
     + [on HackerNews](https://news.ycombinator.com/item?id=12663599)
+* [What does the future hold?](https://www.reddit.com/r/rethinkdb/comments/5oipf7/what_does_the_future_hold/) on Reddit
 * [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
   - [Open-RethinkDB short-term goals (October 2016 #1)](https://docs.google.com/document/d/1c27S3Ij2WLB_JiUmpIGkbwJOgVL8T7nW0sPz7OJZjro)
   - [October 25, 2016 (#2) - #open-rethinkdb meeting notes](https://docs.google.com/document/d/1wsrjFks-fwMF05Ii3a9PdwQZJ2dbstPQJmCglIwX-ao)
