@@ -70,6 +70,7 @@
 * [Basic UI color guide](https://blog.prototypr.io/basic-ui-color-guide-7612075cc71a)
 * [Color Theory 101: The Basics](http://line25.com/articles/color-theory-101-basics)
 * [Ultimate Guide to Non-Rectangular Headers (Part 1)](https://codepen.io/ahmadnassri/post/non-rectangular-headers-part-1)
+* [A Beginner’s Guide to Pure CSS Images](https://medium.com/dailycssimages/a-beginners-guide-to-pure-css-images-ef9a5d069dd2)
 
 ***
 
