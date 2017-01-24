@@ -256,6 +256,7 @@
   - [Getting Started With Paper.js](https://code.tutsplus.com/series/getting-started-with-paperjs--cms-1057)
     + [Projects and Items](https://code.tutsplus.com/tutorials/getting-started-with-paperjs-projects-and-items--cms-26481)
 * [Visual and Motion Design Work of Ben Mingo](http://abduzeedo.com/visual-and-motion-design-work-ben-mingo)
+* [Align SVG Icons to Text and Say Goodbye to Font Icons](https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4)
 
 ***
 
