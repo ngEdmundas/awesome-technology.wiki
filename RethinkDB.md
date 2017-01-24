@@ -4,9 +4,11 @@
   - [on Docker](http://horizon.io/docs/docker/)
 * [RethinkDB is Shutting Down](https://rethinkdb.com/blog/rethinkdb-shutdown/)
   - [RethinkDB - The Company is Shutting Down](https://www.reddit.com/r/programming/comments/55yhwb/rethinkdb_the_company_is_shutting_down/)
+    + [RethinkDB Shutting Down](https://news.ycombinator.com/item?id=12642060)
+  - [RethinkDB: why we failed](http://www.defstartup.org/2017/01/18/why-rethinkdb-failed.html)
+    + [RethinkDB Postmortem](https://news.ycombinator.com/item?id=13421608)
   - [Are Rethink and Horizon Dead / Abandoned?](https://discuss.horizon.io/t/are-rethink-and-horizon-dead-abandoned/619/6)
   - [Are RethinkDB and Horizon abandoned?](https://news.ycombinator.com/item?id=12641936)
-  - [RethinkDB Shutting Down](https://news.ycombinator.com/item?id=12642060)
   - [Evaluate options for project stewardship, non-profit](https://github.com/rethinkdb/rethinkdb/issues/6137)
   - [RethinkDB and Compose: Where Next](https://www.compose.com/articles/rethinkdb-and-compose-where-next/)
   - [RethinkDB needs a new home!](https://docs.google.com/forms/d/e/1FAIpQLSc1yY2qy25viVc8MiM0XCsyMCpbalgzXrpT3MQAd_d3C1-jhA/viewform?c=0&w=1)
@@ -18,7 +20,7 @@
   - [MongoDB vs RethinkDB : Why we had to choose MongoDB](http://blog.dripstat.com/mongodb-vs-rethinkdb-why-we-had-to-choose-mongodb/)
   - [RethinkDB, SageMath, Andreessen-Horowitz, Basecamp and Open Source Software](http://sagemath.blogspot.com/2016/10/rethinkdb-sagemath-andreessen-horowitz.html)
     + [on HackerNews](https://news.ycombinator.com/item?id=12663599)
-* [What does the future hold?](https://www.reddit.com/r/rethinkdb/comments/5oipf7/what_does_the_future_hold/) on Reddit
+  - [What does the future hold?](https://www.reddit.com/r/rethinkdb/comments/5oipf7/what_does_the_future_hold/) on Reddit
 * [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
   - [Open-RethinkDB short-term goals (October 2016 #1)](https://docs.google.com/document/d/1c27S3Ij2WLB_JiUmpIGkbwJOgVL8T7nW0sPz7OJZjro)
   - [October 25, 2016 (#2) - #open-rethinkdb meeting notes](https://docs.google.com/document/d/1wsrjFks-fwMF05Ii3a9PdwQZJ2dbstPQJmCglIwX-ao)
