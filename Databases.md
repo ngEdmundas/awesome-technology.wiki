@@ -81,6 +81,10 @@
   - Supports all popular databases: MySQL, PostgreSQL, SQLite, Oracle, DB2, SQL Server, Sybase, Teradata, MongoDB, Cassandra, Redis, etc.
 * [ToroDB](https://github.com/torodb/torodb) - Open source NoSQL database that runs on top of a RDBMS
   - Compatible with MongoDB protocol and APIs, but with support for native SQL, atomic operations and reliable and durable backends like PostgreSQL
+* [MapDB](http://www.mapdb.org/)
+  - [on GitHub](https://github.com/jankotek/MapDB)
+  - Provides Java Maps, Sets, Lists, Queues and other collections backed by off-heap or on-disk storage
+  - Hybrid between java collection framework and embedded database engine
 
 ### NoSQL Databases
 * [List of NoSQL Databases](http://nosql-database.org/)
