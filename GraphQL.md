@@ -15,6 +15,8 @@
 * [Learn GraphQL](https://learngraphql.com/)
 * [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
 * [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
+* [scaphold](https://scaphold.io/) - GraphQL Backend as a Service
+  - [Launch HN: Scaphold.io (YC W17) – GraphQL Backend as a Service](https://news.ycombinator.com/item?id=13474042)
 * Articles by Jonas Helfer
  - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8
  - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807
