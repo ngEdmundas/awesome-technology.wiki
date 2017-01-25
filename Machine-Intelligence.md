@@ -188,6 +188,8 @@
     + [Scientists gain a versatile, modern search engine with the AI-powered Semantic Scholar](https://techcrunch.com/2016/11/11/scientists-gain-a-versatile-modern-search-engine-with-the-ai-powered-semantic-scholar/)
   - [IRIS.AI](https://the.iris.ai/)
     + [Artificial Intelligence Could Dig Up Cures Buried Online](https://www.wired.com/2016/11/artificial-intelligence-dig-cures-buried-online/)
+  - [XNOR.AI](https://xnor.ai/)
+    + [XNOR.ai frees AI from the prison of the supercomputer](https://techcrunch.com/2017/01/19/xnor-ai-frees-ai-from-the-prison-of-the-supercomputer/)
   - [Plato](http://allenai.org/plato/) - Extracting knowledge from images, diagrams, and videos
     + [imSitu](http://imsitu.org/) - a dataset supporting situation recognition, the problem of producing a concise summary of the situation an image depicts.
     + [XNOR-Net](http://allenai.org/plato/xnornet) - ImageNet Classification Using Binary Convolutional Neural Networks
