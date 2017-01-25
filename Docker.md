@@ -47,6 +47,7 @@ Table of Contents
   - [Building a $0 Docker Swarm in seconds](https://cntnr.io/building-a-0-docker-swarm-in-seconds-80bf13a4d0a7)
   - [Putting a UI around Docker with Portainer](https://cntnr.io/putting-a-ui-around-docker-with-portainer-c8ba07874f9d)
 * [Everyday Hacks for Docker](https://codefresh.io/blog/everyday-hacks-docker/)
+* [CPU Management In Docker 1.13](https://blog.docker.com/2017/01/cpu-management-docker-1-13/)
 
 ***
 
