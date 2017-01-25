@@ -30,6 +30,7 @@ Reactive Programming
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) by André Staltz
 * [Introduction to Reactive Programming](https://egghead.io/series/introduction-to-reactive-programming) on Egghead.io - by André Staltz
 * [Why Reactive?](https://www.oreilly.com/learning/why-reactive)
+* [Reacrive Apps with Model-View-Intent - Part 1 - Model](http://hannesdorfmann.com/android/mosby3-mvi-1)
 * [Reactive Streams](http://reactive-streams.org/)
   - [on GitHub](https://github.com/reactive-streams/reactive-streams-jvm)
 * [Bacon.js](https://baconjs.github.io/)
