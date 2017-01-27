@@ -8,7 +8,7 @@
 ***
 
 ### Machine Intelligence
-* [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learnineng?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
+* [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
 * [Machine learning versus AI: what's the difference?](http://www.wired.co.uk/article/machine-learning-ai-explained)
 * [What Artificial Intelligence Can and Can’t Do Right Now](https://hbr.org/2016/11/what-artificial-intelligence-can-and-cant-do-right-now) by Andrew Ng
 * [Why Deep Learning is Radically Different from Machine Learning](https://medium.com/intuitionmachine/why-deep-learning-is-radically-different-from-machine-learning-945a4a65da4d)
@@ -101,6 +101,7 @@
 * [Poker: Brains vs. AI](https://www.riverscasino.com/pittsburgh/BrainsVsAI)
   - [Meet the New AI Challenging Human Poker Pros](http://spectrum.ieee.org/automaton/robotics/artificial-intelligence/meet-the-new-ai-challenging-human-poker-pros?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrumFullText+(IEEE+Spectrum+Full+Text))
 * [Twelve types of Artificial Intelligence (AI) problems](http://www.datasciencecentral.com/profiles/blogs/twelve-types-of-artificial-intelligence-ai-problems)
+* [Top 10 Hot Artificial Intelligence (AI) Technologies](http://www.forbes.com/sites/gilpress/2017/01/23/top-10-hot-artificial-intelligence-ai-technologies/)
 
 ***
 
