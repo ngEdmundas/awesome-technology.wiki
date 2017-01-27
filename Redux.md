@@ -14,7 +14,9 @@
   - Part 4: [UI Layout and Project Structure](http://blog.isquaredsoftware.com/2016/11/practical-redux-part-4-ui-layout-and-project-structure/)
   - Part 5: [Loading and Displaying Data](http://blog.isquaredsoftware.com/2016/12/practical-redux-part-5-loading-and-displaying-data/)
   - Part 6: [Connected Lists, Forms, and Performance
-]{http://blog.isquaredsoftware.com/2017/01/practical-redux-part-6-connected-lists-forms-and-performance/)
+](http://blog.isquaredsoftware.com/2017/01/practical-redux-part-6-connected-lists-forms-and-performance/)
+  - Part 7: [Form Change Handling, Data Editing, and Feature Reducers](http://blog.isquaredsoftware.com/2017/01/practical-redux-part-7-forms-editing-reducers/)
+  - Part 8: [Form Draft Data Management](http://blog.isquaredsoftware.com/2017/01/practical-redux-part-8-form-draft-data-management/)
 * [Idiomatic Redux](http://blog.isquaredsoftware.com/series/idiomatic-redux/)
   - [Why use action creators?](http://blog.isquaredsoftware.com/2016/10/idiomatic-redux-why-use-action-creators/)
   - [Thoughts on Thunks, Sagas, Abstraction, and Reusability](http://blog.isquaredsoftware.com/2017/01/idiomatic-redux-thoughts-on-thunks-sagas-abstraction-and-reusability/)
