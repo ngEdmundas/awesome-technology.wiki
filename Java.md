@@ -28,6 +28,7 @@
   - [JavaFX Native Themes Demo with MigLayout](https://searchcode.com/codesearch/view/39690277/)
 * Nashorn, jjs
 * CompletableFuture
+* [Java Without If](http://ashtonkemerling.com/blog/2017/01/26/java-without-if/)
 * Launch external executable from Java
   - http://stackoverflow.com/questions/5604698/java-programming-call-an-exe-from-java-and-passing-parameters
   - http://www.rgagnon.com/javadetails/java-0014.htm
