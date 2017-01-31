@@ -121,6 +121,7 @@
 * [What is WebAssembly?](https://medium.com/javascript-scene/what-is-webassembly-the-dawn-of-a-new-era-61256ec5a8f6) - The Dawn of a New Era
 * [Why we Need WebAssembly. An Interview with Brendan Eich](https://medium.com/javascript-scene/why-we-need-webassembly-an-interview-with-brendan-eich-7fb2a60b0723#.qmvod96ns)
 * [Asm.js](http://asmjs.org/)
+* [One reason you probably shouldn’t bet your whole career on JavaScript](https://hackernoon.com/one-reason-you-probably-shouldnt-bet-your-whole-career-on-javascript-c03d779e96a)
 
 ***
 
