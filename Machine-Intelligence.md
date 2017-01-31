@@ -267,6 +267,10 @@
   - [DataTau](http://www.datatau.com/) by Rohit Sivaprasad [@ro_hit_](https://twitter.com/ro_hit_)
   - [Hacker News](https://news.ycombinator.com/)
   - Blogs: [Fast ML](http://fastml.com/contents/) | [Airbnb Engineering](http://nerds.airbnb.com/) | [DataCamp](https://www.datacamp.com/community/open-courses) | [Google Research](https://research.googleblog.com/) | [Yhat Blog](http://blog.yhat.com/)
+* Machine Learning for Dummies
+  - [On GitHub](https://github.com/cookiengineer/machine-learning-for-dummies)
+  - [Part 1](https://chatbotslife.com/machine-learning-for-dummies-part-1-dbaca076ec07)
+  - [Part 2](https://chatbotslife.com/machine-learning-for-dummies-part-2-270165fc1700)
 * [Choosing the Right Estimator](http://scikit-learn.org/stable/tutorial/machine_learning_map/)
 * [Kaggle blog](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 * [4 Google data sets to kickstart machine learning](http://www.infoworld.com/article/3131515/artificial-intelligence/4-google-data-sets-to-kickstart-machine-learning.html)
