@@ -112,6 +112,7 @@
 * [Lebab](https://lebab.io/) modernizes your JavaScript code!
   - [on GitHub](https://github.com/mohebifar/lebab)
   - [ES5 to ES6 with Lebab](https://davidwalsh.name/lebab)
+* [Polyfills: everything you ever wanted to know, or maybe a bit less](https://hackernoon.com/polyfills-everything-you-ever-wanted-to-know-or-maybe-a-bit-less-7c8de164e423)
 
 ***
 
