@@ -265,6 +265,14 @@
 
 ***
 
+### Animation
+* [Lottie](http://airbnb.design/lottie/) by Airbnb
+  - [BodyMovin](https://github.com/bodymovin/bodymovin)
+  - [Introducing Lottie](https://medium.com/airbnb-engineering/introducing-lottie-4ff4a0afac0e) ([Original article](http://airbnb.design/introducing-lottie/))
+
+
+***
+
 ### Pluralsight courses on UX and Web Design
 * UX
   - https://app.pluralsight.com/library/courses/ux-design-enterprise-making-sense 
