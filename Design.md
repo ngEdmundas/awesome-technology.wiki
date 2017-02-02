@@ -207,6 +207,7 @@
 * [Flexbox Patterns](http://www.flexboxpatterns.com/home)
   - [on GitHub](https://github.com/cjcenizal/flexbox-patterns)
   - [Flexbox Patterns: The Ultimate CSS Flexbox Code Library](http://www.hongkiat.com/blog/flexbox-patterns/)
+* [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35)
 
 ***
 
