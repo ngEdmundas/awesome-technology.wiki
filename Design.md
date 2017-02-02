@@ -13,6 +13,7 @@
 * [Fonts](#fonts)
 * [Icons](#icons)
 * [SVG](#svg)
+* [Animation](#animation)
 * [Pluralsight courses on UX and Web Design](#pluralsight-courses-on-ux-and-web-design)
 
 ***
