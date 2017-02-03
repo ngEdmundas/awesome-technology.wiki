@@ -55,6 +55,10 @@
   - [A quick guide to JavaScript Promises](https://www.twilio.com/blog/2016/10/guide-to-javascript-promises.html)
   - [JavaScript Promises: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
   - [Async functions - making promises friendly](https://developers.google.com/web/fundamentals/getting-started/primers/async-functions)
+* [Async](https://github.com/tc39/proposal-async-iteration)
+  - [Async Functions](https://tc39.github.io/ecmascript-asyncawait/) - Stage 3 Draft
+  - [JavaScript Will Finally Get Proper Asynchronous Programming](http://thenewstack.io/async-officially-coming-javascript-year/)
+* [Streams API](https://www.w3.org/TR/2013/WD-streams-api-20130214/)
 * [An Introduction Into Lenses In JavaScript](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5) - Functional Getter/Setter
 * [https://javascriptair.com/](https://javascriptair.com/) - The live broadcast podcast all about JavaScript (**ended**)
   - 49 episodes
@@ -161,6 +165,12 @@
   - [Replacing npm with Yarn](https://dev.to/bugsnag/replacing-npm-with-yarn)
   - [Faster, More Reliable CI Builds with Yarn](https://medium.com/javascript-scene/faster-more-reliable-ci-builds-with-yarn-7dbc0ef31580)
 * [Babel](https://github.com/babel/babel)
+* [StealJS](http://stealjs.com/)
+  - Futuristic JavaScript dependency loader and builder. Speeds up application load times. Works with ES6, CommonJS, AMD, CSS, LESS and more. Simplifies modular workflows
+  - [on GitHub](https://github.com/stealjs/steal)
+  - [Steal Tools](https://github.com/stealjs/steal-tools)
+  - [API docs](http://stealjs.com/docs/index.html)
+  - [How To Conditionally Load Modules with StealJS](https://www.bitovi.com/blog/how-to-conditionally-load-modules-with-stealjs)
 
 ***
 
