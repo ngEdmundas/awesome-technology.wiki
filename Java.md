@@ -15,6 +15,7 @@
   - [9 Things in JDK 9 That Aren’t Jigsaw](https://dzone.com/articles/9-things-in-jdk-9-that-arent-jigsaw)
   - [JEP 266](http://openjdk.java.net/jeps/266): More Concurrency Updates
     + [The Essential Java 9 Feature You Probably Never Heard Of](http://blog.takipi.com/the-essential-java-9-feature-you-probably-never-heard-of/) - JEP266 CompletableFuture and java.util.concurrent.Flow
+  - [Java 9 is Ready to Launch With Cool Features](https://www.freelancinggig.com/blog/2017/01/25/java-9-ready-launch-cool-features/)
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
   - [20 JavaFX real-world applications](https://jaxenter.com/20-javafx-real-world-applications-123653.html)
