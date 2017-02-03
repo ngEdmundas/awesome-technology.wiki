@@ -153,6 +153,7 @@
     + [WebPack Open Collective](https://opencollective.com/webpack)
   - [Webpack Performance Budgets](https://medium.com/webpack/webpack-performance-budgets-13d4880fbf6d)
   - [A Guide to Managing Webpack Dependencies](https://www.toptal.com/javascript/a-guide-to-managing-webpack-dependencies)
+  - [🚀 webpack 2 and beyond 🚀](https://medium.com/webpack/webpack-2-and-beyond-40520af9067f)
 * [Yarn](https://yarnpkg.com/) - a collaboration between Facebook, Exponent, Google, and Tilde
   - [on GitHub](https://github.com/yarnpkg/yarn)
   - [@yarnpkg](https://twitter.com/yarnpkg|)
