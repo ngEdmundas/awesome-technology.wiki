@@ -92,6 +92,7 @@
   - [Build a Universal JavaScript App with Next.js](https://auth0.com/blog/building-universal-apps-with-nextjs/)
 * Alibaba [RAX](http://rax.taobaofed.org/) - A universal React-compatible render engine
   - [on GitHub](https://github.com/alibaba/rax)
+* [Server-side Rendering Shootout with Marko, Preact, Rax, React and Vue](https://hackernoon.com/server-side-rendering-shootout-with-marko-preact-rax-react-and-vue-25e1ae17800f)
 
 ### [Electrode](http://www.electrode.io/)
 * UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
