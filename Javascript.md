@@ -59,6 +59,8 @@
   - [Async Functions](https://tc39.github.io/ecmascript-asyncawait/) - Stage 3 Draft
   - [JavaScript Will Finally Get Proper Asynchronous Programming](http://thenewstack.io/async-officially-coming-javascript-year/)
 * [Streams API](https://www.w3.org/TR/2013/WD-streams-api-20130214/)
+* Fetch API
+  - [How to Use the JavaScript Fetch API to Get Data](https://scotch.io/tutorials/how-to-use-the-javascript-fetch-api-to-get-data)
 * [An Introduction Into Lenses In JavaScript](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5) - Functional Getter/Setter
 * [https://javascriptair.com/](https://javascriptair.com/) - The live broadcast podcast all about JavaScript (**ended**)
   - 49 episodes
