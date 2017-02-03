@@ -73,6 +73,7 @@
   - [JSONLint](http://jsonlint.com/)
   - [Mr. Data Converter](https://shancarter.github.io/mr-data-converter/): CSV to HTML, JSON, XML
   - [XML to JSON](http://www.utilities-online.info/xmltojson/) or JSON to XML
+  - [Beating JSON performance with Protobuf](https://auth0.com/blog/beating-json-performance-with-protobuf/)
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 * [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
 * [Front-end is 🤘 and JavaScript is 👑](https://medium.com/front-end-hacking/front-end-is-and-javascript-is-d4bc3a8edbb7)
