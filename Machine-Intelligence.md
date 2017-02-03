@@ -242,6 +242,7 @@
 * [Scientificly](http://scientific.ly/) - A cutting edge platform that uses image recognition + machine learning to connect the relationships between customers and products.
 * [Unanimous A.I.](http://unanimous.ai/) - Harnessing the Power of Swarm Intelligence
   - [UNU](http://unu.ai/) - Think Together
+* [Deep Learning and Machine Learning Killer Tools, Libraries, and Apps](https://dzone.com/articles/deep-learning-and-machine-learning-killer-tools-li)
 
 ***
 
