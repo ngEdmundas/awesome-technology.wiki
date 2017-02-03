@@ -34,3 +34,4 @@
   - [on GitHub](https://github.com/jondot/redux-stack)
 * [Tips For a Better Redux Architecture: Lessons for Enterprise Scale](https://hashnode.com/post/tips-for-a-better-redux-architecture-lessons-for-enterprise-scale-civrlqhuy0keqc6539boivk2f)
 * [Immutability in JavaScript using Redux](https://www.toptal.com/javascript/immutability-in-javascript-using-redux)
+* [Handling outside events with the Redux Listener Pattern](https://community.risingstack.com/handling-outside-events-with-the-redux-listener-pattern/)
