@@ -82,6 +82,11 @@
 * [Why and How to Use PureComponent in React.js](https://60devs.com/pure-component-in-react.html)
 * [Web Components, the React way](https://hackernoon.com/web-components-the-react-way-8ed5b6f4f942)
 * [Our Best Practices for Writing React Components](https://medium.com/code-life/our-best-practices-for-writing-react-components-dec3eb5c3fc8)
+* More than React
+  - [Part I](https://www.infoq.com/articles/more-than-react-part-i) - Why You Shouldn’t Use ReactJS For Complex Interactive Front-End Projects
+  - React Component
+  - DOM
+  - HTML
 
 ***
 
