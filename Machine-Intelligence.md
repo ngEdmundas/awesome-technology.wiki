@@ -287,8 +287,9 @@
 * [Approaching (Almost) Any Machine Learning Problem](http://www.iamwire.com/2016/10/approaching-almost-any-machine-learning-problem/142291)
 * [Why is machine learning 'hard'?](http://ai.stanford.edu/~zayd/why-is-machine-learning-hard.html)
 * [Deep Learning Key Terms, Explained](http://www.kdnuggets.com/2016/10/deep-learning-key-terms-explained.html)
+* [Deep Learning Will Radically Change the Ways We Interact with Technology](https://hbr.org/2017/01/deep-learning-will-radically-change-the-ways-we-interact-with-technology)
 * [The Most Popular Language For Machine Learning Is ...](https://www.ibm.com/developerworks/community/blogs/jfp/entry/What_Language_Is_Best_For_Machine_Learning_And_Data_Science)
-* [LEARNING REINFORCEMENT LEARNING (WITH CODE, EXERCISES AND SOLUTIONS)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
+* [Learning Reinforcement Learning(with Code, Exercises and Solutions)](http://www.wildml.com/2016/10/learning-reinforcement-learning/)
   - [on GitHub](https://github.com/dennybritz/reinforcement-learning)
 * [Deep Audio Classification](https://github.com/despoisj/DeepAudioClassification)
   - [Finding the genre of a song with Deep Learning](https://chatbotslife.com/finding-the-genre-of-a-song-with-deep-learning-da8f59a61194) - A step-by-step guide to make your computer a music expert
