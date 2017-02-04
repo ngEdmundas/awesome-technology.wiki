@@ -6,6 +6,10 @@
 * http://microservices-book.com/primer.html
 * [Microservices antipatterns and pitfalls](https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls)
 * [REST in Peace: Monolith vs Microservices in examples](https://medium.com/@rdsubhas/rest-in-peace-to-microservices-or-not-6d097b6c8279)
+* Java application servers are dead! by Eberhard Wolff [@ewolff](https://twitter.com/ewolff)
+  - [Part I – Infrastructure & dependency](https://jaxenter.com/java-application-servers-dead-1-111928.html)
+  - [Part II – Deployment, monitoring and microservices](https://jaxenter.com/java-application-servers-dead-112186.html)
+  - [Presentation](http://de.slideshare.net/ewolff/java-application-servers-are-dead)
 * [Spring Boot](http://projects.spring.io/spring-boot/)
 * [Armor](https://armor.labstack.com/) - Simple HTTP server, supports HTTP/2 and auto TLS, written in Go
   - [on GitHub](https://github.com/labstack/armor)
