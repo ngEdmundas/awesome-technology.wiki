@@ -30,7 +30,7 @@ Reactive Programming
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) by André Staltz
 * [Introduction to Reactive Programming](https://egghead.io/series/introduction-to-reactive-programming) on Egghead.io - by André Staltz
 * [Why Reactive?](https://www.oreilly.com/learning/why-reactive)
-* [Reacrive Apps with Model-View-Intent - Part 1 - Model](http://hannesdorfmann.com/android/mosby3-mvi-1)
+* [Reactive Apps with Model-View-Intent - Part 1 - Model](http://hannesdorfmann.com/android/mosby3-mvi-1)
 * [Reactive Streams](http://reactive-streams.org/)
   - [on GitHub](https://github.com/reactive-streams/reactive-streams-jvm)
 * [Bacon.js](https://baconjs.github.io/)
@@ -40,6 +40,7 @@ Reactive Programming
   - [Developing Reactive microservices](https://www.oreilly.com/learning/developing-reactive-microservices)
 * [Project Reactor](http://projectreactor.io/)
   - [Ready your Java 8 Reactive apps now, Reactor 3.0 GA is out !](https://spring.io/blog/2016/09/27/ready-your-java-8-reactive-apps-now-reactor-3-0-ga-is-out)
+* [Things I Wish I Knew When I Started Building Reactive Systems](https://www.reactivesystems.eu/2017/01/31/things-i-wish-i-knew-when-i-started-building-reactive-systems.html)
 
 ***
 
