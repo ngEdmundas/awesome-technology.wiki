@@ -41,6 +41,11 @@ Reactive Programming
 * [Project Reactor](http://projectreactor.io/)
   - [Ready your Java 8 Reactive apps now, Reactor 3.0 GA is out !](https://spring.io/blog/2016/09/27/ready-your-java-8-reactive-apps-now-reactor-3-0-ga-is-out)
 * [Things I Wish I Knew When I Started Building Reactive Systems](https://www.reactivesystems.eu/2017/01/31/things-i-wish-i-knew-when-i-started-building-reactive-systems.html)
+  - When you build a Reactive System
+    1. You’re going to use sub-thread level concurrency
+    2. You want to use asynchronous I/O. If you can’t, at least isolate any synchronous I/O (JDBC) from the rest.
+    3. You don’t want to use distributed transactions, they’re fragile, they’re points of contention.
+    4. You don’t want to use an application server.
 
 ***
 
