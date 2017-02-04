@@ -1,3 +1,9 @@
+### Table of Contents
+* [Node.js](#node-js)
+* [µWebSockets](#µwebsockets)
+
+***
+
 ### Node.js
 * [The 21 Most Awesome Awesome Lists for Node.js Developers](https://nodesource.com/blog/the-21-most-awesome-awesome-lists-for-node-js-developers/)
 * [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs) by Sindre Sorhus
@@ -25,4 +31,6 @@
 
 ***
 
-### [µWebSockets](https://github.com/uWebSockets/uWebSockets) - Highly scalable WebSocket server & client library
+### µWebSockets
+* [on GitHub](https://github.com/uWebSockets/uWebSockets) - Highly scalable WebSocket server & client library
+  - [(More than) one million requests per second in Node.js](https://github.com/uWebSockets/uWebSockets/wiki/(More-than)-one-million-requests-per-second-in-Node.js)
