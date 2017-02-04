@@ -8,6 +8,11 @@
 * [Awesome DB](https://github.com/numetriclabz/awesome-db)
 * [When to Choose SQL and When to Choose NoSQL](https://blog.jooq.org/2016/09/28/when-to-choose-sql-and-when-to-choose-nosql/)
 * [Databases 101: ACID, MVCC vs Locks, Transaction Isolation Levels, and Concurrency](http://ithare.com/databases-101-acid-mvcc-vs-locks-transaction-isolation-levels-and-concurrency/)
+* Saga Pattern - Eventual Consistency
+  - [Applying the Saga Pattern](https://speakerdeck.com/caitiem20/applying-the-saga-pattern)
+  - [Compensating Transaction Pattern](https://msdn.microsoft.com/en-us/library/dn589804.aspx)
+  - [Distributed Transactions: The Icebergs of Microservices](http://www.grahamlea.com/2016/08/distributed-transactions-microservices-icebergs/)
+    + _The solution to distributed transactions in microservices is simply to avoid them like the plague._
 * [11 cutting-edge databases worth exploring now](http://www.infoworld.com/article/2984469/database/11-cutting-edge-databases-worth-exploring-now.html)
   - [FaunaDB](http://faunadb.com/) | [ArangoDB](https://github.com/arangodb/arangodb) | [OrientDB](http://orientdb.com/) | [Crate.io](https://crate.io/) | [CockroachDB](http://www.cockroachlabs.com/) | [RethinkDB](http://rethinkdb.com/)| [InfluxDB](http://www.influxdb.com/) | [Clustrix](http://www.clustrix.com/) | [NuoDB](http://www.nuodb.com/) | [VoltDB](http://voltdb.com/) | [MemSQL](http://www.memsql.com/)
 * [DB-engines](http://db-engines.com/en/)
