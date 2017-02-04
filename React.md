@@ -87,6 +87,7 @@
   - React Component
   - DOM
   - HTML
+* [How to build, test and deploy React Applications in 2017](https://blog.sqreen.io/how-to-build-test-and-deploy-react-applications/)
 
 ***
 
