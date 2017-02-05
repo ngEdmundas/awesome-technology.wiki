@@ -6,6 +6,11 @@
 
 ### [Awesome Amazon Echo](https://github.com/miguelmota/awesome-amazon-echo)
 
+### Robots
+* [NodeBots](http://nodebots.io/)
+* [10 Incredible Robots That Are Inspiring Us to Build the First Artificial Human](http://gizmodo.com/10-incredible-robots-that-are-inspiring-us-to-build-the-1791839368)
+  - PETMAN | Junko Chikira | SCHAFT | Erica | Geminoid DK | ATLAS Unplugged | Nadine | REEM-C | Romeo | OceanOne | Honda ASIMO | DRC-HUBO
+
 ### [Google Wi-Fi](https://blog.google/products/google-wifi/introducing-new-kind-wi-fi-system/)
 
 ### [Arduino](https://www.arduino.cc/)
@@ -57,12 +62,6 @@
 * Raspberry Pi (Model A Plus, Model B Plus, Model B Rev 1, Model B Rev 2, 2 Model B
 * Particle Core (Spark Core), Particle Photon
 * Tessel 2
-
-***
-
-* [NodeBots](http://nodebots.io/)
-* [10 Incredible Robots That Are Inspiring Us to Build the First Artificial Human](http://gizmodo.com/10-incredible-robots-that-are-inspiring-us-to-build-the-1791839368)
-  - PETMAN | Junko Chikira | SCHAFT | Erica | Geminoid DK | ATLAS Unplugged | Nadine | REEM-C | Romeo | OceanOne | Honda ASIMO | DRC-HUBO
 
 ### [myStorm](https://forum.mystorm.uk/)
 
