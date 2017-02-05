@@ -30,6 +30,8 @@
 ***
 
 ### Orchestration
+* [How to scale Docker containers in production](http://stackoverflow.com/questions/18285212/how-to-scale-docker-containers-in-production)
+  - Flynn | Deis | CoreOS | Mesos | Maestro | Docker OpenStack | Shipyard | Packer | Serf | Marathon | Tsuru | Maestro-ng | Decking.io | Kubernetes | Project Atomic | Geard | Docker-cmd | Amazon ECS | Flocker | Panamax.io | Docker Machine | Docker Swarm | Docker Compose | Spotify Helios | Magnum | Rancher | Lattice | Tutum | Helm.sh | Vamp | Supergiant | Deimos | ...
 
 #### Docker Swarm
 * [Docker Swarm]()
