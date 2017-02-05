@@ -1,7 +1,10 @@
 * [Containers](#containers)
   - [Docker](https://github.com/ngEdmundas/awesome-technology/wiki/Docker)
   - [CoreOS](#coreos)
-  - [Kubernetes](#kubernetes)
+  - [Orchestration](#orchestration)
+    + [Docker Swarm](#docker-swarm)
+    + [Kubernetes](#kubernetes)
+    + [Rancher](#rancher)
   - [Red Hat Project Atomic](#red-hat-project-atomic)
   - [Immutable Infrastructure](#immutable-infrastructure)
   - [Early Containers at dotCloud](https://gist.github.com/jpetazzo/f1beba1dfd4c38e8daf2ebf2dcf3cdeb)
@@ -26,7 +29,12 @@
 
 ***
 
-### Kubernetes
+### Orchestration
+
+#### Docker Swarm
+* [Docker Swarm]()
+
+#### Kubernetes
 * [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes)
 * [Kubernetes Dashboard](http://github.com/kubernetes/dashboard)
 * [Take the Kubernetes API for a Spin](http://thenewstack.io/taking-kubernetes-api-spin/)
@@ -48,6 +56,11 @@
   - [Part I: Top-Line Service Metrics](https://blog.buoyant.io/2016/10/04/a-service-mesh-for-kubernetes-part-i-top-line-service-metrics/)
 * [Top 5 Reasons to Love Kubernetes](https://www.linux.com/blog/top-5-reasons-love-kubernetes) | [5 More Reasons to Love Kubernetes](https://www.linux.com/blog/5-more-reasons-love-kubernetes)
 * [Kubernetes: A True Cloud Platform](https://www.linux.com/news/learn/kubernetes/kubernetes-true-cloud-platform)
+
+#### Rancher
+* [Overview of Rancher](http://docs.rancher.com/)
+* [Quick Start Guide](http://docs.rancher.com/rancher/v1.4/en/quick-start-guide/)
+* [Docker orchestration (and why we need it)](https://ideas.ataccama.com/docker-orchestration-and-why-we-need-it-d66bdffad2e)
 
 ***
 
