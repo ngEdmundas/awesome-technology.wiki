@@ -16,6 +16,7 @@
 * [Introduction to Containers](https://medium.com/flow-ci/introduction-to-containers-concept-pros-and-cons-orchestration-docker-and-other-alternatives-9a2f1b61132c)
 * [A List of Linux Container Software](http://jvns.ca/blog/2016/10/02/a-list-of-container-software/)
 * [Secure Your Containers with this One Weird Trick](http://rhelblog.redhat.com/2016/10/17/secure-your-containers-with-this-one-weird-trick/)
+* [Why Databases are not for Containers](https://myopsblog.wordpress.com/2017/02/06/why-databases-is-not-for-containers/)
 
 ***
 
