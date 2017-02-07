@@ -197,6 +197,7 @@
 * [Netflix Falcor.js](https://github.com/Netflix/falcor)
 * Facebook [Flow](https://flowtype.org/)
   - [on GitHub](https://github.com/facebook/flow)
+  - [Flow’s best kept secret](https://medium.com/@forbeslindesay/covariance-and-contravariance-c3b43d805611)
 * [Optimize.js](https://github.com/nolanlawson/optimize-js) - Optimize a JavaScript file for faster initial execution and parsing
 * [I finally made sense of front end build tools. You can, too.](https://medium.freecodecamp.com/making-sense-of-front-end-build-tools-3a1b3a87043b)
 * [You Need a JavaScript Starter Kit](https://medium.com/@housecor/you-need-a-javascript-starter-kit-ff12d90ed8c5)
