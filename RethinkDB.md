@@ -2,6 +2,7 @@
 * [Awesome RethinkDB](https://github.com/d3viant0ne/awesome-rethinkdb)
 * [Horizon](http://horizon.io/) - open source realtime Javascript backend
   - [on Docker](http://horizon.io/docs/docker/)
+  - [Horizon Forum](https://discuss.horizon.io/)
 * [RethinkDB is Shutting Down](https://rethinkdb.com/blog/rethinkdb-shutdown/)
   - [RethinkDB - The Company is Shutting Down](https://www.reddit.com/r/programming/comments/55yhwb/rethinkdb_the_company_is_shutting_down/)
     + [RethinkDB Shutting Down](https://news.ycombinator.com/item?id=12642060)
