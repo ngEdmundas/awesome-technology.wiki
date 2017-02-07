@@ -326,6 +326,22 @@
 
 ***
 
+### Presentation tools
+* [Impress.js](http://impress.github.io/impress.js/) by [@bartaz](http://twitter.com/bartaz)
+  - It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.
+  - [on GitHub](https://github.com/impress/impress.js)
+  - [Impress.js: Beyond the Presentation](https://impressjs.devpost.com/) - a Hackaton
+    + [Winner Gallery](https://impressjs.devpost.com/submissions)
+* [Reveal.js](http://revealjs.com/) - The HTML Presentations Framework
+  - [on GitHub](https://github.com/hakimel/reveal.js/)
+  - [Demo](http://lab.hakim.se/reveal-js/#/)
+* [Spectacle](http://formidable.com/open-source/spectacle/) - ReactJS based Presentation Library
+  - [on GitHub](https://github.com/FormidableLabs/spectacle)
+    - [Spectacle Boilerplate](https://github.com/FormidableLabs/spectacle-boilerplate)
+  - [Getting Started](http://formidable.com/open-source/spectacle/docs/)
+
+***
+
 ### [egghead.io](https://egghead.io/) - Bite-size video tutorials for badass web developers
 * [All courses](https://egghead.io/courses)
 * [Lessons](https://egghead.io/lessons)
