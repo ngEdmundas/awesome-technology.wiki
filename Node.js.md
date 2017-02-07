@@ -28,6 +28,7 @@
   - [on GitHub](https://github.com/feathersjs/feathers)
   - [Blog](https://blog.feathersjs.com/)
 * [9 Fantastic Utilities for the Node.js Developer](https://nodesource.com/blog/nine-fantastic-utilities-for-the-node-js-developer/)
+* [Why Developers and Enterprises Heart Node.js](https://hackernoon.com/why-developers-and-enterprises-heart-node-js-e26afd2f30c8)
 
 ***
 
