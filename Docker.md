@@ -48,6 +48,13 @@ Table of Contents
   - [Putting a UI around Docker with Portainer](https://cntnr.io/putting-a-ui-around-docker-with-portainer-c8ba07874f9d)
 * [Everyday Hacks for Docker](https://codefresh.io/blog/everyday-hacks-docker/)
 * [CPU Management In Docker 1.13](https://blog.docker.com/2017/01/cpu-management-docker-1-13/)
+* Docker for Devs
+  - [Containerizing Your Application](https://dzone.com/articles/docker-for-devs-containerizing-your-application)
+  - [Creating a Developer Image](https://dzone.com/articles/docker-for-devs-creating-a-developer-image)
+  - Hot Module Reloading and Code Updates in Containers
+  - Linking Containers
+  - Composing Multi-container Networks
+  - Sharing Images with Your Team
 
 ***
 
