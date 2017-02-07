@@ -21,10 +21,13 @@
   - [RethinkDB, SageMath, Andreessen-Horowitz, Basecamp and Open Source Software](http://sagemath.blogspot.com/2016/10/rethinkdb-sagemath-andreessen-horowitz.html)
     + [on HackerNews](https://news.ycombinator.com/item?id=12663599)
   - [What does the future hold?](https://www.reddit.com/r/rethinkdb/comments/5oipf7/what_does_the_future_hold/) on Reddit
+* [RethinkDB joins The Linux Foundation](https://rethinkdb.com/blog/rethinkdb-joins-linux-foundation/)
+  - [The liberation of RethinkDB](https://www.joyent.com/blog/the-liberation-of-rethinkdb)
 * [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
   - [Open-RethinkDB short-term goals (October 2016 #1)](https://docs.google.com/document/d/1c27S3Ij2WLB_JiUmpIGkbwJOgVL8T7nW0sPz7OJZjro)
   - [October 25, 2016 (#2) - #open-rethinkdb meeting notes](https://docs.google.com/document/d/1wsrjFks-fwMF05Ii3a9PdwQZJ2dbstPQJmCglIwX-ao)
   - [November 15, 2016 (#3) - #open-rethinkdb meeting notes](https://docs.google.com/document/d/13TsZoWckcvJpprpL1zU54xsf0Zqm8mfmLkCHZcZbTMI)
+  - [January 18, 2017 (#4) - #open-rethinkdb meeting notes](https://docs.google.com/document/d/1cTqKt1_EBanGoVmYyahdLyDD8dhCa0SdD0CbjbP67f8/edit)
 * https://news.ycombinator.com/item?id=11715288
 * [RethinkDB channel on YouTube](https://www.youtube.com/channel/UC1kJkmSWt_snLDfuXgJnLnQ)
   - [William Stein - Using RethinkDB in production at SageMathCloud](https://www.youtube.com/watch?v=WU6eSckPR7E)
@@ -48,3 +51,5 @@
   - [RethinkDB vs PostgreSQL](http://vschart.com/compare/rethinkdb/vs/postgresql)
   - [MySQL vs PostgreSQL vs RethinkDB](http://db-engines.com/en/system/MySQL%3BPostgreSQL%3BRethinkDB)
   - [RethinkDB vs PostgreSQL vs Sequelize](https://www.reddit.com/r/rethinkdb/comments/2trd3x/rethinkdb_vs_postgresql_sequelize/) on Reddit
+* [Jepsen: RethinkDB 2.1.5](https://aphyr.com/posts/329-jepsen-rethinkdb-2-1-5)
+  - In this Jepsen report, we’ll verify RethinkDB’s support for linearizable operations using majority reads and writes, and explore assorted read and write anomalies when consistency levels are relaxed.
