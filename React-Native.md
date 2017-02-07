@@ -16,6 +16,7 @@
 * [Creating Universal Windows Apps With React Native](https://www.smashingmagazine.com/2016/10/creating-universal-windows-apps-with-react-native/)
 * [React Native: Idea to Product in One Week](https://medium.com/adjust-creative/prototyping-with-react-native-an-idea-to-production-in-one-week-3a6b4f474897)
 * [Deploying a React Native App for iOS — pt. 1](https://medium.com/@tomgoldenberg/deploying-a-react-native-app-for-ios-pt-1-a79dfd15acb8)
+* [React Native at Instagram](https://engineering.instagram.com/react-native-at-instagram-dd828a9a90c7)
 * [5 Open Source React Native Projects To Learn From](https://medium.com/the-react-native-log/5-open-source-react-native-projects-to-learn-from-fb7e5cfe29f2)
  - [HackerNews React Native](https://github.com/iSimar/HackerNews-React-Native)
  - [Snowflake](https://github.com/bartonhammond/snowflake)
