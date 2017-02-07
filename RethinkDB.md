@@ -24,6 +24,7 @@
   - [What does the future hold?](https://www.reddit.com/r/rethinkdb/comments/5oipf7/what_does_the_future_hold/) on Reddit
 * [RethinkDB joins The Linux Foundation](https://rethinkdb.com/blog/rethinkdb-joins-linux-foundation/)
   - [The liberation of RethinkDB](https://www.joyent.com/blog/the-liberation-of-rethinkdb)
+  - [RethinkDB finds a new home at the Linux Foundation](http://www.infoworld.com/article/3166091/open-source-tools/rethinkdb-finds-a-new-home-at-the-linux-foundation.html)
 * [#open-rethinkdb](https://docs.google.com/document/d/1Fy-drBGDTyibwEBBAX6G5otqtWiKOD2sBXmL2uVTFtE)
   - [Open-RethinkDB short-term goals (October 2016 #1)](https://docs.google.com/document/d/1c27S3Ij2WLB_JiUmpIGkbwJOgVL8T7nW0sPz7OJZjro)
   - [October 25, 2016 (#2) - #open-rethinkdb meeting notes](https://docs.google.com/document/d/1wsrjFks-fwMF05Ii3a9PdwQZJ2dbstPQJmCglIwX-ao)
