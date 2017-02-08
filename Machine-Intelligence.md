@@ -37,6 +37,19 @@
   - Part 2: [Our Immortality or Extinction](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html)
 * [Researchers "Translate" Bat Talk. Turns Out, They Argue—A Lot](http://www.smithsonianmag.com/smart-news/researchers-translate-bat-talk-and-they-argue-lot-180961564/)
 * [How Blockchains Could Transform Artificial Intelligence](http://dataconomy.com/2016/12/blockchains-for-artificial-intelligence/)
+* [6 areas of AI and Machine Learning to watch closely](http://www.kdnuggets.com/2017/01/6-areas-ai-machine-learning.html)
+  1. Reinforcement learning (RL)
+    + Google DeepMind, Prowler.io, Osaro, MicroPSI, Maluuba/Microsoft, NVIDIA, Mobileye
+  2. Generative models
+    + Twitter Cortex, Adobe, Apple, Prisma, Jukedeck*, Creative.ai, Gluru*, Mapillary*, Unbabel
+  3. Networks with memory
+    + Google DeepMind, NNaisense (?), SwiftKey/Microsoft Research, Facebook AI Research
+  4. Learning from less data and building smaller models
+    + Geometric Intelligence/Uber, DeepScale.ai, Microsoft Research, Curious AI Company, Google, Bloomsbury AI
+  5. Hardware for training and inference
+    + Graphcore, Cerebras, Isocline Engineering, Google (TPU), NVIDIA (DGX-1), Nervana Systems (Intel), Movidius (Intel), Scorte
+  6. Simulation environments
+    + Improbable, Unity 3D, Microsoft (Minecraft), Google DeepMind/Blizzard, OpenAI, Comma.ai, Unreal Engine, Amazon Lumberyard
 
 ***
 
