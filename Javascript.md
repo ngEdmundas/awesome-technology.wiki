@@ -213,6 +213,7 @@
 * [8 Best JavaScript Animation Engine](http://gojquery.com/8-best-javascript-animation-engine/)
 * [TypeORM](https://typeorm.github.io/) - Data-Mapper ORM for TypeScript, ES7, ES6, ES5. Supports MySQL, PostgreSQL, MariaDB, SQLite, MS SQL Server, Oracle databases.
   - [on GitHub](https://github.com/typeorm/typeorm)
+* [15 Interesting JavaScript and CSS Libraries for February 2017](http://tutorialzine.com/2017/02/15-interesting-javascript-and-css-libraries-for-february-2017/)
 
 ***
 
