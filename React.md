@@ -88,6 +88,7 @@
   - DOM
   - HTML
 * [How to build, test and deploy React Applications in 2017](https://blog.sqreen.io/how-to-build-test-and-deploy-react-applications/)
+* [React.js: 14 Tools & Resources for Web Developers](http://www.hongkiat.com/blog/react-js-web-developers-toolkit/)
 
 ***
 
