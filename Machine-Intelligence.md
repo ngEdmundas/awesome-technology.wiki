@@ -160,6 +160,7 @@
       3. [Part Three: All the Models](http://camron.xyz/index.php/2016/10/03/nutshell-all-the-models/)
   + [Getting to know TensorFlow](https://hackernoon.com/machine-learning-with-tensorflow-8873fdee2b68)
   + [TensorFlow: A system for large-scale machine learning](https://blog.acolyer.org/2016/12/16/tensorflow-a-system-for-large-scale-machine-learning/)
+  * [Announcing TensorFlow Fold: Deep Learning With Dynamic Computation Graphs](https://research.googleblog.com/2017/02/announcing-tensorflow-fold-deep.html)
 * [Google Translate](https://translate.google.com/)
   - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
 * [Facebook Torch](http://torch.ch) [@TorchML](https://twitter.com/TorchML)
