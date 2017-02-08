@@ -230,6 +230,7 @@
 * [CSS Grid. One layout method not the only layout method](https://rachelandrew.co.uk/archives/2017/01/18/css-grid-one-layout-method-not-the-only-layout-method)
 * [Grid by Example](http://gridbyexample.com/)
 * [Can I Use CSS Grid?](http://caniuse.com/#feat=css-grid)
+* [A Simple Use of CSS Grid](https://theboldreport.net/2017/01/a-simple-use-of-css-grid/)
 
 ***
 
