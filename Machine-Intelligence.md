@@ -285,6 +285,7 @@
   - [DataTau](http://www.datatau.com/) by Rohit Sivaprasad [@ro_hit_](https://twitter.com/ro_hit_)
   - [Hacker News](https://news.ycombinator.com/)
   - Blogs: [Fast ML](http://fastml.com/contents/) | [Airbnb Engineering](http://nerds.airbnb.com/) | [DataCamp](https://www.datacamp.com/community/open-courses) | [Google Research](https://research.googleblog.com/) | [Yhat Blog](http://blog.yhat.com/)
+* [Concise Visual Summary of Deep Learning Architectures](http://www.datasciencecentral.com/profiles/blogs/concise-visual-summary-of-deep-learning-architectures)
 * Machine Learning for Dummies
   - [On GitHub](https://github.com/cookiengineer/machine-learning-for-dummies)
   - [Part 1](https://chatbotslife.com/machine-learning-for-dummies-part-1-dbaca076ec07)
