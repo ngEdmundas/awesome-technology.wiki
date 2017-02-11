@@ -1,6 +1,8 @@
 #### Table of Contents
 * [Javascript](#javascript)
+* [Functional Javascript](#functional-javascript)
 * [ES6, ES2016, TypeScript](#es6-es2016-typescript)
+* [JSON](#json)
 * [WebAssembly](#webassembly)
 * [Node.js](#nodejs)
 * [Package Managers](#package-managers)
@@ -21,7 +23,7 @@
 ***
 
 ### Javascript
-* [Awesome Javascript](https://github.com/sorrycc/awesome-javascript) | [Awesome Javascript](https://github.com/wwsun/awesome-javascript) | [Awesome FP JS](https://github.com/stoeffel/awesome-fp-js) | [Awesome JSON](https://github.com/burningtree/awesome-json)
+* [Awesome Javascript](https://github.com/sorrycc/awesome-javascript) | [Awesome Javascript](https://github.com/wwsun/awesome-javascript) | [Awesome FP JS](https://github.com/stoeffel/awesome-fp-js)
 * [Awesome Frontend](https://github.com/JingwenTian/awesome-frontend)
 * [Awesome Progressive Web Apps](https://github.com/TalAter/awesome-progressive-web-apps)
 * [Awesome Chrome Dev Tools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
@@ -44,8 +46,6 @@
   - [How JavaScript Fatigue simplifies coding and increases revenue](https://hackernoon.com/how-javascript-fatigue-simplifies-coding-and-increases-revenue-46925c7efd47)
 * [What programming language should you learn first? ʇdıɹɔsɐʌɐɾ :ɹǝʍsuɐ](https://medium.freecodecamp.com/what-programming-language-should-i-learn-first-ʇdıɹɔsɐʌɐɾ-ɹǝʍsuɐ-19a33b0a467d)
 * [Who said javascript was easy ?](https://hackernoon.com/who-said-javascript-easy-f4a1d5b399b8)
-* [Making Your JavaScript More Functional](https://adam.merrifield.ca/2016/11/01/making-your-javascript-more-functional/)
-* [Exploring functional JavaScript](https://gziolo.pl/2016/12/21/exploring-functional-javascript/)
 * [The top rising JavaScript trends to watch in 2017](https://medium.com/@ryanchartrand/the-top-rising-javascript-trends-to-watch-in-2017-86d8e87db3b3)
 * [Different ways to debug JavaScript code](https://medium.com/@sandeep.scet/different-ways-to-debug-javascript-code-579e7f58cf10)
   - alert(), Breakpoints, debugger;, Object.observe(), debug(), monitor(), monitorEvents()
@@ -61,7 +61,6 @@
 * [Streams API](https://www.w3.org/TR/2013/WD-streams-api-20130214/)
 * Fetch API
   - [How to Use the JavaScript Fetch API to Get Data](https://scotch.io/tutorials/how-to-use-the-javascript-fetch-api-to-get-data)
-* [An Introduction Into Lenses In JavaScript](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5) - Functional Getter/Setter
 * [https://javascriptair.com/](https://javascriptair.com/) - The live broadcast podcast all about JavaScript (**ended**)
   - 49 episodes
 * Javascript training
@@ -70,12 +69,6 @@
 * Free Javascript books
   - [YDKJS - You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS)
 * [Airbnb styleguide](https://github.com/airbnb/javascript)
-* [JSON](http://www.json.org/)
-  - [An Introduction to JSON](https://www.digitalocean.com/community/tutorials/an-introduction-to-json)
-  - [JSONLint](http://jsonlint.com/)
-  - [Mr. Data Converter](https://shancarter.github.io/mr-data-converter/): CSV to HTML, JSON, XML
-  - [XML to JSON](http://www.utilities-online.info/xmltojson/) or JSON to XML
-  - [Beating JSON performance with Protobuf](https://auth0.com/blog/beating-json-performance-with-protobuf/)
 * [Javascript Speech Recognition](https://davidwalsh.name/speech-recognition)
 * [Everything is fine with JavaScript](http://www.macwright.org/2016/10/04/everything-is-fine-with-javascript.html)
 * [Front-end is 🤘 and JavaScript is 👑](https://medium.com/front-end-hacking/front-end-is-and-javascript-is-d4bc3a8edbb7)
@@ -101,6 +94,14 @@
 
 ***
 
+### Functional Javascript
+* [Making Your JavaScript More Functional](https://adam.merrifield.ca/2016/11/01/making-your-javascript-more-functional/)
+* [Exploring functional JavaScript](https://gziolo.pl/2016/12/21/exploring-functional-javascript/)
+* [Functional-like data manipulation in JavaScript](http://www.applandeo.com/en/functional-like-data-manipulation-javascript/)
+* [An Introduction Into Lenses In JavaScript](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5) - Functional Getter/Setter
+
+***
+
 ### ES6, ES2016, TypeScript
 * [Awesome Typescript](https://github.com/dzharii/awesome-typescript)
 * [ES6 for Everyone!](https://es6.io/)
@@ -123,6 +124,16 @@
 
 ***
 
+### [JSON](http://www.json.org/)
+* [Awesome JSON](https://github.com/burningtree/awesome-json)
+* [An Introduction to JSON](https://www.digitalocean.com/community/tutorials/an-introduction-to-json)
+* [JSONLint](http://jsonlint.com/)
+* [Mr. Data Converter](https://shancarter.github.io/mr-data-converter/): CSV to HTML, JSON, XML
+* [XML to JSON](http://www.utilities-online.info/xmltojson/) or JSON to XML
+* [Beating JSON performance with Protobuf](https://auth0.com/blog/beating-json-performance-with-protobuf/)
+
+***
+
 ### [WebAssembly](http://webassembly.org/)
 * [on GitHub](https://github.com/webassembly/)
 * [WebAssembly Community Group](https://www.w3.org/community/webassembly/)
@@ -133,7 +144,7 @@
 
 ***
 
-### [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
+### [*Node.js*](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
 
 ***
 
