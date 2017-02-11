@@ -92,6 +92,10 @@
   - [on GitHub](https://github.com/jankotek/MapDB)
   - Provides Java Maps, Sets, Lists, Queues and other collections backed by off-heap or on-disk storage
   - Hybrid between java collection framework and embedded database engine
+* [Flyway](https://flywaydb.org/) by boxfuse [@flywaydb](https://twitter.com/flywaydb)
+  - Evolve your Database Schema easily and reliably across all your instances
+  * [on GitHub](https://github.com/flyway/flyway)
+  * [Flyway 4.1.0 Released](https://flywaydb.org/blog/flyway-4.1.0)
 
 ### NoSQL Databases
 * [List of NoSQL Databases](http://nosql-database.org/)
