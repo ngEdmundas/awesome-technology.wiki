@@ -251,6 +251,10 @@
   - [GE Wants To Be The Next Artificial Intelligence Powerhouse](https://www.fastcompany.com/3065692/mind-and-machine/ge-wants-to-be-the-next-artificial-intelligence-powerhouse)
   - [Predix](https://www.ge.com/digital/predix)
   - [Wise.io](http://www.wise.io/)
+* Ford
+  - [Argo AI](https://www.argo.ai/)
+  - [Ford knows where to invest to win the self-driving car race—and it’s not in cars](https://qz.com/908151/ford-knows-where-to-invest-to-win-the-self-driving-car-race-and-its-not-in-cars/)
+  - [Ford Invests in Argo AI, a New Artificial Intelligence Company, in Drive for Autonomous Vehicle Leadership](http://www.businesswire.com/news/home/20170210005537/en/Ford-Invests-Argo-AI-Artificial-Intelligence-Company)
 * [Rocket AI](http://rocketai.org/) - Temporally Recurrent Optimal Learning™
   - [Rocket AI: 2016’s Most Notorious AI Launch and the Problem with AI Hype](https://medium.com/the-mission/rocket-ai-2016s-most-notorious-ai-launch-and-the-problem-with-ai-hype-d7908013f8c9)
 * [Scientificly](http://scientific.ly/) - A cutting edge platform that uses image recognition + machine learning to connect the relationships between customers and products.
