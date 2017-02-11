@@ -118,6 +118,7 @@
   - [Meet the New AI Challenging Human Poker Pros](http://spectrum.ieee.org/automaton/robotics/artificial-intelligence/meet-the-new-ai-challenging-human-poker-pros?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrumFullText+(IEEE+Spectrum+Full+Text))
 * [Twelve types of Artificial Intelligence (AI) problems](http://www.datasciencecentral.com/profiles/blogs/twelve-types-of-artificial-intelligence-ai-problems)
 * [Top 10 Hot Artificial Intelligence (AI) Technologies](http://www.forbes.com/sites/gilpress/2017/01/23/top-10-hot-artificial-intelligence-ai-technologies/)
+* [Top Artificial Intelligence Companies in Healthcare to Keep an Eye On](http://medicalfuturist.com/top-artificial-intelligence-companies-in-healthcare/)
 
 ***
 
