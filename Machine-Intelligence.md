@@ -119,6 +119,7 @@
 * [Twelve types of Artificial Intelligence (AI) problems](http://www.datasciencecentral.com/profiles/blogs/twelve-types-of-artificial-intelligence-ai-problems)
 * [Top 10 Hot Artificial Intelligence (AI) Technologies](http://www.forbes.com/sites/gilpress/2017/01/23/top-10-hot-artificial-intelligence-ai-technologies/)
 * [Top Artificial Intelligence Companies in Healthcare to Keep an Eye On](http://medicalfuturist.com/top-artificial-intelligence-companies-in-healthcare/)
+* [What's Still Missing From The AI Revolution](https://www.fastcodesign.com/3068005/whats-still-missing-from-the-ai-revolution)
 
 ***
 
