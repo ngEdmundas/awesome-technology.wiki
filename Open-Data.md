@@ -13,5 +13,6 @@
 * [Open Multilingual Wordnet](http://compling.hss.ntu.edu.sg/omw/)
 * [25+ websites to find datasets for data science projects](https://www.analyticsvidhya.com/blog/2016/11/25-websites-to-find-datasets-for-data-science-projects/)
 * [From Multilingual Dictionary to Lithuanian WordNet](http://korpus.juls.savba.sk/attachments/publications/lithuanian_wordnet_2013.pdf)
+* [Fueling the Gold Rush: The Greatest Public Datasets for AI](https://medium.com/startup-grind/fueling-the-ai-gold-rush-7ae438505bc2)
 
  ### [Smart Cities](https://github.com/ngEdmundas/awesome-technology/wiki/Smart-Cities) wiki page
