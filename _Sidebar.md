@@ -22,6 +22,7 @@
 * [Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
   - [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
 * [Eve](https://github.com/ngEdmundas/awesome-technology/wiki/Eve)
-* [Web Dev](https://github.com/ngEdmundas/awesome-technology/wiki/Web-Development) | [UX](https://github.com/ngEdmundas/awesome-technology/wiki/UX) | [Design](https://github.com/ngEdmundas/awesome-technology/wiki/Design)
+* [Web Dev](https://github.com/ngEdmundas/awesome-technology/wiki/Web-Development) | [Real-time](https://github.com/ngEdmundas/awesome-technology/wiki/Real-time)
+* [Design](https://github.com/ngEdmundas/awesome-technology/wiki/Design) | [UX](https://github.com/ngEdmundas/awesome-technology/wiki/UX)
 * [XML](https://github.com/ngEdmundas/awesome-technology/wiki/XML)
 * [Hardware](https://github.com/ngEdmundas/awesome-technology/wiki/Hardware)
