@@ -9,6 +9,7 @@
   - https://app.pluralsight.com/library/courses/java-8-whats-new 
   - https://app.pluralsight.com/library/courses/java-8-lambda-expressions-collections-streams 
   - https://app.pluralsight.com/library/courses/java-8-data-processing-streams-collectors-optionals 
+  - [Dipping Into Java 8 Streams](https://dzone.com/articles/dipping-into-java-8-streams)
 * Java 9
   - [Proposed schedule change for JDK 9](http://mail.openjdk.java.net/pipermail/jdk9-dev/2016-September/004887.html)
   - [The Ultimate Guide to Java 9](https://www.sitepoint.com/ultimate-guide-to-java-9/)
