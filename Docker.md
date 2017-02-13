@@ -55,6 +55,7 @@ Table of Contents
   - Linking Containers
   - Composing Multi-container Networks
   - Sharing Images with Your Team
+* [Is that a Docker Engine in your pocket??](http://blog.alexellis.io/docker-engine-in-your-pocket/)
 
 ***
 
