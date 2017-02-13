@@ -56,6 +56,7 @@ Reactive Programming
 * [Why Elm is Going to Change the World](https://hackernoon.com/why-elm-is-going-to-change-the-world-f5a6c693b2ca)
 * [Why I think Elm is the Future of Front End Development](https://medium.com/@rgoomar/why-i-think-elm-is-the-future-of-front-end-development-21e9b091fa05)
 * [Elm and Phoenix/Elixir in Production for France TV](http://vincent.jousse.org/en/tech/elm-phoenix-elixir-production/)
+* [Make Your Web Front-end Reliable with Elm](https://www.toptal.com/front-end/make-web-front-end-reliable-with-elm)
 
 ***
 
