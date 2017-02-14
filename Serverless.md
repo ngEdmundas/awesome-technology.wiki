@@ -21,6 +21,10 @@
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [Why Enterprises Should Care About Serverless Computing](http://www.forbes.com/sites/janakirammsv/2016/10/12/why-enterprises-should-care-about-serverless-computing/)
 * [TNS Guide to Serverless Technologies: The Best of FaaS and BaaS](http://thenewstack.io/guide-serverless-technologies-functions-backends-service/)
+* Thinking Serverless!
+  - [Part 1](https://read.acloud.guru/thinking-serverless-how-new-approaches-address-modern-data-processing-needs-part-1-af6a158a3af1) ([Repost](http://highscalability.com/blog/2017/1/30/part-1-of-thinking-serverlesshow-new-approaches-address-mode.html)) - How New Approaches Address Modern Data Processing Needs
+  - [Part 2](https://read.acloud.guru/thinking-serverless-platform-level-issues-part-2-60762ab3d73e) ([Repost](http://highscalability.com/blog/2017/2/6/part-2-of-thinking-serverless-platform-level-issues.html)) - A Deep Dive Into the Layers of the Platform
+  - [Part 3](https://read.acloud.guru/thinking-serverless-data-and-workflow-issues-part-3-32557d37c743) - Thinking Serverless! Dealing with Data and Workflow Issues
 
 ***
 
@@ -43,7 +47,8 @@
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
 * [Azure Functions](https://azure.microsoft.com/en-us/services/functions/)
-* [Iron Worker](https://www.iron.io/platform/ironworker/)
+* [iron.io](https://www.iron.io/)
+  - [Iron Worker](https://www.iron.io/platform/ironworker/)
 * Joyent [Manta Functions](https://www.joyent.com/manta)
 * [PubNub BLOCKS](https://www.pubnub.com/)
 * [Serverless Docker](https://github.com/bfirsh/serverless-docker)
