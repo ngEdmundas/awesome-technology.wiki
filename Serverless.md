@@ -24,7 +24,7 @@
 * Thinking Serverless!
   - [Part 1](https://read.acloud.guru/thinking-serverless-how-new-approaches-address-modern-data-processing-needs-part-1-af6a158a3af1) ([Repost](http://highscalability.com/blog/2017/1/30/part-1-of-thinking-serverlesshow-new-approaches-address-mode.html)) - How New Approaches Address Modern Data Processing Needs
   - [Part 2](https://read.acloud.guru/thinking-serverless-platform-level-issues-part-2-60762ab3d73e) ([Repost](http://highscalability.com/blog/2017/2/6/part-2-of-thinking-serverless-platform-level-issues.html)) - A Deep Dive Into the Layers of the Platform
-  - [Part 3](https://read.acloud.guru/thinking-serverless-data-and-workflow-issues-part-3-32557d37c743) - Thinking Serverless! Dealing with Data and Workflow Issues
+  - [Part 3](https://read.acloud.guru/thinking-serverless-data-and-workflow-issues-part-3-32557d37c743) ([Repost](http://highscalability.com/blog/2017/2/13/part-3-of-thinking-serverless-dealing-with-data-and-workflow.html)) - Thinking Serverless! Dealing with Data and Workflow Issues
 
 ***
 
