@@ -50,7 +50,8 @@
   - [Postage](https://github.com/workflowproducts/postage) - a fast replacement for PGAdmin
   - [Postico](https://eggerapps.at/postico/) - A Modern PostgreSQL Client for the Mac
   - [pgModeler](https://github.com/pgmodeler/pgmodeler) - open source data modeling tool designed for PostgreSQL
-  - [repmgr](http://repmgr.org/) - Replication Manager for PostgreSQL clusters- 
+  - [repmgr](http://repmgr.org/) - Replication Manager for PostgreSQL clusters
+  - [Is PostgreSQL good enough?](http://renesd.blogspot.lt/2017/02/is-postgresql-good-enough.html)
 * MySQL, MariaDB, Percona
   - [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql)
   - [MariaDB](https://mariadb.org/)
