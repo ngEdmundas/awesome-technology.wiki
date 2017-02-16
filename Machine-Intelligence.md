@@ -263,6 +263,7 @@
 * [Unanimous A.I.](http://unanimous.ai/) - Harnessing the Power of Swarm Intelligence
   - [UNU](http://unu.ai/) - Think Together
 * [Deep Learning and Machine Learning Killer Tools, Libraries, and Apps](https://dzone.com/articles/deep-learning-and-machine-learning-killer-tools-li)
+* [The German Artificial Intelligence Landscape](https://www.linkedin.com/pulse/german-artificial-intelligence-landscape-fabian-j-g-westerheide)
 
 ***
 
