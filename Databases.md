@@ -20,6 +20,7 @@
 * [**RethinkDB links**](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB)
 * [**GUN links**](https://github.com/ngEdmundas/awesome-technology/wiki/GUN)
 * [CockroachDB](https://www.cockroachlabs.com/)
+  - [CockroachDB beta-20160829](https://jepsen.io/analyses/cockroachdb-beta-20160829)
 * [PipelineDB](https://www.pipelinedb.com/)
 * [OrientDB](http://orientdb.com/)
   - [LiveQuery](http://orientdb.com/livequery/)
