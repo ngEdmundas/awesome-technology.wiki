@@ -50,6 +50,9 @@
     + Graphcore, Cerebras, Isocline Engineering, Google (TPU), NVIDIA (DGX-1), Nervana Systems (Intel), Movidius (Intel), Scorte
   6. Simulation environments
     + Improbable, Unity 3D, Microsoft (Minecraft), Google DeepMind/Blizzard, OpenAI, Comma.ai, Unreal Engine, Amazon Lumberyard
+* [SCOUT](https://www.scout.ai/) [@join_scout](http://www.twitter.com/join_scout)
+  - Scout combines science fiction and journalism to bring you weekly online dispatches on the future of technology
+  - [The Rise of the Weaponized AI Propaganda Machine](https://www.scout.ai/story/the-rise-of-the-weaponized-ai-propaganda-machine) ([on Medium](https://medium.com/join-scout/the-rise-of-the-weaponized-ai-propaganda-machine-86dac61668b))
 
 ***
 
