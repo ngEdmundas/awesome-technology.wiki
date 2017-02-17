@@ -30,6 +30,7 @@
 * [9 Fantastic Utilities for the Node.js Developer](https://nodesource.com/blog/nine-fantastic-utilities-for-the-node-js-developer/)
 * [Why Developers and Enterprises Heart Node.js](https://hackernoon.com/why-developers-and-enterprises-heart-node-js-e26afd2f30c8)
 * [Node.js + Containers = Magic](https://medium.com/the-node-js-collection/node-js-containers-magic-1321750b7184)
+  - [YouTube video](https://www.youtube.com/watch?list=PLfMzBWSH11xYieEIRBxmG4NGJKsv8MLMb&v=jAeNHs4d738)
 
 ***
 
