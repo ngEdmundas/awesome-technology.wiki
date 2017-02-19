@@ -4,6 +4,8 @@
   - https://github.com/Blockchain-DC/awesome-blockchain
   - https://github.com/cyberFund/awesome-blockchain
   - https://github.com/McFrankline/Blockchain-stuff
+* Blockchain
+  - [9 Things I Learned Working In Blockchain for 24 months](https://medium.com/@leecocking/9-things-i-learned-working-in-blockchain-for-24-months-cb64b8605780)
 * Bitcoin
   - [Awesome Bitcoin]()
   - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
