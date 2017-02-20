@@ -231,6 +231,7 @@
 * [Grid by Example](http://gridbyexample.com/)
 * [Can I Use CSS Grid?](http://caniuse.com/#feat=css-grid)
 * [A Simple Use of CSS Grid](https://theboldreport.net/2017/01/a-simple-use-of-css-grid/)
+* [CSS Grid: One Layout, Multiple Ways](https://css-tricks.com/css-grid-one-layout-multiple-ways/)
 
 ***
 
