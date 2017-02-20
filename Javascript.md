@@ -295,6 +295,9 @@
 * [Vue-Socket.io](https://github.com/MetinSeylan/Vue-Socket.io)
 * [Our Big Frontend Plan Revealed](https://about.gitlab.com/2017/02/06/vue-big-plan/)
   - Our long term plan to make GitLab as fast and performant as possible with Vue and webpack.
+* [React’s JSX vs Vue’s templates: a showdown on the front end](https://medium.freecodecamp.com/reacts-jsx-vs-vue-s-templates-a-showdown-on-the-front-end-b00a70470409)
+* [VueReactor](https://vuereactor.com/) by [@juanvega878]https://twitter.com/juanvega878)
+  - [Setting Up Your Environment](https://vuereactor.com/fundamentals/setting-up-your-environment) - Vue.js Fundamentals
 
 ***
 
