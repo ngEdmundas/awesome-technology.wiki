@@ -91,6 +91,7 @@
   - [on GitHub](https://github.com/zeit/hyper)
   - [Awesome Hyper](https://github.com/bnb/awesome-hyper)
 * [HTTP/2 Server Push and Service Workers: The Perfect Partnership](https://24ways.org/2016/http2-server-push-and-service-workers/)
+* [How JavaScript’s Reduce method works, when to use it, and some of the cool things it can do](https://medium.freecodecamp.com/reduce-f47a7da511a9)
 
 ***
 
