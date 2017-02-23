@@ -66,6 +66,8 @@
 * https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux
 * [Use GraphQL to load from any database in your Meteor app](https://blog.meteor.com/use-graphql-to-load-from-any-database-in-your-meteor-app-ab458925da78)
 * [From REST to GraphQL a real world experiment](https://blog.dev-area.net/2017/01/17/from-rest-to-graphql/)
+* [GraphQL Voyager](https://apis.guru/graphql-voyager/)
+  - [on GitHub](https://github.com/APIs-guru/graphql-voyager)
 
 ***
 
