@@ -102,6 +102,13 @@
  - [Apollo Client](http://dev.apollodata.com/)
  - [Optics](https://apollodata.com/optics) - Analytics for GraphQL
  - [graphql-tools](http://dev.apollodata.com/tools/graphql-tools/index.html)
+ - [graphql-subscriptions](https://github.com/apollographql/graphql-subscriptions)
+   + [subscriptions-transport-ws](https://github.com/apollographql/subscriptions-transport-ws)
+   + [New release of GraphQL Subscriptions for Javascript](https://dev-blog.apollodata.com/new-release-of-graphql-subscriptions-for-javascript-f11be19e6569)
+   + [A proposal for GraphQL subscriptions](https://dev-blog.apollodata.com/a-proposal-for-graphql-subscriptions-1d89b1934c18)
+   + [GraphQL subscriptions with Redis Pub Sub](https://dev-blog.apollodata.com/graphql-subscriptions-with-redis-pub-sub-f636fc84a0c4)
+   + [How We Built GraphQL Subscriptions with Apollo](https://dev-blog.apollodata.com/how-we-used-apollo-to-build-graphql-subscriptions-ed5caa14d51b)
+   + [How to Build Realtime Apps with GraphQL Subscriptions](https://scaphold.io/blog/2016/11/09/build-realtime-apps-with-subs.html)
  - Sample apps
     + https://github.com/nnance/f8app-apollo 
     + https://github.com/apollostack/GitHunt 
