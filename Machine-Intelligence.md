@@ -10,7 +10,7 @@
 
 ### Machine Intelligence
 * [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
-* [Machine learning versus AI: what's the difference?](http://www.wired.co.uk/article/machine-learning-ai-explained)
+* [Machine learning versus AI: what's the difference?](http://www.wired.co.uk/article/machine-learning-ai-explained)te
 * [What Artificial Intelligence Can and Can’t Do Right Now](https://hbr.org/2016/11/what-artificial-intelligence-can-and-cant-do-right-now) by Andrew Ng
 * [Why Deep Learning is Radically Different from Machine Learning](https://medium.com/intuitionmachine/why-deep-learning-is-radically-different-from-machine-learning-945a4a65da4d)
 * [The Non-Technical Guide to Machine Learning & Artificial Intelligence](https://medium.com/machine-learnings/a-humans-guide-to-machine-learning-e179f43b67a0)
@@ -174,7 +174,12 @@
       3. [Part Three: All the Models](http://camron.xyz/index.php/2016/10/03/nutshell-all-the-models/)
   + [Getting to know TensorFlow](https://hackernoon.com/machine-learning-with-tensorflow-8873fdee2b68)
   + [TensorFlow: A system for large-scale machine learning](https://blog.acolyer.org/2016/12/16/tensorflow-a-system-for-large-scale-machine-learning/)
-  * [Announcing TensorFlow Fold: Deep Learning With Dynamic Computation Graphs](https://research.googleblog.com/2017/02/announcing-tensorflow-fold-deep.html)
+  + [Announcing TensorFlow Fold: Deep Learning With Dynamic Computation Graphs](https://research.googleblog.com/2017/02/announcing-tensorflow-fold-deep.html)
+  + The Gentlest Introduction to Tensorflow
+    - [Part 1](http://www.kdnuggets.com/2016/08/gentlest-introduction-tensorflow-part-1.html)
+    - [Part 2](http://www.kdnuggets.com/2016/08/gentlest-introduction-tensorflow-part-2.html)
+    - [Part 3](http://www.kdnuggets.com/2017/02/gentlest-introduction-tensorflow-part-3.html)
+  + [The Good, Bad & Ugly of TensorFlow](http://www.kdnuggets.com/2016/05/good-bad-ugly-tensorflow.html)
 * [Google Translate](https://translate.google.com/)
   - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
 * [Facebook Torch](http://torch.ch) [@TorchML](https://twitter.com/TorchML)
