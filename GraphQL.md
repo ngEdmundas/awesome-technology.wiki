@@ -3,6 +3,7 @@
 * [PostGraphQL](#postgraphql)
 * [Relay](#relay)
 * [Apollo](#apollo)
+* [Cosmic JS](#cosmic-js)
 
 ***
 
@@ -111,3 +112,8 @@
  - [Learn Apollo: Build GraphQL Apps with React, React Native or Exponent](https://dev-blog.apollodata.com/learn-apollo-build-graphql-apps-with-react-react-native-or-exponent-4787269a4747)
 
 ***
+
+### [Cosmic JS](https://cosmicjs.com/) - API-first CMS for building content-powered apps in any programming language
+* [Cosmic JS GraphQL API](https://cosmicjs.com/docs/graphql)
+* [Introducing the GraphQL API](https://cosmicjs.com/blog/introducing-the-graphql-api)
+* [Build a GraphQL API-Powered Portfolio Website](https://hackernoon.com/build-a-graphql-api-powered-portfolio-website-e36eb51cf622)
