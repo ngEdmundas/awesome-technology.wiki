@@ -1,6 +1,7 @@
 #### Table of Contents
 * [Machine Intelligence](#machine-intelligence)
 * [AI](#ai)
+* [AGI](#agi)
 * [Neural Networks](#neural-networks)
 * [Software](#software)
 * [Deep Learning](#deep-learning)
@@ -124,6 +125,13 @@
 * [Top Artificial Intelligence Companies in Healthcare to Keep an Eye On](http://medicalfuturist.com/top-artificial-intelligence-companies-in-healthcare/)
 * [What's Still Missing From The AI Revolution](https://www.fastcodesign.com/3068005/whats-still-missing-from-the-ai-revolution)
 * [The State Of AI](https://medium.com/on-coding/the-state-of-ai-9aae385c2038) - A list of the human tasks artificial intelligence has mastered.
+
+***
+
+### AGI
+* [Kimera](http://kimera.ai/)
+  - [@kimerasystems](https://twitter.com/kimerasystems)
+  - [Nigel](http://kimera.ai/nigel/)
 
 ***
 
