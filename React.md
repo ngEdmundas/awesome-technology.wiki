@@ -89,6 +89,17 @@
   - HTML
 * [How to build, test and deploy React Applications in 2017](https://blog.sqreen.io/how-to-build-test-and-deploy-react-applications/)
 * [React.js: 14 Tools & Resources for Web Developers](http://www.hongkiat.com/blog/react-js-web-developers-toolkit/)
+* [10 React mini-patterns](https://hackernoon.com/10-react-mini-patterns-c1da92f068c5)
+  - #1 Sending data down and up
+  - #2 Fixing HTML’s inputs
+  - #3 Binding labels to inputs with unique IDs
+  - #4 Controlling CSS with props
+  - #5 The switching component
+  - #6 Reaching into a component
+  - #7 Almost-components
+  - #8 Components for formatting text
+  - #9 The store is the component’s servant
+  - #10 Importing components without relative paths
 
 ***
 
