@@ -14,5 +14,11 @@
   - [JASONETTE-Android](https://github.com/Jasonette/JASONETTE-Android)
 
 ### Service Workers
-* [Progressive Web App Libraries in Production](https://medium.com/dev-channel/progressive-web-app-libraries-in-production-b52cad34d37)
+* [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/service-workers)
+* [Service Worker Libraries](https://developers.google.com/web/tools/service-worker-libraries/)
+  - [Service Worker Precache](https://github.com/GoogleChrome/sw-precache)
+  - [Service Worker Toolbox](https://github.com/GoogleChrome/sw-toolbox)
+  - [Offline Google Analytics](https://github.com/GoogleChrome/sw-helpers/tree/master/packages/sw-offline-google-analytics)
+* [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps/)
+  - [Progressive Web App Libraries in Production](https://medium.com/dev-channel/progressive-web-app-libraries-in-production-b52cad34d37)
   
