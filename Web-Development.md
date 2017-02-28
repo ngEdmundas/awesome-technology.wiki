@@ -1,3 +1,4 @@
+
 ## Web Development
 
 * [Awesome Full Stack](https://github.com/kevindeasis/awesome-fullstack)
@@ -11,4 +12,7 @@
   - [How to build cross-platform mobile apps using nothing more than a JSON markup](https://medium.freecodecamp.com/how-to-build-cross-platform-mobile-apps-using-nothing-more-than-a-json-markup-f493abec1873)
   - [JASONETTE-iOS](https://github.com/Jasonette/JASONETTE-iOS)
   - [JASONETTE-Android](https://github.com/Jasonette/JASONETTE-Android)
+
+### Service Workers
+* [Progressive Web App Libraries in Production](https://medium.com/dev-channel/progressive-web-app-libraries-in-production-b52cad34d37)
   
