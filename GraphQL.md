@@ -17,7 +17,7 @@
 * [Learn GraphQL](https://learngraphql.com/)
 * [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
 * [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
-* [GraphQL & React tutorial
+* GraphQL & React tutorial
   - (part 1/6)](https://blog.hichroma.com/graphql-react-tutorial-part-1-6-d0691af25858) - A guide to using the latest production-ready tools to build modern apps in 2017
   - (part 2/6)](https://blog.hichroma.com/graphql-react-tutorial-part-2-6-d15faafd5a6f) - What we’re building and why we’re building it
 * [scaphold](https://scaphold.io/) - GraphQL Backend as a Service
