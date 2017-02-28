@@ -53,6 +53,9 @@ Reactive Programming
 * [Awesome Elm](https://github.com/isRuslan/awesome-elm)
 * Introduction Into Elm
   - [Part 1: Getting Started For The Absolute Beginner](https://medium.com/javascript-inside/introduction-into-elm-77512c6c0baf)
+* Elm Architecture for React - An Experiment in React App Architecture
+  - [(Part 1)](https://medium.com/javascript-inside/elm-architecture-for-react-951b383fcd65)
+  - [(Part 2)](https://medium.com/javascript-inside/elm-architecture-for-react-part-2-73e73d9a6a89)
 * [The Elm Architecture](https://github.com/evancz/elm-architecture-tutorial)
 * [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss)
 * [Why Elm is Going to Change the World](https://hackernoon.com/why-elm-is-going-to-change-the-world-f5a6c693b2ca)
