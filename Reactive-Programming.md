@@ -51,7 +51,8 @@ Reactive Programming
 
 ### [Elm](http://elm-lang.org/)
 * [Awesome Elm](https://github.com/isRuslan/awesome-elm)
-* [Introduction Into Elm](https://medium.com/javascript-inside/introduction-into-elm-77512c6c0baf)
+* Introduction Into Elm
+  - [Part 1: Getting Started For The Absolute Beginner](https://medium.com/javascript-inside/introduction-into-elm-77512c6c0baf)
 * [The Elm Architecture](https://github.com/evancz/elm-architecture-tutorial)
 * [Elm Discuss](https://groups.google.com/forum/#!forum/elm-discuss)
 * [Why Elm is Going to Change the World](https://hackernoon.com/why-elm-is-going-to-change-the-world-f5a6c693b2ca)
