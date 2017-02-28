@@ -92,6 +92,7 @@
   - [Awesome Hyper](https://github.com/bnb/awesome-hyper)
 * [HTTP/2 Server Push and Service Workers: The Perfect Partnership](https://24ways.org/2016/http2-server-push-and-service-workers/)
 * [How JavaScript’s Reduce method works, when to use it, and some of the cool things it can do](https://medium.freecodecamp.com/reduce-f47a7da511a9)
+* [Interview Algorithm Questions in Javascript() {...}](https://github.com/kennymkchan/interview-questions-in-javascript)
 
 ***
 
@@ -193,6 +194,7 @@
 * [Javascript Tooling - The Evolution and Future of JS & Front-end Build Tools](https://blog.qmo.io/javascript-tooling-the-evolution-and-future-of-js-front-end-build-tools/)
 * [Neutrino](https://neutrino.js.org/)
   - [Using Neutrino to jump-start modern JavaScript development](https://hacks.mozilla.org/2017/02/using-neutrino-for-modern-javascript-development/)
+* [Tools for Radicals](https://hackernoon.com/tools-for-radicals-73b7cbbfc276)
 
 ***
 
