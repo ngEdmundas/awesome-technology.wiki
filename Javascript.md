@@ -142,9 +142,19 @@
 * [on GitHub](https://github.com/webassembly/)
 * [WebAssembly Community Group](https://www.w3.org/community/webassembly/)
 * [What is WebAssembly?](https://medium.com/javascript-scene/what-is-webassembly-the-dawn-of-a-new-era-61256ec5a8f6) - The Dawn of a New Era
-* [Why we Need WebAssembly. An Interview with Brendan Eich](https://medium.com/javascript-scene/why-we-need-webassembly-an-interview-with-brendan-eich-7fb2a60b0723#.qmvod96ns)
+* [Why we Need WebAssembly. An Interview with Brendan Eich](https://medium.com/javascript-scene/why-we-need-webassembly-an-interview-with-brendan-eich-7fb2a60b0723)
 * [Asm.js](http://asmjs.org/)
 * [One reason you probably shouldn’t bet your whole career on JavaScript](https://hackernoon.com/one-reason-you-probably-shouldnt-bet-your-whole-career-on-javascript-c03d779e96a)
+* What makes WebAssembly fast? by [@linclark](https://twitter.com/linclark)
+  - [A cartoon intro to WebAssembly](https://hacks.mozilla.org/2017/02/a-cartoon-intro-to-webassembly/)
+  - Background:
+    + [A crash course in just-in-time (JIT) compilers](https://hacks.mozilla.org/2017/02/a-crash-course-in-just-in-time-jit-compilers/)
+    + [A crash course in assembly](https://hacks.mozilla.org/2017/02/a-crash-course-in-assembly/)
+  - WebAssembly, the present:
+    + [Creating and working with WebAssembly modules](https://hacks.mozilla.org/2017/02/creating-and-working-with-webassembly-modules/)
+    + [What makes WebAssembly fast?](https://hacks.mozilla.org/2017/02/what-makes-webassembly-fast/)
+  - WebAssembly, the future:
+    + [Where is WebAssembly now and what’s next?](https://hacks.mozilla.org/2017/02/where-is-webassembly-now-and-whats-next/)
 
 ***
 
@@ -277,6 +287,7 @@
 * [Angular Material Beta Release, New Flex-Layout library](http://angularjs.blogspot.com/2016/12/angular-material-beta-release-new-flex.html)
 * [Angular 2 Code Tutorials by Envato Tuts+-](https://code.tutsplus.com/categories/angular-2)
   - [How to Build an Angular 2 Service](https://code.tutsplus.com/tutorials/how-to-build-an-angular-2-service--cms-27943)
+* [Build Awesome Desktop Apps with Ionic’s NEW Responsive Grid](http://blog.ionic.io/build-awesome-desktop-apps-with-ionics-new-responsive-grid/)
 
 ***
 
