@@ -13,6 +13,8 @@
   - [How to build cross-platform mobile apps using nothing more than a JSON markup](https://medium.freecodecamp.com/how-to-build-cross-platform-mobile-apps-using-nothing-more-than-a-json-markup-f493abec1873)
   - [JASONETTE-iOS](https://github.com/Jasonette/JASONETTE-iOS)
   - [JASONETTE-Android](https://github.com/Jasonette/JASONETTE-Android)
+* [HTTPLab](https://github.com/gchaincl/httplab) - An interactive web server
+  - HTTPLabs let you inspect HTTP requests and forge responses
 
 ### Service Workers
 * [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/service-workers)
