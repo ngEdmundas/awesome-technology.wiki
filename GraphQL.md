@@ -1,4 +1,5 @@
 [GraphQL](#graphql)
+* [GraphQL Connections](#graphql-connections)
 * [GraphiQL](#graphiql)
 * [PostGraphQL](#postgraphql)
 * [Relay](#relay)
@@ -9,13 +10,17 @@
 
 ### GraphQL
 * [GraphQL](http://graphql.org/)
-* [GraphQL Introduction](https://facebook.github.io/react/blog/2015/05/01/graphql-introduction.html)
 * [Awesome GraphQL](https://github.com/chentsulin/awesome-graphql)
 * [The GraphQL Data Query Language: A Resource Guide](https://thenewstack.io/graphql-data-query-language-resource-guide/)
+* [Intro to GraphQL](https://dev-blog.apollodata.com/the-basics-of-graphql-in-5-links-9e1dc4cac055) - The basics of GraphQL in 5 links
+  - [GraphQL Introduction](https://facebook.github.io/react/blog/2015/05/01/graphql-introduction.html)
+  - [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
+  - [Your First GraphQL Server](https://medium.com/@clayallsopp/your-first-graphql-server-3c766ab4f0a2)
+    + [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
+  - [Learn GraphQL](https://learngraphql.com/)
+  - [From REST to GraphQL](https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b)
 * [GraphQL Production Ready](http://graphql.org/blog/production-ready/) 2016-09-14
 * [GraphQL 0.7](https://medium.com/apollo-stack/all-you-need-to-know-about-graphql-js-0-7-921e75dd7fd1)
-* [Learn GraphQL](https://learngraphql.com/)
-* [Exploring GraphQL](https://www.youtube.com/watch?v=WQLzZf34FJ8) by Lee Byron at react-europe 2015
 * [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
 * GraphQL & React tutorial
   - (part 1/6)](https://blog.hichroma.com/graphql-react-tutorial-part-1-6-d0691af25858) - A guide to using the latest production-ready tools to build modern apps in 2017
@@ -30,7 +35,6 @@
  - https://medium.com/apollo-stack/graphql-explained-5844742f195e
 * Other articles
  - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78
- - https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b
  - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
  - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu
  - https://www.youtube.com/watch?v=PHabPhgRUuU
@@ -52,8 +56,6 @@
 * [GraphQL: Tips after a year in production](https://medium.com/@matt.krick/graphql-tips-after-a-year-in-production-419341db52e3)
 * [RethinkDB Example App (via GraphQL)](https://forums.meteor.com/t/rethinkdb-example-app-via-graphql/16141)
   - [A Meteor and RethinkDB Example Using GraphQL](https://github.com/AdamBrodzinski/Meteor-RethinkDB-GraphQL)
-* [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
- - [Your First GraphQL Server](https://medium.com/@clayallsopp/your-first-graphql-server-3c766ab4f0a2)
 * [Your first GraphQL component](https://medium.com/@abhiaiyer/your-first-graphql-component-ad018e22972c)
 * [Declarative Data Fetching with GraphQL](https://css-tricks.com/declarative-data-fetching-graphql/)
 * Lokka https://github.com/kadirahq/lokka 
@@ -70,6 +72,13 @@
 * [From REST to GraphQL a real world experiment](https://blog.dev-area.net/2017/01/17/from-rest-to-graphql/)
 * [GraphQL Voyager](https://apis.guru/graphql-voyager/)
   - [on GitHub](https://github.com/APIs-guru/graphql-voyager)
+
+***
+
+### GraphQL Connections
+* [Relay Cursor Connections Specification](http://facebook.github.io/relay/graphql/connections.htm)
+* [Explaining GraphQL Connections](https://dev-blog.apollodata.com/explaining-graphql-connections-c48b7c3d6976)
+* [Understanding pagination: REST, GraphQL, and Relay](https://dev-blog.apollodata.com/understanding-pagination-rest-graphql-and-relay-b10f835549e7)
 
 ***
 
