@@ -228,13 +228,14 @@
 * [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
 * [Things I’ve Learned About CSS Grid Layout](https://css-tricks.com/things-ive-learned-css-grid-layout/amp/)
 * [CSS Grid. One layout method not the only layout method](https://rachelandrew.co.uk/archives/2017/01/18/css-grid-one-layout-method-not-the-only-layout-method)
-* [Grid by Example](http://gridbyexample.com/)
+* [Grid by Example](http://gridbyexample.com/) by [@rachelandrew](https://twitter.com/rachelandrew)
 * [Can I Use CSS Grid?](http://caniuse.com/#feat=css-grid)
 * [A Simple Use of CSS Grid](https://theboldreport.net/2017/01/a-simple-use-of-css-grid/)
 * [CSS Grid: One Layout, Multiple Ways](https://css-tricks.com/css-grid-one-layout-multiple-ways/)
   - Method 1: Specifying Grid Columns
   - Method 2: Condense the Markup from the First Method
   - Method 3: Defining Grid Template Areas
+* [Learn CSS Grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
 
 ***
 
