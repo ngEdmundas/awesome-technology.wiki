@@ -206,6 +206,7 @@
   - [Top 10 JavaScript Frameworks for Modern Web Apps](https://javascriptwebentwicklung.wordpress.com/2016/11/22/javascript-web-app-development/)
     + Angular, React, Ember, Aurelia, Meteor, Backbone, Polymer, Knockout, Vue, Mercury
 * [Where are JavaScript frameworks going in 2017?](http://blog.debugme.eu/javascript-frameworks-libraries-2017/)
+* [Front-End Tooling Trends for 2017](https://www.sitepoint.com/front-end-tooling-trends-2017/)
 * [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (Node, NPM, Yarn, ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
