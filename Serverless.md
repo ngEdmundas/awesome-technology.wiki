@@ -9,6 +9,7 @@
 * [Awesome Serverless](https://github.com/anaibol/awesome-serverless)
 * [Awesome Serverless](https://github.com/JustServerless/awesome-serverless)
 * [Serverless Technologies & Architectures](https://github.com/ServerlessHeroes/serverless-resources)
+* [The Future of Serverless Compute](https://www.infoq.com/articles/future-serverless)
 * [Serverless Framework](https://serverless.com/)
   - [on GitHub](https://github.com/serverless/serverless)
   - [Awesome Serverless Framework](https://github.com/JustServerless/awesome-serverless)
