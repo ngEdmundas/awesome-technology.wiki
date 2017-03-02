@@ -32,6 +32,7 @@
 * [Node.js + Containers = Magic](https://medium.com/the-node-js-collection/node-js-containers-magic-1321750b7184)
   - [YouTube video](https://www.youtube.com/watch?list=PLfMzBWSH11xYieEIRBxmG4NGJKsv8MLMb&v=jAeNHs4d738)
 * [Digital Transformation with the Node.js Stack](https://blog.risingstack.com/digital-transformation-with-the-node-js-stack/)
+* [Before you bury yourself in packages, learn the Node.js runtime itself](https://medium.freecodecamp.com/before-you-bury-yourself-in-packages-learn-the-node-js-runtime-itself-f9031fbd8b69)
 
 ***
 
