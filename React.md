@@ -28,7 +28,8 @@
   - [on GitHub](https://github.com/facebook/draft-js)
   - A React framework for building text editors
   - [Awesome Draft.js](https://github.com/nikgraf/awesome-draft-js)
-* [React Form](https://github.com/tannerlinsley/react-form) - A simple and powerful form builder for React
+* [React Form](https://react-form.js.org/) - A simple and powerful form builder for React
+  - [on GitHub](https://github.com/tannerlinsley/react-form)
 * [Inferno](https://www.infernojs.org/)
   - [on GitHub](https://github.com/infernojs/inferno)
   - [on Medium](https://medium.com/inferno-js)
