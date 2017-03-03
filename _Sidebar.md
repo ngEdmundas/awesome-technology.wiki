@@ -2,7 +2,8 @@
 
 #### [Awesome Technology](https://github.com/ngEdmundas/awesome-technology/wiki)
 * [Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers) | [Docker](https://github.com/ngEdmundas/awesome-technology/wiki/Docker)
-* [Cloud](https://github.com/ngEdmundas/awesome-technology/wiki/Cloud)
+* [Cloud](https://github.com/ngEdmundas/awesome-technology/wiki/Cloud) | [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
+* [Microservices](https://github.com/ngEdmundas/awesome-technology/wiki/Microservices)
 * [Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
 * [Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
   - [React](https://github.com/ngEdmundas/awesome-technology/wiki/React) | [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
@@ -17,8 +18,6 @@
 * [Machine Intelligence](https://github.com/ngEdmundas/awesome-technology/wiki/Machine-Intelligence)
 * [Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
 * [Big Data](https://github.com/ngEdmundas/awesome-technology/wiki/Big-Data) | [Open Data](https://github.com/ngEdmundas/awesome-technology/wiki/Open-Data)
-* [Microservices](https://github.com/ngEdmundas/awesome-technology/wiki/Microservices)
-* [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
 * [Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
   - [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
 * [Eve](https://github.com/ngEdmundas/awesome-technology/wiki/Eve)
