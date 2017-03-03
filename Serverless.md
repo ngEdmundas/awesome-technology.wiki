@@ -47,6 +47,7 @@
   - [Do’s and Don’ts of AWS Lambda](https://medium.com/@tjholowaychuk/dos-and-don-ts-of-aws-lambda-7dfcab7ad115)
   - [Claudia.js](https://claudiajs.com/) - Deploy Node.js projects to AWS Lambda easily
   - [How to claw your way out of AWS Lambda function hell using the power of Docker](https://medium.freecodecamp.com/escaping-lambda-function-hell-using-docker-40b187ec1e48)
+  - [Best practices – AWS Lambda function](https://cloudncode.blog/2017/03/02/best-practices-aws-lambda-function/)
 * [AWS Kinesis](https://aws.amazon.com/kinesis/)
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
