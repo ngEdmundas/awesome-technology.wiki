@@ -11,7 +11,7 @@
   - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
 * [Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript) | [JS on Desktop](https://github.com/ngEdmundas/awesome-technology/wiki/JS-on-Desktop)
   - [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
-  - [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor)
+  - [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor) | [Vue.js](https://github.com/ngEdmundas/awesome-technology/wiki/Vue.js)
 * [Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
   - [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB) | [GUN](https://github.com/ngEdmundas/awesome-technology/wiki/GUN)
 * [Machine Intelligence](https://github.com/ngEdmundas/awesome-technology/wiki/Machine-Intelligence)
