@@ -205,6 +205,8 @@
 * [Neutrino](https://neutrino.js.org/)
   - [Using Neutrino to jump-start modern JavaScript development](https://hacks.mozilla.org/2017/02/using-neutrino-for-modern-javascript-development/)
 * [Tools for Radicals](https://hackernoon.com/tools-for-radicals-73b7cbbfc276)
+* [Hot reload all the things!](https://hackernoon.com/hot-reload-all-the-things-ec0fed8ab0)
+  - How to use Webpack to achieve Hot Module Replacement on the back and front-end for a more productive development environment
 
 ***
 
