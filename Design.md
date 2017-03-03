@@ -166,6 +166,8 @@
 * [Materialize](http://materializecss.com/)
 * [Eight don’ts for your Material Design app](https://blog.prototypr.io/common-material-design-bad-practices-to-avoid-b7995f251329)
 * [Google is making it easier for anyone to design beautiful apps](http://www.theverge.com/2016/10/26/13418012/google-material-design-stage-gallery-pixate)
+* [Overcoming Material Design](https://uxdesign.cc/ive-grown-to-hate-material-design-5a6d9fc9bc00)
+  - Why I’ve developed a negative relationship with the design language, and why you soon will too — that is if it hasn’t happened to you yet
 
 ***
 
