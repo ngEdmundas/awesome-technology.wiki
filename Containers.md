@@ -59,6 +59,7 @@
 * [Top 5 Reasons to Love Kubernetes](https://www.linux.com/blog/top-5-reasons-love-kubernetes) | [5 More Reasons to Love Kubernetes](https://www.linux.com/blog/5-more-reasons-love-kubernetes)
 * [Kubernetes: A True Cloud Platform](https://www.linux.com/news/learn/kubernetes/kubernetes-true-cloud-platform)
 * [Kubernetes — the Destroyer of Worlds?](https://medium.com/@anne_e_currie/kubernetes-the-destroyer-of-worlds-4615dec3027b)
+* [AWS Quickstart for Kubernetes](https://blog.heptio.com/aws-quickstart-for-kubernetes-26ccaf7e1c8f)
 
 #### Rancher
 * [Overview of Rancher](http://docs.rancher.com/)
