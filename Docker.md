@@ -58,6 +58,7 @@ Table of Contents
 * [Is that a Docker Engine in your pocket??](http://blog.alexellis.io/docker-engine-in-your-pocket/)
 * [How-to Debug a Running Docker Container from a Separate Container](https://medium.com/@rothgar/how-to-debug-a-running-docker-container-from-a-separate-container-983f11740dc6)
 * [Docker Stacks and Attachable networks](http://blog.alexellis.io/docker-stacks-attachable-networks/)
+* [Dissecting a docker container image](http://blog.jeduncan.com/docker-image-dissection.html)
 
 ***
 
