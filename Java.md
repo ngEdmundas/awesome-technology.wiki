@@ -4,6 +4,8 @@
   - [Part 1](https://www.sitepoint.com/maybe-i-was-wrong-about-java-i/)
   - [Part 2](https://www.sitepoint.com/maybe-i-was-wrong-about-java-part-ii/)
 * [Oracle finally targets Java non-payers – six years after plucking Sun](http://www.theregister.co.uk/2016/12/16/oracle_targets_java_users_non_compliance/)
+* Java Annotated Monthly by JetBrains
+  – [March 2017](https://blog.jetbrains.com/idea/2017/03/java-annotated-monthly-march-2017/)
 * Java 8
   - [Awesome Java8](https://github.com/tedyoung/awesome-java8)
   - https://app.pluralsight.com/library/courses/java-8-whats-new 
