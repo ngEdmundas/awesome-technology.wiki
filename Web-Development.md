@@ -15,6 +15,7 @@
   - [JASONETTE-Android](https://github.com/Jasonette/JASONETTE-Android)
 * [HTTPLab](https://github.com/gchaincl/httplab) - An interactive web server
   - HTTPLabs let you inspect HTTP requests and forge responses
+* [Understanding JSON Web Tokens (JWT)](https://webuilddesign.com/understanding-json-web-tokens-jwt/)
 
 ### Service Workers
 * [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/service-workers)
