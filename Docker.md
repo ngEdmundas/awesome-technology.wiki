@@ -59,6 +59,7 @@ Table of Contents
 * [How-to Debug a Running Docker Container from a Separate Container](https://medium.com/@rothgar/how-to-debug-a-running-docker-container-from-a-separate-container-983f11740dc6)
 * [Docker Stacks and Attachable networks](http://blog.alexellis.io/docker-stacks-attachable-networks/)
 * [Dissecting a docker container image](http://blog.jeduncan.com/docker-image-dissection.html)
+* [Apache Flink in a Container - the Caipi way! - inovex Meetups](https://www.youtube.com/watch?v=ej4juSB6MKs&)
 
 ***
 
