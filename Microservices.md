@@ -28,6 +28,7 @@
   - Netflix [Dynomite](https://github.com/Netflix/dynomite) - A generic dynamo implementation for different k-v storage engines
 * [Building Microservices? Here is what you should know](https://cloudncode.blog/2016/07/22/msa-getting-started/)
 * [Building Event-driven Microservices Using CQRS and Serverless](http://www.kennybastani.com/2017/01/building-event-driven-microservices.html)
+* [Migrating to Microservices](https://dzone.com/articles/migrating-to-microservices)
 
 ***
 
