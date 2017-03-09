@@ -31,6 +31,7 @@
 * [Awesome JS Drama](https://github.com/scottcorgan/awesome-js-drama)
 * [Awesome Javascript Books](https://github.com/heatroom/awesome-javascript-books)
 * [A.W.E.S.O.M.O. Javascript](https://github.com/lk-geimfari/awesomo/blob/master/languages/JAVASCRIPT.md)
+* [5 Rock Solid JavaScript Newsletters](http://thefullstack.xyz/javascript-newsletters/)
 * [JS Foundation](https://js.foundation/)
   - [Projects](https://js.foundation/projects/)
   - [The Linux Foundation Unites JavaScript Community for Open Web Development](https://js.foundation/announcements/2016/10/17/Linux-Foundation-Unites-JavaScript-Community-Open-Web-Development/)
