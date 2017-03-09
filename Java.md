@@ -19,6 +19,7 @@
   - [JEP 266](http://openjdk.java.net/jeps/266): More Concurrency Updates
     + [The Essential Java 9 Feature You Probably Never Heard Of](http://blog.takipi.com/the-essential-java-9-feature-you-probably-never-heard-of/) - JEP266 CompletableFuture and java.util.concurrent.Flow
   - [Java 9 is Ready to Launch With Cool Features](https://www.freelancinggig.com/blog/2017/01/25/java-9-ready-launch-cool-features/)
+  - [Java 9 new features](http://programtalk.com/java/java-9-new-features/)
 * JavaFX
   - [Awesome JavaFX](https://github.com/mhrimaz/AwesomeJavaFX)
   - [20 JavaFX real-world applications](https://jaxenter.com/20-javafx-real-world-applications-123653.html)
