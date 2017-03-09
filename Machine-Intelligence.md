@@ -180,6 +180,7 @@
     - [Part 2](http://www.kdnuggets.com/2016/08/gentlest-introduction-tensorflow-part-2.html)
     - [Part 3](http://www.kdnuggets.com/2017/02/gentlest-introduction-tensorflow-part-3.html)
   + [The Good, Bad & Ugly of TensorFlow](http://www.kdnuggets.com/2016/05/good-bad-ugly-tensorflow.html)
+  + [TensorFlow: How to optimise your input pipeline with queues and multi-threading](https://blog.metaflow.fr/tensorflow-how-to-optimise-your-input-pipeline-with-queues-and-multi-threading-e7c3874157e0)
 * [Google Translate](https://translate.google.com/)
   - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
 * [Facebook Torch](http://torch.ch) [@TorchML](https://twitter.com/TorchML)
