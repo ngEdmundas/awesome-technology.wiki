@@ -127,6 +127,9 @@
  - https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055 
  - https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df
  - [Learn Apollo: Build GraphQL Apps with React, React Native or Exponent](https://dev-blog.apollodata.com/learn-apollo-build-graphql-apps-with-react-react-native-or-exponent-4787269a4747)
+ - [Web App built with React Apollo](https://medium.com/welikegraphql/web-app-built-with-react-apollo-d9ec153c614e)
+ - [Universal React Apollo Example](https://github.com/WeLikeGraphQL/universal-react-apollo-example)
+    +[Use of Recompose in Universal React Apollo Example](https://medium.com/welikegraphql/use-of-recompose-in-universal-react-apollo-example-3d1f89bc945b)
 
 ***
 
