@@ -32,6 +32,7 @@
   - [Firebase: the great, the meh, and the ugly](https://medium.com/@Pier/firebase-the-great-the-meh-and-the-ugly-a07252fbcf15)
   - [Firebase Security Rules](https://code.tutsplus.com/articles/quick-tip-firebase-database-security-rules--cms-27926)
   - [Firebase review — 9 months in](https://medium.com/@paulbreslin/firebase-review-9-months-in-cc7c3e1baf7e)
+  - [Introducing Cloud Functions for Firebase](https://firebase.googleblog.com/2017/03/introducing-cloud-functions-for-firebase.html)
 * ArangoDB - document, graph, key/value NoSQL DB
   - [AQL - SQL-like query language](https://docs.arangodb.com/3.0/AQL/index.html)
   - [Foxx - JS framework](https://www.arangodb.com/why-arangodb/foxx/) - write microservices in ArangoDB, powered by V8
