@@ -113,6 +113,15 @@
   - [on GitHub](https://github.com/alibaba/rax)
 * [Server-side Rendering Shootout with Marko, Preact, Rax, React and Vue](https://hackernoon.com/server-side-rendering-shootout-with-marko-preact-rax-react-and-vue-25e1ae17800f)
 
+***
+
+### [Recompose](https://github.com/acdlite/recompose)
+* A React utility belt for function components and higher-order components. Think of it like lodash for React.
+
+
+
+***
+
 ### [Electrode](http://www.electrode.io/)
 * UNIVERSAL REACT/NODE APPLICATION PLATFORM from @WalmartLabs
 * Electrode is a platform for building universal React/Node.js applications with standardized structure, best practices, and modern technologies baked in. Electrode focuses on performance, component reusability, and simple deployment to multiple cloud providers—so you can focus on what makes your app unique.
