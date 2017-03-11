@@ -9,7 +9,7 @@
   - [React](https://github.com/ngEdmundas/awesome-technology/wiki/React) | [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
     + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
   - [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
-  - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
+  - [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL) | [Apollo](https://github.com/ngEdmundas/awesome-technology/wiki/Apollo)
 * [Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript) | [JS on Desktop](https://github.com/ngEdmundas/awesome-technology/wiki/JS-on-Desktop)
   - [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
   - [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor) | [Vue.js](https://github.com/ngEdmundas/awesome-technology/wiki/Vue.js)
