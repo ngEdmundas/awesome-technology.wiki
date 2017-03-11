@@ -2,6 +2,7 @@
 * [Apollo Stack](https://medium.com/apollo-stack)
 * [Apollo Client](http://dev.apollodata.com/)
 * [Optics](https://apollodata.com/optics) - Analytics for GraphQL
+* [Blog of Sashko Stubailo](https://dev-blog.apollodata.com/@stubailo)
 * [graphql-tools](http://dev.apollodata.com/tools/graphql-tools/index.html)
 * [graphql-subscriptions](https://github.com/apollographql/graphql-subscriptions)
   - [subscriptions-transport-ws](https://github.com/apollographql/subscriptions-transport-ws)
@@ -15,13 +16,7 @@
    - https://github.com/apollostack/GitHunt 
 * [Why GraphQL is the future](https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807)
 * [The Business Case for GraphQL](https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d)
-* [Intro to GraphQL](https://medium.com/apollo-stack/the-basics-of-graphql-in-5-links-9e1dc4cac055)
-  - [GraphQL Introduction](https://facebook.github.io/react/blog/2015/05/01/graphql-introduction.html)
-  - [Lee Byron - Exploring GraphQL at react-europe 2015](https://www.youtube.com/watch?v=WQLzZf34FJ8) 27:18 video on YouTube
-  - [Your First GraphQL Server](https://medium.com/the-graphqlhub/your-first-graphql-server-3c766ab4f0a2)
-  - [Introduction to GraphQL](https://learngraphql.com/basics/introduction)
-  - [From REST to GraphQL](https://0x2a.sh/from-rest-to-graphql-b4e95e94c26b)
-* https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df
+* [The Discourse API in GraphQL: Part 1](https://medium.com/apollo-stack/discourse-in-graphql-part-1-ee1ffd8a22df)
 * [Learn Apollo: Build GraphQL Apps with React, React Native or Exponent](https://dev-blog.apollodata.com/learn-apollo-build-graphql-apps-with-react-react-native-or-exponent-4787269a4747)
 * [Web App built with React Apollo](https://medium.com/welikegraphql/web-app-built-with-react-apollo-d9ec153c614e)
 * [Universal React Apollo Example](https://github.com/WeLikeGraphQL/universal-react-apollo-example)
