@@ -118,7 +118,12 @@
 ### [Recompose](https://github.com/acdlite/recompose)
 * A React utility belt for function components and higher-order components. Think of it like lodash for React.
 
+***
 
+### Testing React
+* Facebook [Jest](https://facebook.github.io/jest/) - Painless JAvaScript Testing
+* Aibnb [Enzyme](http://airbnb.io/enzyme/)
+* [Testing React Components Best Practices](https://medium.com/selleo/testing-react-components-best-practices-2f77ac302d12)
 
 ***
 
