@@ -117,8 +117,10 @@
 * [ES6 for Everyone!](https://es6.io/)
 * [ECMAScript 6 ](https://github.com/lukehoban/es6features) - Overview of ECMAScript 6 features
 * [Practical ES6](https://github.com/mjavascript/practical-es6)
-* https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b#.dcijo05z3
-* https://github.com/bcoe/nyc 
+* [How to Learn ES6](https://medium.com/javascript-scene/how-to-learn-es6-47d9a1ac2620)
+* [State of the Art JavaScript in 2016](https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b)
+* [JavaScript test coverage made simple](https://istanbul.js.org/)
+  - [the Istanbul command line interface on GitHub](https://github.com/bcoe/nyc)
 * [Exploring TypeScript](https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/)
 * [Why You Need Types](http://jaysoo.ca/2016/08/23/why-you-need-types/)
 * [ES6, var vs let](http://www.jstips.co/en/keyword-var-vs-let/)
