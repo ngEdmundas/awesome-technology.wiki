@@ -31,6 +31,7 @@
 * [scaphold](https://scaphold.io/) - GraphQL Backend as a Service
   - [Launch HN: Scaphold.io (YC W17) – GraphQL Backend as a Service](https://news.ycombinator.com/item?id=13474042)
 * [Grapgcool](https://www.graph.cool/) - Flexible backend platform combining GraphQL + AWS Lambda
+  * [@graphcool](https://twitter.com/graphcool) | [GraphcoolStatus](https://twitter.com/GraphcoolStatus)
 * Articles by Jonas Helfer
  - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8
  - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807
@@ -65,6 +66,7 @@
 * Reindex https://www.reindex.io 
 * [DataLoader](https://github.com/facebook/dataloader)
 * [Dgraph](https://dgraph.io/) - Scalable, Distributed, Low Latency, High Throughput Graph Database (Written in Go)
+* [GraphCMS](https://graphcms.com/) - a GraphQL based Headless Content Management System ([@graph_cms](https://twitter.com/graph_cms))
 * https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037#.4skmxehuw 
 * https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b 
 * https://www.youtube.com/watch?v=S0s935RKKB4 
