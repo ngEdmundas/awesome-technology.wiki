@@ -1,9 +1,11 @@
 ### [Apollo](http://www.apollostack.com/)
+* Apollo on Twitter [@apollographql](http://twitter.com/apollographql)
 * [Apollo Stack](https://medium.com/apollo-stack)
 * [Apollo Client](http://dev.apollodata.com/)
 * [Optics](https://apollodata.com/optics) - Analytics for GraphQL
 * [Apollo GraphQL Blog](https://dev-blog.apollodata.com/)
-* [Blog of Sashko Stubailo](https://dev-blog.apollodata.com/@stubailo)
+  - [Blog of Sashko Stubailo](https://dev-blog.apollodata.com/@stubailo) [@stubailo](http://twitter.com/stubailo)
+  - [Blog of Jonas Helfer](https://dev-blog.apollodata.com/@helfer) [@helferjs](http://twitter.com/helferjs)
 * [graphql-tools](http://dev.apollodata.com/tools/graphql-tools/index.html)
 * [graphql-subscriptions](https://github.com/apollographql/graphql-subscriptions)
   - [subscriptions-transport-ws](https://github.com/apollographql/subscriptions-transport-ws)
