@@ -240,6 +240,7 @@
   - Method 2: Condense the Markup from the First Method
   - Method 3: Defining Grid Template Areas
 * [Learn CSS Grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
+* [Welcome to the Grid](http://meyerweb.com/eric/thoughts/2017/03/07/welcome-to-the-grid/)
 
 ***
 
