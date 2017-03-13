@@ -149,6 +149,7 @@
 ***
 
 ### Software
+* [Advanced Machine Learning with Basic Excel](http://www.datasciencecentral.com/profiles/blogs/advanced-machine-learning-with-basic-excel)
 * [IBM Watson](http://www.ibm.com/watson/)
   - [Watson Developer Cloud](http://www.ibm.com/watson/developercloud/)
   - [Node SDK](https://github.com/watson-developer-cloud/node-sdk)
