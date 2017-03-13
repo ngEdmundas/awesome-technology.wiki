@@ -34,6 +34,9 @@
 * Nashorn, jjs
 * CompletableFuture
 * [Java Without If](http://ashtonkemerling.com/blog/2017/01/26/java-without-if/)
+* [Project Lombok](https://projectlombok.org/)
+  [on GitHub](https://github.com/rzwitserloot/lombok)
+  - [Write Fat-free Java Code with Project Lombok](https://www.toptal.com/java/write-fat-free-java-code-project-lombok)
 * Launch external executable from Java
   - http://stackoverflow.com/questions/5604698/java-programming-call-an-exe-from-java-and-passing-parameters
   - http://www.rgagnon.com/javadetails/java-0014.htm
