@@ -84,6 +84,7 @@
 * [Crafting a high-performance TV user interface using React](http://techblog.netflix.com/2017/01/crafting-high-performance-tv-user.html) on [The Netflix Tech Blog](http://techblog.netflix.com/)
 * [Why and How to Use PureComponent in React.js](https://60devs.com/pure-component-in-react.html)
 * [Web Components, the React way](https://hackernoon.com/web-components-the-react-way-8ed5b6f4f942)
+* [Introducing React Loadable](https://medium.com/@thejameskyle/react-loadable-2674c59de178) - Component-centric code splitting and loading in React
 * [Our Best Practices for Writing React Components](https://medium.com/code-life/our-best-practices-for-writing-react-components-dec3eb5c3fc8)
 * More than React
   - [Part I](https://www.infoq.com/articles/more-than-react-part-i) - Why You Shouldn’t Use ReactJS For Complex Interactive Front-End Projects
