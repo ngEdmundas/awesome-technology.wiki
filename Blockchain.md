@@ -80,6 +80,7 @@
 * [Blockchain – The Next Big Thing for Middleware](https://www.infoq.com/articles/blockchain-middleware)
 * [How Blockchains Could Transform Artificial Intelligence](http://dataconomy.com/2016/12/blockchains-for-artificial-intelligence/)
 * [Google’s DeepMind Healthcare A.I. Will Use Blockchain](https://news.bitcoin.com/deepmind-healthcare-ai-blockchain/)
+* [How Safe Are Blockchains? It Depends](https://hbr.org/2017/03/how-safe-are-blockchains-it-depends)
 * [Blockchain: A Better Way to Track Pork Chops, Bonds, Bad Peanut Butter?](https://www.nytimes.com/2017/03/04/business/dealbook/blockchain-ibm-bitcoin.html)
 * [17 Blockchain Disruptive Use Cases](https://everisnext.com/2016/05/31/17-blockchain-disruptive-use-cases/)
   1. Peer-to-Peer Payments and Lending: [Abra](https://www.goabra.com/), [BTC Jam](https://btcjam.com/), [Bitbond](https://www.bitbond.com/), [Circle](https://www.circle.com/), [Plutus](https://plutus.it/how-it-works)
