@@ -13,6 +13,9 @@
   - https://github.com/binaryjs/binaryjs 
 * docker pull node
 * [Node.js is Everywhere](https://www.youtube.com/watch?v=Qkkmz5VZoMQ)
+* [Node.js Collection](https://medium.com/the-node-js-collection)
+  - [Introducing the Node.js Collection](https://medium.com/the-node-js-collection/introducing-the-node-js-collection-4d0d60e72a64)
+  - [Node.js and APIs: A Match Made in Scaling Heaven](https://medium.com/the-node-js-collection/node-js-and-apis-a-match-made-in-scaling-heaven-9ffb0b1d3c9a)
 * [The Progress of Node.js a Year Post Node.js and io.js Merge and Where the Technology is Going](https://medium.com/@nodejs/the-progress-of-node-js-a-year-post-node-js-and-io-js-merge-and-where-the-technology-is-going-f168ce9ec8ee#.zdrvjzu85)
 * [Dockerizing Node.js](https://nodesource.com/blog/8-protips-to-start-killing-it-when-dockerizing-node-js/)
 * [Why I started developing in nodejs again?](http://jjude.com/why-nodejs-again/)
