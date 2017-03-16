@@ -242,6 +242,7 @@
   - Method 3: Defining Grid Template Areas
 * [Learn CSS Grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
 * [Welcome to the Grid](http://meyerweb.com/eric/thoughts/2017/03/07/welcome-to-the-grid/)
+* [CSS Grid Layout: A New Layout Module for the Web](https://webkit.org/blog/7434/css-grid-layout-a-new-layout-module-for-the-web/)
 
 ***
 
