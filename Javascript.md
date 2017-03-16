@@ -223,6 +223,8 @@
 ***
 
 ### Tools
+* [Quokka.js](https://quokkajs.com/) - The Live Scratchpad for JavaScript
+  - [Introducing Quokka — The Live Scratchpad for JavaScript (free developer tool)](https://medium.com/@artem.govorov/introducing-quokka-the-live-scratchpad-for-javascript-free-developer-tool-a0eb15bb4f54)
 * [Front-end Frameworks](http://stateofjs.com/2016/frontend/)
   - You can't go wrong with React
   - Vue is the new up-and-comer
