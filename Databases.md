@@ -55,6 +55,7 @@
   - [pgModeler](https://github.com/pgmodeler/pgmodeler) - open source data modeling tool designed for PostgreSQL
   - [repmgr](http://repmgr.org/) - Replication Manager for PostgreSQL clusters
   - [Is PostgreSQL good enough?](http://renesd.blogspot.lt/2017/02/is-postgresql-good-enough.html)
+  - [Getting Started With JSONB in Postgres](http://www.craigkerstiens.com/2017/03/12/getting-started-with-jsonb-in-postgres/)
 * MySQL, MariaDB, Percona
   - [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql)
   - [MariaDB](https://mariadb.org/)
