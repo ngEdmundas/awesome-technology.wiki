@@ -60,6 +60,7 @@ Table of Contents
 * [Docker Stacks and Attachable networks](http://blog.alexellis.io/docker-stacks-attachable-networks/)
 * [Dissecting a docker container image](http://blog.jeduncan.com/docker-image-dissection.html)
 * [Apache Flink in a Container - the Caipi way! - inovex Meetups](https://www.youtube.com/watch?v=ej4juSB6MKs&)
+* [From dotCloud to Docker](http://jpetazzo.github.io/2017/02/24/from-dotcloud-to-docker/)
 
 ***
 
