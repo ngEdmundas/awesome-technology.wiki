@@ -28,6 +28,7 @@
 * [Awesome HTML5](https://github.com/diegocard/awesome-html5)
 * [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources)
 * [Awesome Images](https://github.com/heyalexej/awesome-images)
+* [Free Typography Resources: The Big List](Getting Started With JSONB in Postgres)
 * [50 Shades of #FAFAFA](https://medium.com/@jon.moore/fifty-shades-of-fafafa-eaa903e36b9c)
   - [Coolors](https://coolors.co/) - The super fast color schemes generator! by Fabrizio Bianchi [@_fbrz](//twitter.com/_fbrz)
 * [The Ultimate List of Best Free Tools & Resources for Front-End Web Developers](https://medium.com/wd-tips-tricks/the-ultimate-list-of-best-free-tools-resources-for-front-end-web-developers-983c65de3300)
