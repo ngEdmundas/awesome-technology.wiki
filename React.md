@@ -93,6 +93,7 @@
   - HTML
 * [How to build, test and deploy React Applications in 2017](https://blog.sqreen.io/how-to-build-test-and-deploy-react-applications/)
 * [React.js: 14 Tools & Resources for Web Developers](http://www.hongkiat.com/blog/react-js-web-developers-toolkit/)
+* [Understanding React deployment](https://medium.com/@baphemot/understanding-react-deployment-5a717d4378fd)
 * [10 React mini-patterns](https://hackernoon.com/10-react-mini-patterns-c1da92f068c5)
   - #1 Sending data down and up
   - #2 Fixing HTML’s inputs
