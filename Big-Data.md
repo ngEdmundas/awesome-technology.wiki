@@ -57,3 +57,6 @@
 * [The 10 Best Data Visualization Articles of 2016 (and Why They Were Awesome)](https://medium.com/@EvanSinar/the-10-best-data-visualization-articles-of-2016-and-why-they-were-awesome-ce30618ea06a)
 * [Data is Beautiful](https://www.reddit.com/r/dataisbeautiful/) on Reddit
   - [This is the most beautiful data visualization of all time, according to Reddit](https://www.washingtonpost.com/news/wonk/wp/2017/01/05/what-its-like-to-sleep-like-a-baby-visualized-by-a-dad/)
+* [Visdom](https://github.com/facebookresearch/visdom) - A flexible tool for creating, organizing, and sharing visualizations of live, rich data. Supports Torch and Numpy
+  - [plotly](https://plot.ly/) - Visualize Data, Together
+  - [display](https://github.com/szym/display) - Lightweight browser-based display server
