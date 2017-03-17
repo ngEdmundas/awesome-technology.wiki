@@ -1,5 +1,10 @@
+## Table of Contents
+* [Web Development](#web-development)
+* [Service Workers](#service-workers)
 
-## Web Development
+***
+
+### Web Development
 
 * [Awesome Full Stack](https://github.com/kevindeasis/awesome-fullstack)
 * [Master web development with these 9,985 weird tricks](https://hackernoon.com/master-web-development-with-these-9-985-weird-tricks-77c71d1d96f3)
@@ -17,6 +22,8 @@
   - HTTPLabs let you inspect HTTP requests and forge responses
 * [Understanding JSON Web Tokens (JWT)](https://webuilddesign.com/understanding-json-web-tokens-jwt/)
 
+***
+
 ### Service Workers
 * [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/service-workers)
 * [Service Worker Libraries](https://developers.google.com/web/tools/service-worker-libraries/)
@@ -27,4 +34,4 @@
   - [Progressive Web App Libraries in Production](https://medium.com/dev-channel/progressive-web-app-libraries-in-production-b52cad34d37)
 * [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer)
   - [JavaScript in parallel](http://50linesofco.de/post/2017-02-06-javascript-in-parallel-web-workers-transferables-and-sharedarraybuffer) (Workers, transferable objects and SharedArrayBuffer)
-  
+* [Getting Started with Service Workers](https://dev.to/tarun_garg2/getting-started-with-service-worker)
