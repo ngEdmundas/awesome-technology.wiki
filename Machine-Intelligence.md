@@ -14,6 +14,7 @@
 * [What Artificial Intelligence Can and Can’t Do Right Now](https://hbr.org/2016/11/what-artificial-intelligence-can-and-cant-do-right-now) by Andrew Ng
 * [Why Deep Learning is Radically Different from Machine Learning](https://medium.com/intuitionmachine/why-deep-learning-is-radically-different-from-machine-learning-945a4a65da4d)
 * [The Non-Technical Guide to Machine Learning & Artificial Intelligence](https://medium.com/machine-learnings/a-humans-guide-to-machine-learning-e179f43b67a0)
+* [Machine Learning: The New Proving Ground for Competitive Advantage](https://www.technologyreview.com/s/603872/machine-learning-the-new-proving-ground-for-competitive-advantage/) ([PDF](https://s3.amazonaws.com/files.technologyreview.com/whitepapers/MITTR_GoogleforWork_Survey.pdf)) by MIT Technology Review & Google Cloud
 * [The What, How, and Why of Artificial Intelligence, Machine Learning, and Self-Driving Cars](http://blog.udacity.com/2016/11/artificial-intelligence-machine-learning-self-driving-cars.html)
 * [A Roadmap towards Machine Intelligence](https://arxiv.org/abs/1511.08130)
   - [CommAI](https://github.com/facebookresearch/CommAI-env/)
