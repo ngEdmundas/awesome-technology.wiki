@@ -3,6 +3,7 @@
   - Edge Intelligence
   - Inside the Edge: Sense-Infer-Act
   - Cloud: Learn
+* [Google may have found its next big business, and it won’t be a moonshot](https://qz.com/928000/google-thinks-its-next-big-business-will-be-cloud-computing-because-of-its-ai-prowess/)
 * Virtual Private Servers
   - [Digital Ocean](https://www.digitalocean.com/)
   - [Amazon Lightsail](https://amazonlightsail.com/)
