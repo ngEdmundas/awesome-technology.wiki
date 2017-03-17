@@ -73,6 +73,7 @@
 * [Color Theory 101: The Basics](http://line25.com/articles/color-theory-101-basics)
 * [Ultimate Guide to Non-Rectangular Headers (Part 1)](https://codepen.io/ahmadnassri/post/non-rectangular-headers-part-1)
 * [Complexion Reduction: A New Trend In Mobile Design](https://blog.marvelapp.com/complexion-reduction-new-trend-mobile-design/)
+* [The Beauty Of Imperfection In Interface Design](https://www.smashingmagazine.com/2017/03/beauty-imperfection-interface-design/)
 
 ***
 
