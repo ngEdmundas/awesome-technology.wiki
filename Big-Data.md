@@ -1,3 +1,13 @@
+## Table of Contents
+* [Big Data](#big-data)
+* [Julia](#julia)
+* [R](#r)
+* [Jupyter Notebook](#jupyter-notebook)
+* [Apache Spark](#apache-spark)
+* [Apache Kafka](#apache-kafka)
+* [Apache Solr](#apache-solr)
+* [Visualization](#visualization)
+
 ### Big Data
 * [Awesome Big Data](https://github.com/onurakpolat/awesome-bigdata)
 * [Awesome Data Science](https://github.com/bulutyazilim/awesome-datascience)
@@ -17,7 +27,8 @@
 * [Julia 0.5 Highlights](http://julialang.org/blog/2016/10/julia-0.5-highlights)
 * [Introduction to Julia Programming Language and its Features](https://www.freelancinggig.com/blog/2017/01/31/introduction-julia-programming-language-features/)
 
-### R - [The R Project for Statistical Computing](http://www.r-project.org/)
+### R
+* [The R Project for Statistical Computing](http://www.r-project.org/)
 * [Awesome R](https://awesome-r.com/) [on GitHub](https://github.com/qinwf/awesome-R)
 * [sparklyr — R interface for Apache Spark](http://spark.rstudio.com/)
   - [blog](https://blog.rstudio.org/2016/09/27/sparklyr-r-interface-for-apache-spark/)
@@ -25,7 +36,8 @@
 * [18 New Must Read Books for Data Scientists on R and Python](https://www.analyticsvidhya.com/blog/2016/10/18-new-must-read-books-for-data-scientists-on-r-and-python/)
 * [R exercises](http://r-exercises.com/)
 
-### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/) (**Ju**lia, **Pyt**hon, **R**)
+### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/)
+* (**Ju**lia, **Pyt**hon, **R**)
 * [27 Jupyter Notebook tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/) | [Jupyter (IPython) notebooks features](http://arogozhnikov.github.io/2016/09/10/jupyter-features.html)
 * [nteract](https://nteract.io/)
   - [Blueprint for nteract](https://medium.com/nteract/nteract-building-on-top-of-jupyter-9cfbccdd4c1d)
@@ -59,4 +71,4 @@
   - [This is the most beautiful data visualization of all time, according to Reddit](https://www.washingtonpost.com/news/wonk/wp/2017/01/05/what-its-like-to-sleep-like-a-baby-visualized-by-a-dad/)
 * [Visdom](https://github.com/facebookresearch/visdom) - A flexible tool for creating, organizing, and sharing visualizations of live, rich data. Supports Torch and Numpy
   - [plotly](https://plot.ly/) - Visualize Data, Together
-  - [display](https://github.com/szym/display) - Lightweight browser-based display server
+  - [display](https://github.com/szym/display) - Lightweight browser-based display server for [Torch](http://torch.ch/)
