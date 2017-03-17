@@ -21,6 +21,15 @@
   - [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
   - [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
   - [Can This 22-year-old Coder Out-Bitcoin Bitcoin?](http://fortune.com/ethereum-blockchain-vitalik-buterin/)
+  - [A Beginner’s Guide to Ethereum](https://medium.com/blockchannel/a-beginners-guide-to-ethereum-5e7e132a854d)
+  - DApps - Decentralized Apps
+    + [Golem](https://golem.network/)
+    + [Gnosis](https://gnosis.pm/)
+    + [Augur](https://augur.net/)
+    + [uPort](http://uport.me/)
+    + [Status](http://status.im/)
+    + [WeTrust](http://wetrust.io/)
+    + [ROSCA](https://rosca.wetrust.io/tutorial)
 * [Hyperledger](http://www.coindesk.com/hyperledger-technical-steering-committee/)
   - http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/ 
 * [Chain](http://chain.com/)
