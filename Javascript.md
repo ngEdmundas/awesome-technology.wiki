@@ -354,6 +354,7 @@
 * [D3.js](http://d3js.org)
   - [Awesome D3](https://github.com/wbkd/awesome-d3)
   - [D3.js Data Visualization Fundamentals](https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals)
+  - [A gentle introduction to D3: how to build a reusable bubble chart](https://medium.freecodecamp.com/a-gentle-introduction-to-d3-how-to-build-a-reusable-bubble-chart-9106dc4f6c46)
   - https://app.pluralsight.com/library/courses/geospatial-mapping-d3
 * [5 open source dashboard tools for visualizing data](https://opensource.com/business/16/11/open-source-dashboard-tools-visualizing-data)
   - [Freeboard](http://freeboard.io/), [Mozaïk](http://mozaik.rocks/), [Dashbuilder](http://dashbuilder.org/), [Grafana](http://grafana.org), [Stashboard](http://www.stashboard.org/)
