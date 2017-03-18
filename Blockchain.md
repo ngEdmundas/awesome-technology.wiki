@@ -21,6 +21,7 @@
   - [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
   - [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
   - [Can This 22-year-old Coder Out-Bitcoin Bitcoin?](http://fortune.com/ethereum-blockchain-vitalik-buterin/)
+  - [“The Flippening” & How I Learned to Stop Loving Bitcoin](https://hackernoon.com/the-flippening-how-i-learned-to-stop-loving-bitcoin-663e5db40707)
   - [A Beginner’s Guide to Ethereum](https://medium.com/blockchannel/a-beginners-guide-to-ethereum-5e7e132a854d)
   - DApps - Decentralized Apps
     + [Golem](https://golem.network/)
