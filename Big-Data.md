@@ -21,6 +21,7 @@
   - [beta](https://datastudio.google.com/)
 * [50+ Data Science, Machine Learning Cheat Sheets, updated](http://www.kdnuggets.com/2016/12/data-science-machine-learning-cheat-sheets-updated.html)
 * [How Big Data Is Going To Change Over The Next Three Years](https://www.forbes.com/sites/paularmstrongtech/2017/03/03/how-big-data-is-going-to-change-over-the-next-three-years/)
+* [I hate Matlab: How an IDE, a language, and a mentality harm](http://neuroplausible.com/matlab)
 
 ### [Julia](http://julialang.org/)
 * [JuliaBox](https://juliabox.org/)
