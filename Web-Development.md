@@ -37,6 +37,11 @@
   - [on GitHub](https://github.com/angular/mobile-toolkit)
 * [Lighthouse](https://developers.google.com/web/tools/lighthouse/) - an open-source, automated tool for improving the quality of your web apps
   - Lighthouse can be run as a Chrome Extension, from the command line, or used programmatically as a Node module
+* [Next-generation web apps for education](https://blogs.windows.com/msedgedev/2017/03/10/progressive-web-apps-education/)
+* [PWA Builder](http://preview.pwabuilder.com/generator)
+  - [App Image Generator](http://appimagegenerator-pre.azurewebsites.net/)
+  - [ManifoldJS](http://www.manifoldjs.com/) - The simplest way to create hosted apps across platforms and devices
+    + [on GitHub](https://github.com/manifoldjs)
 
 ***
 
