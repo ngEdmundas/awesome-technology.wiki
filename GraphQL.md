@@ -30,18 +30,23 @@
   - (part 2/6)](https://blog.hichroma.com/graphql-react-tutorial-part-2-6-d15faafd5a6f) - What we’re building and why we’re building it
 * [scaphold](https://scaphold.io/) - GraphQL Backend as a Service
   - [Launch HN: Scaphold.io (YC W17) – GraphQL Backend as a Service](https://news.ycombinator.com/item?id=13474042)
-* [Grapgcool](https://www.graph.cool/) - Flexible backend platform combining GraphQL + AWS Lambda
-  * [@graphcool](https://twitter.com/graphcool) | [GraphcoolStatus](https://twitter.com/GraphcoolStatus)
+* [Graphcool](https://www.graph.cool/) - Flexible backend platform combining GraphQL + AWS Lambda
+  - [@graphcool](https://twitter.com/graphcool) | [GraphcoolStatus](https://twitter.com/GraphcoolStatus)
+* Full-stack React + GraphQL Tutorial
+  - [Part 1 — the frontend](https://dev-blog.apollodata.com/full-stack-react-graphql-tutorial-582ac8d24e3b): Declarative data fetching and mocking with Apollo
+  - [Part 2—The Server](https://dev-blog.apollodata.com/react-graphql-tutorial-part-2-server-99d0528c7928): Set up a simple GraphQL server in 5 steps
+  - [Alternative Part 2—How to set up a GraphQL backend for Apollo apps with Graphcool](https://blog.graph.cool/how-to-setup-a-graphql-backend-for-apollo-apps-with-graphcool-3c57baca5074)
 * Articles by Jonas Helfer
-  - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8
-  - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807
-  - https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01
-  - https://medium.com/apollo-stack/graphql-explained-5844742f195e
+  - [GraphQL vs. Falcor](https://dev-blog.apollodata.com/graphql-vs-falcor-4f1e9cbf7504)
+  - [Why GraphQL is the future](https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807) - And what it means for you
+  - [How do I GraphQL?](https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01) - Top 3 things to know coming from REST
+  - [GraphQL explained](https://medium.com/apollo-stack/graphql-explained-5844742f195e) - How GraphQL turns a query into a response
+* Articles by Sashko Stubailo
+  - [Power tools for your API](https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78) - How GraphQL enables next-generation developer tools
 * Other articles
-  - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78
-  - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
-  - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu
-  - https://www.youtube.com/watch?v=PHabPhgRUuU
+  - [REST API downfalls, and dawn of GraphQL](https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8) - And getting started with GraphQL today
+  - [The Business Case for GraphQL](https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d) - Making a startup jump in an enterprise environment
+  - [Adopting GraphQL](https://voice.kadira.io/adopting-graphql-2f00dfe0fda2)
   - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
   - [Choosing GraphQL to build Drift’s messaging platform](https://medium.com/drift-engineering/choosing-graphql-to-build-drifts-messaging-platform-8b4310facbc1)
   - [5 benefits of static GraphQL queries](https://medium.com/apollo-stack/5-benefits-of-static-graphql-queries-b7fa90b0b69a)
@@ -51,6 +56,10 @@
     + [GraphQL: The next generation of API design](https://dev-blog.apollodata.com/graphql-the-next-generation-of-api-design-f24b1689756a)
   - [Give it a REST: use GraphQL for your APIs!](https://medium.com/@davidcelis/give-it-a-rest-use-graphql-for-your-apis-40a2761e6336)
   - [GraphQL Concepts Visualized](https://dev-blog.apollodata.com/the-concepts-of-graphql-bc68bd819be3)
+  - [GraphQL as a best practice for modern Angular apps?](https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037) - Angular, meet GraphQL
+  - [From REST to GraphQL](https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b)
+* [Apollo GraphQL on YouTube](https://www.youtube.com/channel/UC0pEW_GOrMJ23l8QcrGdKSw)
+  - [GraphQL server tutorial for Node.js with SQL, MongoDB and REST](https://www.youtube.com/watch?v=PHabPhgRUuU) (video)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [GraphQL Java](https://github.com/graphql-java/graphql-java)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
@@ -62,17 +71,14 @@
   - [A Meteor and RethinkDB Example Using GraphQL](https://github.com/AdamBrodzinski/Meteor-RethinkDB-GraphQL)
 * [Your first GraphQL component](https://medium.com/@abhiaiyer/your-first-graphql-component-ad018e22972c)
 * [Declarative Data Fetching with GraphQL](https://css-tricks.com/declarative-data-fetching-graphql/)
-* Lokka https://github.com/kadirahq/lokka 
-* Reindex https://www.reindex.io 
+* [Lokka](https://github.com/kadirahq/lokka)
+* [Reindex](https://www.reindex.io)
 * [DataLoader](https://github.com/facebook/dataloader)
 * [Dgraph](https://dgraph.io/) - Scalable, Distributed, Low Latency, High Throughput Graph Database (Written in Go)
 * [GraphCMS](https://graphcms.com/) - a GraphQL based Headless Content Management System ([@graph_cms](https://twitter.com/graph_cms))
-* https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037#.4skmxehuw 
-* https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b 
-* https://www.youtube.com/watch?v=S0s935RKKB4 
-* https://voice.kadira.io/adopting-graphql-2f00dfe0fda2 
-* https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b#.5sdd8ltnx 
-* https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux
+* [React London Meetup August 2015, Viktor Charypar, GraphQL at The Financial Times](https://www.youtube.com/watch?v=S0s935RKKB4) (video)
+* [Building Data-driven React Applications with Relay, GraphQL, and Flux](https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux) 3:09
+  - In this course, we create a React.js application on top of an Express.js project on Node.js. We'll have our data stored in MongoDB and exposed with a GraphQL endpoint on the server. For the clients on the frontend, we'll see examples of how to work with data using the Flux pattern first, then using the Relay.js framework. We'll be using Babel and Webpack in this project, and we'll install all our dependencies with npm. The application we will be building is a list of educational resources about React, GraphQL, and Relay. Users can add new resources and browse and search the list.
 * [Use GraphQL to load from any database in your Meteor app](https://blog.meteor.com/use-graphql-to-load-from-any-database-in-your-meteor-app-ab458925da78)
 * [From REST to GraphQL a real world experiment](https://blog.dev-area.net/2017/01/17/from-rest-to-graphql/)
 * [GraphQL Voyager](https://apis.guru/graphql-voyager/)
