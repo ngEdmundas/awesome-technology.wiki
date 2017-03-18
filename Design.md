@@ -278,6 +278,7 @@
     + [Projects and Items](https://code.tutsplus.com/tutorials/getting-started-with-paperjs-projects-and-items--cms-26481)
 * [Visual and Motion Design Work of Ben Mingo](http://abduzeedo.com/visual-and-motion-design-work-ben-mingo)
 * [Align SVG Icons to Text and Say Goodbye to Font Icons](https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4)
+* [Scaling SVG Clipping Paths for CSS Use](http://meyerweb.com/eric/thoughts/2017/02/24/scaling-svg-clipping-paths-for-css-use/)
 
 ***
 
