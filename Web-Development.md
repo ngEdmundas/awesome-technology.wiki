@@ -1,5 +1,6 @@
 ## Table of Contents
 * [Web Development](#web-development)
+* [Progressive Web Apps](#progressive-web-apps)
 * [Service Workers](#service-workers)
 
 ***
@@ -24,6 +25,21 @@
 
 ***
 
+### [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps/)
+* A new way to deliver amazing user experiences on the web
+* [Your First Progressive Web App](https://codelabs.developers.google.com/codelabs/your-first-pwapp/)
+* [How Progressive Web Apps make the Web great again](http://webagility.com/posts/how-progressive-web-apps-make-the-web-great-again)
+* [The offline cookbook](https://jakearchibald.com/2014/offline-cookbook/)
+* [A Selection of Progressive Web Apps](https://pwa.rocks/)
+* [Polymer App Toolbox](https://www.polymer-project.org/2.0/toolbox/) - a collection of components, tools and templates for building Progressive Web Apps with Polymer
+* [Web Starter Kit](https://google.github.io/web-starter-kit/hello-world/)
+* [Angular Mobile Toolkit](https://mobile.angular.io/) - Tools for building progressive web apps with Angular
+  - [on GitHub](https://github.com/angular/mobile-toolkit)
+* [Lighthouse](https://developers.google.com/web/tools/lighthouse/) - an open-source, automated tool for improving the quality of your web apps
+  - Lighthouse can be run as a Chrome Extension, from the command line, or used programmatically as a Node module
+
+***
+
 ### Service Workers
 * [Service Workers: an Introduction](https://developers.google.com/web/fundamentals/getting-started/primers/service-workers)
 * [Service Worker Libraries](https://developers.google.com/web/tools/service-worker-libraries/)
@@ -35,3 +51,5 @@
 * [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer)
   - [JavaScript in parallel](http://50linesofco.de/post/2017-02-06-javascript-in-parallel-web-workers-transferables-and-sharedarraybuffer) (Workers, transferable objects and SharedArrayBuffer)
 * [Getting Started with Service Workers](https://dev.to/tarun_garg2/getting-started-with-service-worker)
+* [Service Worker Recipes](https://github.com/GoogleChrome/samples/tree/gh-pages/service-worker)
+* [Offline Web Applications by Google](https://www.udacity.com/course/offline-web-applications--ud89) - Using IndexedDB & Service Worker (Free Udacity course)
