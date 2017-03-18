@@ -13,6 +13,8 @@
 * [Design for Realtime](https://medium.com/data-in-motion/design-for-realtime-4574ee461481)
   - User experience principles for realtime and reactive systems
 * [The hierarchy of user experience components](https://econsultancy.com/blog/68850-the-hierarchy-of-user-experience-components/)
+* [UX Wireframing: Foundation of Usability](http://design4users.com/2017/03/10/ux-wireframing-foundation-of-usability/)
+* [Design4Users](http://design4users.com/)
 
 ### Lean UX
 * [What is Lean UX?](https://www.oreilly.com/ideas/what-is-lean-ux)
