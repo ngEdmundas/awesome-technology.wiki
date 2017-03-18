@@ -6,8 +6,8 @@
 ***
 
 ### Web Development
-
 * [Awesome Full Stack](https://github.com/kevindeasis/awesome-fullstack)
+* [100+ Free resources for learning Full Stack Web Development](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer)
 * [Master web development with these 9,985 weird tricks](https://hackernoon.com/master-web-development-with-these-9-985-weird-tricks-77c71d1d96f3)
 * [Chrome DevTools](https://developer.chrome.com/devtools)
   - [DevTools Author](http://mikeking.io/devtools-author/)
