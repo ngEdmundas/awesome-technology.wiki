@@ -33,18 +33,18 @@
 * [Grapgcool](https://www.graph.cool/) - Flexible backend platform combining GraphQL + AWS Lambda
   * [@graphcool](https://twitter.com/graphcool) | [GraphcoolStatus](https://twitter.com/GraphcoolStatus)
 * Articles by Jonas Helfer
- - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8
- - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807
- - https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01
- - https://medium.com/apollo-stack/graphql-explained-5844742f195e
+  - https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8
+  - https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807
+  - https://medium.com/apollo-stack/how-do-i-graphql-2fcabfc94a01
+  - https://medium.com/apollo-stack/graphql-explained-5844742f195e
 * Other articles
- - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78
- - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
- - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu
- - https://www.youtube.com/watch?v=PHabPhgRUuU
- - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
- - [Choosing GraphQL to build Drift’s messaging platform](https://medium.com/drift-engineering/choosing-graphql-to-build-drifts-messaging-platform-8b4310facbc1)
- - [5 benefits of static GraphQL queries](https://medium.com/apollo-stack/5-benefits-of-static-graphql-queries-b7fa90b0b69a)
+  - https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78
+  - https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d
+  - https://voice.kadira.io/adopting-graphql-2f00dfe0fda2#.c6rdf5plu
+  - https://www.youtube.com/watch?v=PHabPhgRUuU
+  - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
+  - [Choosing GraphQL to build Drift’s messaging platform](https://medium.com/drift-engineering/choosing-graphql-to-build-drifts-messaging-platform-8b4310facbc1)
+  - [5 benefits of static GraphQL queries](https://medium.com/apollo-stack/5-benefits-of-static-graphql-queries-b7fa90b0b69a)
     + Predictable loading, amazing dev tools, and a common language
   - [Navigating your transition to GraphQL](https://dev-blog.apollodata.com/navigating-your-transition-to-graphql-28a4dfa3acfb?gi=b9d433e62e42) - The GraphQL-First development process
   - [GraphQL Seems Like We Do Not Want To Do The Hard Work Of API Design](http://apievangelist.com/2016/08/30/graphql-seems-like-we-do-not-want-to-do-the-hard-work-of-api-design/)
