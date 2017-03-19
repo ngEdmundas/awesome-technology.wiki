@@ -78,6 +78,7 @@
 * [React Elements VS React Components](https://medium.freecodecamp.com/react-elements-vs-react-components-fdc776705880)
 * [React "Aha" Moments](https://tylermcginnis.com/react-aha-moments/)
 * [Animating 2048 SVG nodes in React, Preact, Inferno, and Vue2 – a side-by-side comparison](https://swizec.com/blog/animating-svg-nodes-react-preact-inferno-vue/swizec/7311)
+* [React Overdrive](https://react-overdrive.now.sh/) - a simple component based API to transition any element to any element
 * [React or Vue: Which Javascript UI Library Should You Be Using?](https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d)
 * [I’m Sticking With React (For Now)](https://hackernoon.com/im-sticking-with-react-for-now-47b792be555d)
 * [Creating Reusable Development Tooling](https://github.com/insin/ad-hoc-reckons/blob/master/CreatingReusableDevelopmentTooling.md#creating-reusable-development-tooling)
