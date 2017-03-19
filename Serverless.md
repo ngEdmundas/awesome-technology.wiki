@@ -48,6 +48,11 @@
   - [Claudia.js](https://claudiajs.com/) - Deploy Node.js projects to AWS Lambda easily
   - [How to claw your way out of AWS Lambda function hell using the power of Docker](https://medium.freecodecamp.com/escaping-lambda-function-hell-using-docker-40b187ec1e48)
   - [Best practices – AWS Lambda function](https://cloudncode.blog/2017/03/02/best-practices-aws-lambda-function/)
+* [AWS Step Functions](https://aws.amazon.com/step-functions/) - Build distributed applications using visual workflows
+  1. Define your Application Visually as a Series of Steps
+  2. Verify Everything is Operating as Intended
+  3. Run and Scale Applications Reliably
+  - [Automating AWS Lambda Function Error Handling with AWS Step Functions](https://aws.amazon.com/blogs/compute/automating-aws-lambda-function-error-handling-with-aws-step-functions/)
 * [AWS Kinesis](https://aws.amazon.com/kinesis/)
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
