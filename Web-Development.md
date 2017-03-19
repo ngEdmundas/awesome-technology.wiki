@@ -42,6 +42,7 @@
   - [App Image Generator](http://appimagegenerator-pre.azurewebsites.net/)
   - [ManifoldJS](http://www.manifoldjs.com/) - The simplest way to create hosted apps across platforms and devices
     + [on GitHub](https://github.com/manifoldjs)
+* [PWA Performance](https://speedcurve.com/blog/pwa-performance/)
 
 ***
 
