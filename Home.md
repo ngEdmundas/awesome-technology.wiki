@@ -47,6 +47,8 @@ This Wiki collects several groups of technology related web resources. It includ
 
 [Hardware](https://github.com/ngEdmundas/awesome-technology/wiki/Hardware)
 
+[Quantum Computing](Quantum-Computing)
+
 ***
 
 Collected and maintained by [Edmundas Mišeikis](https://github.com/ngEdmundas)
