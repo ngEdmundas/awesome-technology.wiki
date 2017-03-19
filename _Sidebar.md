@@ -25,3 +25,4 @@
 * [Design](https://github.com/ngEdmundas/awesome-technology/wiki/Design) | [UX](https://github.com/ngEdmundas/awesome-technology/wiki/UX)
 * [XML](https://github.com/ngEdmundas/awesome-technology/wiki/XML)
 * [Hardware](https://github.com/ngEdmundas/awesome-technology/wiki/Hardware)
+* [Quantum Computing](Quantum-Computing)
