@@ -8,6 +8,7 @@
   - [Open source Blockchain platforms](https://lightrains.com/blogs/opensource-blockchain-platforms)
     + [Eris](https://erisindustries.com/) | [HydraChain](http://hydrachain.com/) | [MultiChain](http://www.multichain.com/) | [OpenChain](https://www.openchain.org/) | [Ethereum Project](https://www.ethereum.org/)
   - [9 Things I Learned Working In Blockchain for 24 months](https://medium.com/@leecocking/9-things-i-learned-working-in-blockchain-for-24-months-cb64b8605780)
+  - [99% of Blockchain Startups Are Bullshit](https://convergence.vc/99-of-blockchain-startups-are-bullshit-4cf11a549895)
 * Bitcoin
   - [Awesome Bitcoin]()
   - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
