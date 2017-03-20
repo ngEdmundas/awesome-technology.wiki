@@ -138,6 +138,7 @@
 
 ### Testing React
 * Facebook [Jest](https://facebook.github.io/jest/) - Painless JAvaScript Testing
+  - [Jest cheat sheet](https://github.com/sapegin/jest-cheat-sheet)
 * Aibnb [Enzyme](http://airbnb.io/enzyme/)
 * [Testing React Components Best Practices](https://medium.com/selleo/testing-react-components-best-practices-2f77ac302d12)
 
