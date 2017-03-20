@@ -6,6 +6,7 @@
 * [Apache Spark](#apache-spark)
 * [Apache Kafka](#apache-kafka)
 * [Apache Solr](#apache-solr)
+* [Sendence Wallaroo](#Sendence-wallaroo)
 * [Visualization](#visualization)
 
 ### Big Data
@@ -64,6 +65,13 @@
 
 ### [Apache Solr](https://lucene.apache.org/solr/)
 * [10 Reasons to Choose Apache Solr Over Elasticsearch](https://dzone.com/articles/10-reasons-to-choose-apache-solr-over-elasticsearc)
+
+### Sendence Wallaroo
+* High-throughput, low-latency, resilient, event-by-event data processing framework
+* [@sendenceeng](https://twitter.com/sendenceeng) - [Sendence](http://www.sendence.com/) Engineering
+* [Hello Wallaroo!](http://engineering.sendence.com/2017/03/hello-wallaroo/)
+
+***
 
 ### Visualization
 * [Metrocosm](http://metrocosm.com/) by [@galka_max](https://twitter.com/galka_max)
