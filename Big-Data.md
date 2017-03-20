@@ -37,6 +37,7 @@
 * [Tutorial: Scalable R on Spark with SparkR, sparklyr and RevoScaleR](http://blog.revolutionanalytics.com/2016/10/tutorial-scalable-r-on-spark.html)
 * [18 New Must Read Books for Data Scientists on R and Python](https://www.analyticsvidhya.com/blog/2016/10/18-new-must-read-books-for-data-scientists-on-r-and-python/)
 * [R exercises](http://r-exercises.com/)
+* [Running R on Amazon Athena](https://aws.amazon.com/blogs/big-data/running-r-on-amazon-athena/)
 
 ### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/)
 * (**Ju**lia, **Pyt**hon, **R**)
