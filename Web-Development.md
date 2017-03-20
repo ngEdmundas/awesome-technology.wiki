@@ -60,3 +60,4 @@
 * [Getting Started with Service Workers](https://dev.to/tarun_garg2/getting-started-with-service-worker)
 * [Service Worker Recipes](https://github.com/GoogleChrome/samples/tree/gh-pages/service-worker)
 * [Offline Web Applications by Google](https://www.udacity.com/course/offline-web-applications--ud89) - Using IndexedDB & Service Worker (Free Udacity course)
+* [Rethinking Offline First sync for Service Workers](https://medium.com/offline-camp/rethinking-offline-first-sync-for-service-workers-da4727b6dee)
