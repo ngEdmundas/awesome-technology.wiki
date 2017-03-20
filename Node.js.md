@@ -38,6 +38,7 @@
 * [Before you bury yourself in packages, learn the Node.js runtime itself](https://medium.freecodecamp.com/before-you-bury-yourself-in-packages-learn-the-node-js-runtime-itself-f9031fbd8b69)
 * [Using Node.js to Interact with Facebook's Graph API](http://lorenstewart.me/2017/03/12/using-node-js-to-interact-with-facebooks-graph-api/)
 * [setImmediate() vs nextTick() vs setTimeout(fn,0) – in depth explanation](http://voidcanvas.com/setimmediate-vs-nexttick-vs-settimeout/)
+* [Requiring modules in Node.js: Everything you need to know](https://medium.freecodecamp.com/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
 
 ***
 
