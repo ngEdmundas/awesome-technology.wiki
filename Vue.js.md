@@ -1,6 +1,7 @@
 
 ### [Vue.js](http://vuejs.org)
 * [Awesome Vue](https://github.com/vuejs/awesome-vue)
+* [Quick Introduction to VueJS](http://www.jomendez.com/2017/03/14/quick-introduction-vuejs/)
 * [Weex: A framework for building Mobile cross-platform UI](https://alibaba.github.io/weex/) by Alibaba
 * [Vue.js Crowdfunding on Patreon](https://www.patreon.com/evanyou)
 * [Why We Chose Vue.js](https://about.gitlab.com/2016/10/20/why-we-chose-vue/) at GitLab
