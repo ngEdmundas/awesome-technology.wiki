@@ -8,7 +8,7 @@ Javascript Desktop Apps
 * [Electron React Boilerplate](https://github.com/chentsulin/electron-react-boilerplate)
 * [Electron Playbook](https://app.pluralsight.com/library/courses/electron-playbook) on Pluralsight
 * [15 Essential Packages to Get Started With Electron](https://nodesource.com/blog/fifteen-essential-packages-to-get-started-with-electron/)
-  - electron-packager electron-builder nuts electron-release-server squirrel-updates-server auto-updater electron-config temp DevTron electron-debug menubar electron-context-menu electron-dl Spectron Electron NodeSchool Workshopper
+  - electron-packager | electron-builder | nuts | electron-release-server | squirrel-updates-server | auto-updater | electron-config | temp | DevTron | electron-debug | menubar | electron-context-menu | electron-dl | Spectron | Electron | NodeSchool | Workshopper
 * [Electron considered harmful](https://drewdevault.com/2016/11/24/Electron-considered-harmful.html)
 * [The web is swallowing the desktop whole and nobody noticed](http://char.gd/web/the-web-is-swallowing-the-desktop/)
 
