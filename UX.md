@@ -15,6 +15,8 @@
 * [The hierarchy of user experience components](https://econsultancy.com/blog/68850-the-hierarchy-of-user-experience-components/)
 * [UX Wireframing: Foundation of Usability](http://design4users.com/2017/03/10/ux-wireframing-foundation-of-usability/)
 * [Design4Users](http://design4users.com/)
+* [UX and UI concentric circle](http://bankai.eu/files/uxui-infographic/uxui-infograph.pdf) (PDF)
+  - [The Elements of UX & UI Visualized](https://medium.com/@bankai_ux/the-elements-of-ux-ui-visualized-5140254a8b76)
 
 ### Lean UX
 * [What is Lean UX?](https://www.oreilly.com/ideas/what-is-lean-ux)
