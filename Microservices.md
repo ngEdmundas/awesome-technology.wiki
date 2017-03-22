@@ -18,6 +18,7 @@
 * [Open API Initiative](https://openapis.org/)
   - [An Open API Initiative Update](https://www.infoq.com/articles/open-api-initiative-update)
   - [The OpenAPI Specification (fka The Swagger Specification)](https://github.com/OAI/OpenAPI-Specification)
+  - [A Visual Guide to What's New in Swagger 3.0](https://blog.readme.io/an-example-filled-guide-to-swagger-3-2/)
 * [Netflix Conductor](https://netflix.github.io/conductor/)
   - [on GitHub](https://github.com/Netflix/conductor)
   - [Netflix Conductor : A microservices orchestrator](http://techblog.netflix.com/2016/12/netflix-conductor-microservices.html)
