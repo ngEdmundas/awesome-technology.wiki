@@ -62,6 +62,7 @@
 
 ### Apache Kafka
 * [Apache Kafka: Online Talk Series](http://www.confluent.io/apache-kafka-talk-series)
+* [Building a distributed Runtime for Interactive Queries in Apache Kafka with Vert.x](https://blog.codecentric.de/en/2017/03/building-a-distributed-runtime-for-interactive-queries-in-apache-kafka-with-vertx/)
 
 ### [Apache Solr](https://lucene.apache.org/solr/)
 * [10 Reasons to Choose Apache Solr Over Elasticsearch](https://dzone.com/articles/10-reasons-to-choose-apache-solr-over-elasticsearc)
