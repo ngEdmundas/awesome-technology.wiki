@@ -23,10 +23,11 @@
   - [Releasing Serverless Framework V.1 & Fundraising](https://serverless.com/blog/releasing-serverless-framework-v1-and-fundraising/)
 * [Serverless Zone](https://serverless.zone/)
 * [The Serverless Cast](http://serverlesscast.io/)
-* https://paul.kinlan.me/serverless-sync-in-web-apps/
+* [Serverless Data Sync in Web Apps with Bit Torrent](https://paul.kinlan.me/serverless-sync-in-web-apps/)
+* [A Short Introduction to Serverless Architecture](https://dzone.com/articles/a-short-introduction-to-serverless-architecture)
 * [Serverless system architecture using AWS, React and Node.js](http://www.bebetterdeveloper.com/coding/architecture/serverless-system-architecture-using-aws.html)
 * [Serverless: Redefining DevOps](https://redmonk.com/fryan/2017/03/02/serverless-redefining-devops/)
-* http://highscalability.com/blog/2016/7/27/economics-may-drive-serverless.html 
+* [Economics May Drive Serverless](http://highscalability.com/blog/2016/7/27/economics-may-drive-serverless.html)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
 * [Why Enterprises Should Care About Serverless Computing](http://www.forbes.com/sites/janakirammsv/2016/10/12/why-enterprises-should-care-about-serverless-computing/)
 * [TNS Guide to Serverless Technologies: The Best of FaaS and BaaS](http://thenewstack.io/guide-serverless-technologies-functions-backends-service/)
