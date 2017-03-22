@@ -1,4 +1,5 @@
 #### Table of Contents
+* [Distill)[#distill]
 * [Machine Intelligence](#machine-intelligence)
 * [AI](#ai)
 * [AGI](#agi)
@@ -7,6 +8,11 @@
 * [Deep Learning](#deep-learning)
 
 ***
+
+### [Distill](http://distill.pub/)
+* [@distillpub](https://twitter.com/distillpub)
+* [Distill: Supporting Clarity in Machine Learning](https://research.googleblog.com/2017/03/distill-supporting-clarity-in-machine.html) by Google Brain Team
+* [Distill](http://colah.github.io/posts/2017-03-Distill/) by Christopher Olah [@ch402](https://twitter.com/ch402)
 
 ### Machine Intelligence
 * [What Are The Differences Between AI, Machine Learning, NLP, And Deep Learning?](https://www.quora.com/What-is-the-difference-between-AI-Machine-Learning-NLP-and-Deep-Learning/answer/Dmitriy-Genzel) by Dmitriy Genzel on Quora ([same on Forbes](http://www.forbes.com/sites/quora/2016/09/23/what-are-the-differences-between-ai-machine-learning-nlp-and-deep-learning/#19ed685f36f0))
