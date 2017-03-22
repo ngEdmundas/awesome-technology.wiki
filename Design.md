@@ -75,6 +75,7 @@
 * [Ultimate Guide to Non-Rectangular Headers (Part 1)](https://codepen.io/ahmadnassri/post/non-rectangular-headers-part-1)
 * [Complexion Reduction: A New Trend In Mobile Design](https://blog.marvelapp.com/complexion-reduction-new-trend-mobile-design/)
 * [The Beauty Of Imperfection In Interface Design](https://www.smashingmagazine.com/2017/03/beauty-imperfection-interface-design/)
+* [Google’s greatest design triumph](https://medium.com/the-design-innovator/google-s-greatest-design-triumph-bf73755687c6)
 
 ***
 
