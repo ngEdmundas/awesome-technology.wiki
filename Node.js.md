@@ -39,6 +39,7 @@
 * [Using Node.js to Interact with Facebook's Graph API](http://lorenstewart.me/2017/03/12/using-node-js-to-interact-with-facebooks-graph-api/)
 * [setImmediate() vs nextTick() vs setTimeout(fn,0) – in depth explanation](http://voidcanvas.com/setimmediate-vs-nexttick-vs-settimeout/)
 * [Requiring modules in Node.js: Everything you need to know](https://medium.freecodecamp.com/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
+* [5 Pitfalls to Avoid When Developing a Node.js Web Application](https://blog.qmo.io/common-problems-when-developing-a-node-js-web-application/)
 
 ***
 
