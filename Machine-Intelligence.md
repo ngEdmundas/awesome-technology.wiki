@@ -1,5 +1,5 @@
 #### Table of Contents
-* [Distill)[#distill]
+* [Distill](#distill]
 * [Machine Intelligence](#machine-intelligence)
 * [AI](#ai)
 * [AGI](#agi)
