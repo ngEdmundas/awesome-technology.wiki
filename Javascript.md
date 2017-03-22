@@ -344,6 +344,7 @@
 * [What is the best Javascript IDE or editor?](https://www.slant.co/topics/1686/~javascript-ide-or-editor)
   - WebStorm, Visual Studio Code, Atom, Sublime Text, Vim, Codeanywhere, Brackets, Neovim, Codenvy, IntelliJ IDEA, NetBeans, Emacs, Cloud9, Microsoft Visual Studio, SourceLair, Light Table, Codelobster, Komodo Edit, Coda 2, Goorm IDE, Eclipse with JSDT, TextMate, Komodo IDE, Zed, BBEdit, Aptana Studio, CodeLite IDE, Chocolat, slap, Kakoune, SlickEdit
 * [Atom](https://atom.io/)
+  - [Supercharge JavaScript development in Atom](https://medium.com/@satya164/supercharged-javascript-development-in-atom-ea034e22eabc)
 * [Nuclide](https://nuclide.io/) by Facebook
   - [on GitHub](https://github.com/facebook/nuclide)
 
