@@ -25,9 +25,14 @@
 * [GraphQL Production Ready](http://graphql.org/blog/production-ready/) 2016-09-14
 * [GraphQL 0.7](https://medium.com/apollo-stack/all-you-need-to-know-about-graphql-js-0-7-921e75dd7fd1)
 * [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
-* GraphQL & React tutorial
-  - (part 1/6)](https://blog.hichroma.com/graphql-react-tutorial-part-1-6-d0691af25858) - A guide to using the latest production-ready tools to build modern apps in 2017
-  - (part 2/6)](https://blog.hichroma.com/graphql-react-tutorial-part-2-6-d15faafd5a6f) - What we’re building and why we’re building it
+* [GraphQL Tutorial - Getting Started](http://www.jobstart.com/posts/graphql-tutorial-getting-started)
+* [GraphQL & React tutorial](https://blog.hichroma.com/graphql-react-tutorial)
+  - [(part 1/6)](https://blog.hichroma.com/graphql-react-tutorial-part-1-6-d0691af25858) - A guide to using the latest production-ready tools to build modern apps in 2017
+  - [(part 2/6)](https://blog.hichroma.com/graphql-react-tutorial-part-2-6-d15faafd5a6f) - What we’re building and why we’re building it
+  - [(part 3/6)](https://blog.hichroma.com/graphql-react-tutorial-part-3-6-fa2c512f5497) - Building wireframes to find components; building out first schema
+  - [(part 4/6)](https://blog.hichroma.com/graphql-react-tutorial-part-4-6-9ad394e3592c) - Using React Storybook and Jest to build components in isolation and parallel
+  - [(part 5/6)](https://blog.hichroma.com/graphql-react-tutorial-part-5-6-ac36b6962a8a) - Combining components into screens and mocking our server
+  - [(part 6/6)](https://blog.hichroma.com/graphql-react-tutorial-part-6-6-4b8219242e14) - Learn to write a simple GraphQL server for our app Taskbox
 * [scaphold](https://scaphold.io/) - GraphQL Backend as a Service
   - [Launch HN: Scaphold.io (YC W17) – GraphQL Backend as a Service](https://news.ycombinator.com/item?id=13474042)
 * [Graphcool](https://www.graph.cool/) - Flexible backend platform combining GraphQL + AWS Lambda
@@ -36,6 +41,7 @@
   - [Part 1 — the frontend](https://dev-blog.apollodata.com/full-stack-react-graphql-tutorial-582ac8d24e3b): Declarative data fetching and mocking with Apollo
   - [Part 2—The Server](https://dev-blog.apollodata.com/react-graphql-tutorial-part-2-server-99d0528c7928): Set up a simple GraphQL server in 5 steps
   - [Alternative Part 2—How to set up a GraphQL backend for Apollo apps with Graphcool](https://blog.graph.cool/how-to-setup-a-graphql-backend-for-apollo-apps-with-graphcool-3c57baca5074)
+  - [Part 3—Tutorial: GraphQL Mutations with React](https://dev-blog.apollodata.com/react-graphql-tutorial-mutations-764d7ec23c15)
 * Articles by Jonas Helfer
   - [GraphQL vs. Falcor](https://dev-blog.apollodata.com/graphql-vs-falcor-4f1e9cbf7504)
   - [Why GraphQL is the future](https://medium.com/apollo-stack/why-graphql-is-the-future-3bec28193807) - And what it means for you
