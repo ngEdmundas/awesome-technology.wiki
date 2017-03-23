@@ -171,6 +171,7 @@
   - DeepMind Lab | [on GitHub](https://github.com/deepmind/lab) | [PDF](DeepMind Lab paper)
     + [Google DeepMind Makes AI Training Platform Publicly Available](https://www.bloomberg.com/news/articles/2016-12-05/google-deepmind-makes-ai-training-platform-publicly-available)
     + [Elon Musk's OpenAI and Google's DeepMind release their AI playgrounds to everyone](http://www.wired.co.uk/article/deepmind-labs-google-code-ai)
+  - [How DeepMind’s Memory Trick Helps AI Learn Faster](https://www.technologyreview.com/s/603868/how-deepminds-memory-trick-helps-ai-learn-faster/)
 * [Google TensorFlow](https://www.tensorflow.org/)
   + [Awesome Tensorflow](https://github.com/jtoy/awesome-tensorflow)
   + [Awesome TensorFlow Implementations](https://github.com/TensorFlowKR/awesome_tensorflow_implementations)
