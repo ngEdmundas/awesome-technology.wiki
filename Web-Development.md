@@ -23,6 +23,8 @@
 * [HTTPLab](https://github.com/gchaincl/httplab) - An interactive web server
   - HTTPLabs let you inspect HTTP requests and forge responses
 * [Understanding JSON Web Tokens (JWT)](https://webuilddesign.com/understanding-json-web-tokens-jwt/)
+* [Loopy](http://ncase.me/loopy/) - A tool for thinking in systems
+  - [on GitHub](https://github.com/ncase/loopy) by NickyCase [@ncasenmare](https://twitter.com/ncasenmare)
 
 ***
 
