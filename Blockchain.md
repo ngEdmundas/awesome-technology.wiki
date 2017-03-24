@@ -1,50 +1,81 @@
-* Awesome lists
-  - https://github.com/igorbarinov/awesome-blockchain
-  - https://github.com/istinspring/awesome-blockchain
-  - https://github.com/Blockchain-DC/awesome-blockchain
-  - https://github.com/cyberFund/awesome-blockchain
-  - https://github.com/McFrankline/Blockchain-stuff
-* Blockchain
-  - [Open source Blockchain platforms](https://lightrains.com/blogs/opensource-blockchain-platforms)
-    + [Eris](https://erisindustries.com/) | [HydraChain](http://hydrachain.com/) | [MultiChain](http://www.multichain.com/) | [OpenChain](https://www.openchain.org/) | [Ethereum Project](https://www.ethereum.org/)
-  - [9 Things I Learned Working In Blockchain for 24 months](https://medium.com/@leecocking/9-things-i-learned-working-in-blockchain-for-24-months-cb64b8605780)
-  - [99% of Blockchain Startups Are Bullshit](https://convergence.vc/99-of-blockchain-startups-are-bullshit-4cf11a549895)
-* Bitcoin
-  - [Awesome Bitcoin]()
-  - https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
-  - [/r/Bitcoin](https://www.reddit.com/r/Bitcoin/) on Reddit
-  - [BCoin](http://bcoin.io/)
-    + [on GitHub](https://github.com/bcoin-org/bcoin)
-    + [Docs](http://bcoin.io/docs/index.html)
-    + [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
-  - [10 Good Reasons To Buy Bitcoin Now](https://medium.com/@Technomage/10-good-reasons-to-buy-bitcoin-now-9c5438893df9)
-* Ethereum
-  - [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
-  - [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
-  - [Can This 22-year-old Coder Out-Bitcoin Bitcoin?](http://fortune.com/ethereum-blockchain-vitalik-buterin/)
-  - [“The Flippening” & How I Learned to Stop Loving Bitcoin](https://hackernoon.com/the-flippening-how-i-learned-to-stop-loving-bitcoin-663e5db40707)
-  - [A Beginner’s Guide to Ethereum](https://medium.com/blockchannel/a-beginners-guide-to-ethereum-5e7e132a854d)
-  - DApps - Decentralized Apps
-    + [Golem](https://golem.network/)
-    + [Gnosis](https://gnosis.pm/)
-    + [Augur](https://augur.net/)
-    + [uPort](http://uport.me/)
-    + [Status](http://status.im/)
-    + [WeTrust](http://wetrust.io/)
-    + [ROSCA](https://rosca.wetrust.io/tutorial)
-* [Hyperledger](https://www.hyperledger.org/) ([Wiki](https://wiki.hyperledger.org/))
-  - [Meet the Technical Minds Behind the Hyperledger Blockchain Project](http://www.coindesk.com/hyperledger-technical-steering-committee/)
-  - [IBM Creates Open-Source Blockchain With Linux and Big Banks](http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/)
-  - [IBM unveils Blockchain as a Service based on open source Hyperledger Fabric technology](https://techcrunch.com/2017/03/19/ibm-unveils-blockchain-as-a-service-based-on-open-source-hyperledger-fabric-technology/)
-  - [Hyperledger Fabric](https://github.com/hyperledger/fabric): Implementation of blockchain technology
-* [Chain](http://chain.com/)
+### Table of Contents
+* [Awesome lists](#awesome-lists)
+* [Blockchain](#blockchain)
+* [Bitcoin](#bitcoin)
+* [Ethereum](#ethereum)
+* [Hyperledger](#hyperledger)
+* [Chain](#chain)
+* [Nasdaq Linq](#nasdaq-linq)
+* [Other](#other)
+* [Articles](#articles)
+
+***
+
+### Awesome lists
+* https://github.com/igorbarinov/awesome-blockchain
+* https://github.com/istinspring/awesome-blockchain
+* https://github.com/Blockchain-DC/awesome-blockchain
+* https://github.com/cyberFund/awesome-blockchain
+* https://github.com/McFrankline/Blockchain-stuff
+
+***
+
+### Blockchain
+* [Open source Blockchain platforms](https://lightrains.com/blogs/opensource-blockchain-platforms)
+  - [Eris](https://erisindustries.com/) | [HydraChain](http://hydrachain.com/) | [MultiChain](http://www.multichain.com/) | [OpenChain](https://www.openchain.org/) | [Ethereum Project](https://www.ethereum.org/)
+* [9 Things I Learned Working In Blockchain for 24 months](https://medium.com/@leecocking/9-things-i-learned-working-in-blockchain-for-24-months-cb64b8605780)
+* [99% of Blockchain Startups Are Bullshit](https://convergence.vc/99-of-blockchain-startups-are-bullshit-4cf11a549895)
+
+***
+
+### Bitcoin
+* [Awesome Bitcoin]()
+* https://app.pluralsight.com/library/courses/bitcoin-decentralized-technology
+* [/r/Bitcoin](https://www.reddit.com/r/Bitcoin/) on Reddit
+* [BCoin](http://bcoin.io/)
+  - [on GitHub](https://github.com/bcoin-org/bcoin)
+  - [Docs](http://bcoin.io/docs/index.html)
+  - [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
+* [10 Good Reasons To Buy Bitcoin Now](https://medium.com/@Technomage/10-good-reasons-to-buy-bitcoin-now-9c5438893df9)
+
+***
+
+### Ethereum
+* [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
+* [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
+* [Can This 22-year-old Coder Out-Bitcoin Bitcoin?](http://fortune.com/ethereum-blockchain-vitalik-buterin/)
+* [“The Flippening” & How I Learned to Stop Loving Bitcoin](https://hackernoon.com/the-flippening-how-i-learned-to-stop-loving-bitcoin-663e5db40707)
+* [A Beginner’s Guide to Ethereum](https://medium.com/blockchannel/a-beginners-guide-to-ethereum-5e7e132a854d)
+* [Post-Bitcoin Technology Has Geeks, Giants, and Hackers Excited](https://www.bloomberg.com/news/articles/2017-03-23/post-bitcoin-technology-has-geeks-giants-and-hackers-excited)
+* DApps - Decentralized Apps
+  - [Golem](https://golem.network/)
+  - [Gnosis](https://gnosis.pm/)
+  - [Augur](https://augur.net/)
+  - [uPort](http://uport.me/)
+  - [Status](http://status.im/)
+  - [WeTrust](http://wetrust.io/)
+  - [ROSCA](https://rosca.wetrust.io/tutorial)
+
+***
+
+### [Hyperledger](https://www.hyperledger.org/)
+* ([Wiki](https://wiki.hyperledger.org/))
+* [Meet the Technical Minds Behind the Hyperledger Blockchain Project](http://www.coindesk.com/hyperledger-technical-steering-committee/)
+* [IBM Creates Open-Source Blockchain With Linux and Big Banks](http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/)
+* [IBM unveils Blockchain as a Service based on open source Hyperledger Fabric technology](https://techcrunch.com/2017/03/19/ibm-unveils-blockchain-as-a-service-based-on-open-source-hyperledger-fabric-technology/)
+* [Hyperledger Fabric](https://github.com/hyperledger/fabric): Implementation of blockchain technology
+
+***
+
+### [Chain](http://chain.com/)
   - [Chain core](http://chain.com/core/)
   - [Chain sandbox](http://chain.com/sandbox/)
   - [Chain Open Standard](http://chain.com/os/)
   - [Visa and Chain introduce new global payments network](https://blog.chain.com/visa-and-chain-introduce-new-global-payments-network-56969a16744d)
     + [Visa Introduces International B2B Payment Solution Built on Chain’s Blockchain Technology](http://pressreleases.visa.com/phoenix.zhtml?c=215693&p=irol-newsarticlePR&ID=2213700)
     + [Visa Taps Blockchain for Cross-Border Payment Plan](http://www.wsj.com/articles/visa-taps-blockchain-for-cross-border-payment-plan-1477050830)
-* Nasdaq Linq
+
+### Nasdaq Linq
   - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
 * [BigchainDB](https://www.bigchaindb.com/) - A Scalable Blockchain Database
   - [on Github](https://github.com/bigchaindb)
@@ -67,6 +98,10 @@
     + [Blockchains for Big Data](https://blog.bigchaindb.com/blockchains-for-big-data-from-data-audit-trails-to-a-universal-data-exchange-cf9956ec58ea) - From Data Audit Trails to a Universal Data Exchange
     + [Blockchains for Artificial Intelligence](https://blog.bigchaindb.com/blockchains-for-artificial-intelligence-ec63b0284984) - From Decentralized Model Exchanges to Model Audit Trails
   - [Docker image](https://store.docker.com/community/images/bigchaindb/bigchaindb)
+
+***
+
+### Other
 * [IPDB](https://ipdb.foundation/) - A new kind of database: everywhere, for everyone
   - [@IPDBFoundation](https://twitter.com/IPDBFoundation)
   - A planetary-scale blockchain database demands new answers to old questions
@@ -82,6 +117,10 @@
 * [Lisk](https://lisk.io/) - Blockchain Applications. Written in JavaScript. Running on Sidechains.
   - [These cofounders live in separate countries and have never even met — and they're trying to create a new kind of money](http://nordic.businessinsider.com/24-year-old-raises-66-million-for-bitcoin-app-store-2016-5/)
 * [Chain of Things](http://www.chainofthings.com/)
+
+***
+
+### Articles
 * [Blockchain, Explained](http://www.businessinsider.com/what-is-blockchain-2016-10)
 * [A Complete Beginner's Guide To Blockchain](http://www.forbes.com/sites/bernardmarr/2017/01/24/a-complete-beginners-guide-to-blockchain/) on Forbes
 * [The Blockchain: Decentralized trust to unlock a decentralized future](https://www.oreilly.com/ideas/the-blockchain-decentralized-trust-to-unlock-a-decentralized-future)
