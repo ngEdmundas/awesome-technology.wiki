@@ -84,3 +84,5 @@
 * [Visdom](https://github.com/facebookresearch/visdom) - A flexible tool for creating, organizing, and sharing visualizations of live, rich data. Supports Torch and Numpy
   - [plotly](https://plot.ly/) - Visualize Data, Together
   - [display](https://github.com/szym/display) - Lightweight browser-based display server for [Torch](http://torch.ch/)
+* [Loopy](http://ncase.me/loopy/) - A tool for thinking in systems
+  - [on GitHub](https://github.com/ncase/loopy) by NickyCase [@ncasenmare](https://twitter.com/ncasenmare)
