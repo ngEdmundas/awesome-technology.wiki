@@ -47,6 +47,7 @@
 * [How I learned React and how you can too](https://medium.com/@sgroff04/how-i-learned-react-and-how-you-can-too-6714a48e984a)
 * [Step by Step Environment Setup of the React Developer – No Legacy, 2016 Standards](http://www.zsoltnagy.eu/step-by-step-environment-setup-of-the-react-developer-no-legacy-2016-standards/)
 * [Comprehensive Beginner’s Guide to ReactJS](http://antjanus.com/blog/web-development-tutorials/front-end-development/comprehensive-beginners-guide-to-reactjs/)
+* [Building Small Apps with React - Cerebro](https://dev.to/brainmaestro/building-small-apps-with-react---cerebro)
 * [How to handle state in React](https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c)
 * [Helpful principles when starting with React](http://ignaciochavez.com/helpful-principles-starting-react/)
 * [Mixins Considered Harmful](https://facebook.github.io/react/blog/2016/07/13/mixins-considered-harmful.html)
