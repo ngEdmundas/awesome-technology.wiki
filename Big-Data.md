@@ -86,3 +86,4 @@
   - [display](https://github.com/szym/display) - Lightweight browser-based display server for [Torch](http://torch.ch/)
 * [Loopy](http://ncase.me/loopy/) - A tool for thinking in systems
   - [on GitHub](https://github.com/ncase/loopy) by NickyCase [@ncasenmare](https://twitter.com/ncasenmare)
+* [Confluent Graphs](http://www.aviz.fr/~bbach/confluentgraphs/)
