@@ -30,6 +30,7 @@
 * A new way to deliver amazing user experiences on the web
 * [Your First Progressive Web App](https://codelabs.developers.google.com/codelabs/your-first-pwapp/)
 * [How Progressive Web Apps make the Web great again](http://webagility.com/posts/how-progressive-web-apps-make-the-web-great-again)
+* [Progressive Web Apps - The Next Step in Responsive Web Design](https://julian.is/article/progressive-web-apps/)
 * [The offline cookbook](https://jakearchibald.com/2014/offline-cookbook/)
 * [A Selection of Progressive Web Apps](https://pwa.rocks/)
 * [Polymer App Toolbox](https://www.polymer-project.org/2.0/toolbox/) - a collection of components, tools and templates for building Progressive Web Apps with Polymer
