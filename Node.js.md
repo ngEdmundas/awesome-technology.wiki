@@ -40,6 +40,7 @@
 * [setImmediate() vs nextTick() vs setTimeout(fn,0) – in depth explanation](http://voidcanvas.com/setimmediate-vs-nexttick-vs-settimeout/)
 * [Requiring modules in Node.js: Everything you need to know](https://medium.freecodecamp.com/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
 * [5 Pitfalls to Avoid When Developing a Node.js Web Application](https://blog.qmo.io/common-problems-when-developing-a-node-js-web-application/)
+* [AWS Lambda Supports Node.js v6.10](https://aws.amazon.com/about-aws/whats-new/2017/03/aws-lambda-supports-node-js-6-10/)
 
 ***
 
