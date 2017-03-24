@@ -153,6 +153,11 @@
 * [Beyond Deep Learning – 3rd Generation Neural Nets](http://www.datasciencecentral.com/profiles/blogs/beyond-deep-learning-3rd-generation-neural-nets)
 * [Command Line Neural Network](https://github.com/hugorut/neural-cli)
 * [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
+* Convolution neural networks
+  - [Part 1](https://blog.acolyer.org/2017/03/20/convolutional-neural-networks-part-1/)
+  - [Part 2](https://blog.acolyer.org/2017/03/21/convolution-neural-nets-part-2/)
+  - [Part 3](https://blog.acolyer.org/2017/03/22/convolution-neural-networks-part-3/)
+* [Recurrent Neural Network models](https://blog.acolyer.org/2017/03/23/recurrent-neural-network-models/)
 
 ***
 
