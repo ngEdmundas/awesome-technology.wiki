@@ -295,6 +295,12 @@
 * [Scientificly](http://scientific.ly/) - A cutting edge platform that uses image recognition + machine learning to connect the relationships between customers and products.
 * [Unanimous A.I.](http://unanimous.ai/) - Harnessing the Power of Swarm Intelligence
   - [UNU](http://unu.ai/) - Think Together
+* [The Curious AI Company](https://thecuriousaicompany.com/) - Unsupervised Machine Learning
+  - [on GitHub](https://github.com/CuriousAI)
+  - [Ladder Networks](https://thecuriousaicompany.com/research/)
+  - [Tagger](https://arxiv.org/abs/1606.06724): Deep Unsupervised Perceptual Grouping
+  - [Ladder Networks technology](https://thecuriousaicompany.com/technology/)
+  - [This cutting edge AI startup from Finland is challenging tech giants and universities alike](http://nordic.businessinsider.com/this-cutting-edge-ai-startup-from-finland-is-challenging-the-tech-giants-and-universities---to-usher-in-the-next-level-of-ai-technology-2017-3/)
 * [Deep Learning and Machine Learning Killer Tools, Libraries, and Apps](https://dzone.com/articles/deep-learning-and-machine-learning-killer-tools-li)
 * [The German Artificial Intelligence Landscape](https://www.linkedin.com/pulse/german-artificial-intelligence-landscape-fabian-j-g-westerheide)
 
