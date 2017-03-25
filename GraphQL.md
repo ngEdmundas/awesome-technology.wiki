@@ -4,6 +4,7 @@
 * [PostGraphQL](#postgraphql)
 * [Relay](#relay)
 * [Cosmic JS](#cosmic-js)
+* [Compose](#compose)
 
 ***
 
