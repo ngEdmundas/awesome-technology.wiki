@@ -310,6 +310,12 @@
 
 ***
 
+### Evolution Strategies
+* [Evolution Strategies as a Scalable Alternative to Reinforcement Learning](https://blog.openai.com/evolution-strategies/)
+  - [Article on arXiv](https://arxiv.org/abs/1703.03864)
+
+***
+
 ### Deep Learning
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
 * [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
