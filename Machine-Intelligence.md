@@ -259,6 +259,9 @@
       * [on GitHub](https://github.com/seominjoon/geosolver)
       * [Interactive Demo](http://geometry.allenai.org/demo/)
       * [G-Aligner](http://geo.dev.allenai.org:8080/vpsel/) - Aligning geometric entities in text and diagram
+* Luna
+  - [This New Species of AI Wants to Be "Superintelligent" When She Grows Up](http://bigthink.com/elise-bohan/the-most-human-ai-youve-never-heard-of-meet-luna)
+  - [Robots Without Borders](http://robotswithoutborders.org/) [on Facebook](https://www.facebook.com/robotswithoutborders/)
 * [Mybridge](https://www.mybridge.co/) - Reading App for Professionals
 * [Fuzzy.ai](https://fuzzy.ai/)
 * [Mezi](http://mezi.com/) - personal assistant for travel
