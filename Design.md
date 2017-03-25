@@ -30,7 +30,7 @@
 * [Awesome Images](https://github.com/heyalexej/awesome-images)
 * [HTML Reference](http://htmlreference.io/) - A free guide to HTML
 * [50 Essential Cheatsheets, Guides & Docs for Web Designers](https://medium.com/wd-tips-tricks/50-essential-cheatsheets-guides-docs-for-web-designers-7e80d78853c1)
-* [Free Typography Resources: The Big List](Getting Started With JSONB in Postgres)
+* [Free Typography Resources: The Big List](http://blog.invisionapp.com/free-typography-resources/)
 * [50 Shades of #FAFAFA](https://medium.com/@jon.moore/fifty-shades-of-fafafa-eaa903e36b9c)
   - [Coolors](https://coolors.co/) - The super fast color schemes generator! by Fabrizio Bianchi [@_fbrz](//twitter.com/_fbrz)
 * [The Ultimate List of Best Free Tools & Resources for Front-End Web Developers](https://medium.com/wd-tips-tricks/the-ultimate-list-of-best-free-tools-resources-for-front-end-web-developers-983c65de3300)
@@ -184,8 +184,7 @@
 ### CSS
 * [Awesome CSS](https://github.com/sotayamashita/awesome-css)
 * [CSS Reference](http://cssreference.io/) - A free visual guide to CSS 
-  - [Learn CSS by Example With CSS Reference
-](https://webdesign.tutsplus.com/tutorials/learn-css-by-example-with-css-reference--cms-28390)
+  - [Learn CSS by Example With CSS Reference](https://webdesign.tutsplus.com/tutorials/learn-css-by-example-with-css-reference--cms-28390)
 * https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
 * http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
 * [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
