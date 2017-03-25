@@ -183,7 +183,7 @@
 
 ### CSS
 * [Awesome CSS](https://github.com/sotayamashita/awesome-css)
-* [CSSReference](http://cssreference.io/) - A free visual guide to CSS by 
+* [CSSReference](http://cssreference.io/) - A free visual guide to CSS 
   - [Learn CSS by Example With CSS Reference
 ](https://webdesign.tutsplus.com/tutorials/learn-css-by-example-with-css-reference--cms-28390)
 * https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
