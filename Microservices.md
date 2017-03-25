@@ -1,3 +1,11 @@
+### Table of Contents
+* [Microservices](#microservices)
+* [Peer-to-Peer](#peer-to-peer]
+* [Pluralsight Courses](#pluralsight-courses)
+
+***
+
+### Microservices
 * [Awesome Microservices](https://github.com/mfornos/awesome-microservices)
 * [Awesome REST](https://github.com/marmelab/awesome-rest)
 * [Awesome API](https://github.com/Kikobeats/awesome-api)
@@ -31,6 +39,9 @@
 * [Building Event-driven Microservices Using CQRS and Serverless](http://www.kennybastani.com/2017/01/building-event-driven-microservices.html)
 * [Migrating to Microservices](https://dzone.com/articles/migrating-to-microservices)
 * [The Two ID Problem](http://tech.trello.com/sync-two-id-problem/)
+* [Microservice Weekly](https://microserviceweekly.com/) by [@microservicely](https://twitter.com/microservicely)
+* [Microservices Weekly](http://www.microservicesweekly.com/) by [@microweekly](https://twitter.com/microweekly)
+
 
 ***
 
