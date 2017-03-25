@@ -25,3 +25,4 @@
 * [Universal React Apollo Example](https://github.com/WeLikeGraphQL/universal-react-apollo-example)
   - [Use of Recompose in Universal React Apollo Example](https://medium.com/welikegraphql/use-of-recompose-in-universal-react-apollo-example-3d1f89bc945b)
 * [Apollo Optics and your GraphQL Server](https://blog.apollodata.com/apollo-optics-and-your-graphql-server-a0689190d99f) - Performance monitoring for Scaphold apps
+* [What’s Next.js for Apollo](https://dev-blog.apollodata.com/whats-next-js-for-apollo-e4dfe835d070) - Universally render your application with Apollo and Next
