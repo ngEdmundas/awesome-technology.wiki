@@ -12,8 +12,7 @@
 
 ***
 
-### GraphQL
-* [GraphQL](http://graphql.org/)
+### [GraphQL](http://graphql.org/)
 * [Awesome GraphQL](https://github.com/chentsulin/awesome-graphql)
 * [The GraphQL Data Query Language: A Resource Guide](https://thenewstack.io/graphql-data-query-language-resource-guide/)
 * [Intro to GraphQL](https://dev-blog.apollodata.com/the-basics-of-graphql-in-5-links-9e1dc4cac055) - The basics of GraphQL in 5 links
