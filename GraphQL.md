@@ -131,3 +131,11 @@
 * [Cosmic JS GraphQL API](https://cosmicjs.com/docs/graphql)
 * [Introducing the GraphQL API](https://cosmicjs.com/blog/introducing-the-graphql-api)
 * [Build a GraphQL API-Powered Portfolio Website](https://hackernoon.com/build-a-graphql-api-powered-portfolio-website-e36eb51cf622)
+
+***
+### Compose
+* Use all the Databases
+  - [Part 1](https://www.compose.com/articles/use-all-the-databases-part-1/)
+  - [Part 2](https://www.compose.com/articles/use-all-the-databases-part-2/)
+    + Resolvers: SQL | Elasticsearch | MongoDB | Redis | REST
+  - [on GitHub](https://github.com/GraphQLGuide/all-the-databases/)
