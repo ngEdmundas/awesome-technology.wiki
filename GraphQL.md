@@ -22,6 +22,7 @@
     + [How to build GraphQL Servers](https://medium.com/apollo-stack/how-to-build-graphql-servers-87587591ded5)
   - [Learn GraphQL](https://learngraphql.com/)
   - [From REST to GraphQL](https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b)
+* [GraphQL Guide](https://graphql.guide/) - an upcoming book
 * [GraphQL Production Ready](http://graphql.org/blog/production-ready/) 2016-09-14
 * [GraphQL 0.7](https://medium.com/apollo-stack/all-you-need-to-know-about-graphql-js-0-7-921e75dd7fd1)
 * [The GitHub GraphQL API](http://githubengineering.com/the-github-graphql-api/)
