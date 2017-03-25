@@ -15,6 +15,8 @@ Table of Contents
 * [Docker Datacenter](http://www.docker.com/products/docker-datacenter)
 * [Docker Flow](https://technologyconversations.com/2016/04/18/docker-flow/)
 * [Docker Introduction](https://tobiastom.name/explains/docker)
+* [Docker: The smart person's guide](http://www.techrepublic.com/article/docker-the-smart-persons-guide/)
+  - This comprehensive guide about Docker, the leading containerization technology, covers the paradigm shift of containers vs. virtualization, as well as why Docker matters for business users
 * [Docker in Production: A History of Failure](https://thehftguy.wordpress.com/2016/11/01/docker-in-production-an-history-of-failure/)
   - [Docker in Production: A retort](http://patrobinson.github.io/2016/11/05/docker-in-production/)
 * [Docker is Actively Harmful to Engineering Organizations](https://www.facebook.com/notes/roy-williams/docker-is-actively-harmful-to-engineering-organizations/10154683962492203/)
