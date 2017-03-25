@@ -28,6 +28,7 @@
 * [Awesome HTML5](https://github.com/diegocard/awesome-html5)
 * [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources)
 * [Awesome Images](https://github.com/heyalexej/awesome-images)
+* [HTML Reference](http://htmlreference.io/) - A free guide to HTML
 * [50 Essential Cheatsheets, Guides & Docs for Web Designers](https://medium.com/wd-tips-tricks/50-essential-cheatsheets-guides-docs-for-web-designers-7e80d78853c1)
 * [Free Typography Resources: The Big List](Getting Started With JSONB in Postgres)
 * [50 Shades of #FAFAFA](https://medium.com/@jon.moore/fifty-shades-of-fafafa-eaa903e36b9c)
@@ -182,6 +183,9 @@
 
 ### CSS
 * [Awesome CSS](https://github.com/sotayamashita/awesome-css)
+* [CSSReference](http://cssreference.io/) - A free visual guide to CSS by 
+  - [Learn CSS by Example With CSS Reference
+](https://webdesign.tutsplus.com/tutorials/learn-css-by-example-with-css-reference--cms-28390)
 * https://speckyboy.com/2016/07/13/css-libraries-frameworks-tools-2016/ 
 * http://code.tutsplus.com/tutorials/purecss-offers-an-intriguing-alternative-to-bootstrap--cms-25176
 * [How to make HTML disappear completely](https://medium.freecodecamp.com/how-to-disappear-completely-2f23ddb14835)
