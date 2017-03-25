@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Microservices](#microservices)
-* [Peer-to-Peer](#peer-to-peer]
+* [Peer-to-Peer](#peer-to-peer)
 * [Pluralsight Courses](#pluralsight-courses)
 
 ***
