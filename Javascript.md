@@ -101,6 +101,7 @@
 * [HTTP/2 Server Push and Service Workers: The Perfect Partnership](https://24ways.org/2016/http2-server-push-and-service-workers/)
 * [How JavaScript’s Reduce method works, when to use it, and some of the cool things it can do](https://medium.freecodecamp.com/reduce-f47a7da511a9)
 * [Interview Algorithm Questions in Javascript() {...}](https://github.com/kennymkchan/interview-questions-in-javascript)
+* [7 JavaScript Libraries for Dashboards](https://techshard.com/2017/03/19/7-javascript-libraries-for-dashboards/)
 
 ***
 
