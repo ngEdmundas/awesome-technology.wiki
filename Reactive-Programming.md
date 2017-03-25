@@ -62,6 +62,9 @@ Reactive Programming
 * [Why I think Elm is the Future of Front End Development](https://medium.com/@rgoomar/why-i-think-elm-is-the-future-of-front-end-development-21e9b091fa05)
 * [Elm and Phoenix/Elixir in Production for France TV](http://vincent.jousse.org/en/tech/elm-phoenix-elixir-production/)
 * [Make Your Web Front-end Reliable with Elm](https://www.toptal.com/front-end/make-web-front-end-reliable-with-elm)
+* Elm by [James Kolce](https://jameskolce.com/) [@jameskolce](https://twitter.com/jameskolce) [GitHub](https://github.com/jameskolce)
+  - Part 1: [Why Elm? (And How To Get Started With It)](https://css-tricks.com/elm-get-started/)
+  - Part 2: [Introduction to The Elm Architecture and How to Build our First Application](https://css-tricks.com/introduction-elm-architecture-build-first-application/)
 
 ***
 
