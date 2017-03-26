@@ -163,6 +163,7 @@
 ***
 
 ### Software
+* [Artificial Intelligence Software on SourceForge](https://sourceforge.net/directory/science-engineering/ai/)
 * [Advanced Machine Learning with Basic Excel](http://www.datasciencecentral.com/profiles/blogs/advanced-machine-learning-with-basic-excel)
 * [IBM Watson](http://www.ibm.com/watson/)
   - [Watson Developer Cloud](http://www.ibm.com/watson/developercloud/)
@@ -263,8 +264,11 @@
 * Luna
   - [This New Species of AI Wants to Be "Superintelligent" When She Grows Up](http://bigthink.com/elise-bohan/the-most-human-ai-youve-never-heard-of-meet-luna)
   - [Robots Without Borders](http://robotswithoutborders.org/) [on Facebook](https://www.facebook.com/robotswithoutborders/)
+  - [Arana Interactive](https://www.facebook.com/aranainteractive) on Facebook
   - [Interview with Luis Arana](http://futureculturemagazine.blogspot.lt/p/interview-with-luis-arana.html)
   - [Luis Arana channel on YouTube](https://www.youtube.com/channel/UCIWial-yhlnZ8A00uNRuq4A)
+  - [Luis Arana on GitHub](https://github.com/luisarana)
+  - [Luis Arana on Quora](https://www.quora.com/profile/Luis-Arana)
 * [Mybridge](https://www.mybridge.co/) - Reading App for Professionals
 * [Fuzzy.ai](https://fuzzy.ai/)
 * [Mezi](http://mezi.com/) - personal assistant for travel
