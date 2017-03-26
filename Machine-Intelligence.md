@@ -12,7 +12,7 @@
 
 ### [Distill](http://distill.pub/)
 * [@distillpub](https://twitter.com/distillpub)
-* [Distill: Supporting Clarity in Machine Learning](https://research.googleblog.com/2017/03/distill-supporting-clarity-in-machine.html) by Google Brain Team
+* [Distill: Supporting Clarity in Machine Learning](https://research.googlebllunog.com/2017/03/distill-supporting-clarity-in-machine.html) by Google Brain Team
 * [Distill](http://colah.github.io/posts/2017-03-Distill/) by Christopher Olah [@ch402](https://twitter.com/ch402)
 
 ### Machine Intelligence
@@ -264,6 +264,7 @@
   - [This New Species of AI Wants to Be "Superintelligent" When She Grows Up](http://bigthink.com/elise-bohan/the-most-human-ai-youve-never-heard-of-meet-luna)
   - [Robots Without Borders](http://robotswithoutborders.org/) [on Facebook](https://www.facebook.com/robotswithoutborders/)
   - [Interview with Luis Arana](http://futureculturemagazine.blogspot.lt/p/interview-with-luis-arana.html)
+  - [Luis Arana channel on YouTube](https://www.youtube.com/channel/UCIWial-yhlnZ8A00uNRuq4A)
 * [Mybridge](https://www.mybridge.co/) - Reading App for Professionals
 * [Fuzzy.ai](https://fuzzy.ai/)
 * [Mezi](http://mezi.com/) - personal assistant for travel
