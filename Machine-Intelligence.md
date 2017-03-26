@@ -5,6 +5,7 @@
 * [AGI](#agi)
 * [Neural Networks](#neural-networks)
 * [Software](#software)
+* [Evolution Strategies](#evolution-strategies)
 * [Deep Learning](#deep-learning)
 
 ***
