@@ -233,6 +233,8 @@
   - Angular 2 > Angular
   - [Top 10 JavaScript Frameworks for Modern Web Apps](https://javascriptwebentwicklung.wordpress.com/2016/11/22/javascript-web-app-development/)
     + Angular, React, Ember, Aurelia, Meteor, Backbone, Polymer, Knockout, Vue, Mercury
+  - [Javascript Frameworks: A futile attempt at objectivity](https://medium.com/@mattburgess/javascript-frameworks-a-futile-attempt-at-objectivity-adf6e75d2fbe) - A personal view of the current state of JavaScript frameworks
+    + Angular 1 |  Angular 2 | Aurelia | Ember | Meteor | React | Vue
 * [Where are JavaScript frameworks going in 2017?](http://blog.debugme.eu/javascript-frameworks-libraries-2017/)
 * [Front-End Tooling Trends for 2017](https://www.sitepoint.com/front-end-tooling-trends-2017/)
 * [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (Node, NPM, Yarn, ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
