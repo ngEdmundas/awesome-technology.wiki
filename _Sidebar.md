@@ -8,7 +8,7 @@
 * [Reactive Programming](Reactive-Programming)
   - [React](React) | [React Native](React-Native)
     + [Redux](Redux)
-  - [Cycle.js](Cycle.js)
+  - [Cycle.js](Cycle.js) | [Marko](Marko)
   - [GraphQL](GraphQL) | [Apollo](Apollo)
 * [Javascript](Javascript) | [JS on Desktop](JS-on-Desktop)
   - [Node.js](Node.js)
