@@ -66,6 +66,7 @@
 * [Async](https://github.com/tc39/proposal-async-iteration)
   - [Async Functions](https://tc39.github.io/ecmascript-asyncawait/) - Stage 3 Draft
   - [JavaScript Will Finally Get Proper Asynchronous Programming](http://thenewstack.io/async-officially-coming-javascript-year/)
+  - [6 Reasons Why JavaScript’s Async/Await Blows Promises Away (Tutorial)](https://medium.com/@mgaafar/6-reasons-why-javascripts-async-await-blows-promises-away-tutorial-c7ec10518dd9)
 * [Streams API](https://www.w3.org/TR/2013/WD-streams-api-20130214/)
 * Fetch API
   - [How to Use the JavaScript Fetch API to Get Data](https://scotch.io/tutorials/how-to-use-the-javascript-fetch-api-to-get-data)
