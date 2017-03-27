@@ -6,46 +6,45 @@ This Wiki collects several groups of technology related web resources. It includ
 
 [Awesome Resources](https://github.com/lyfeyaj/awesome-resources) | [Awesome Style Guide](https://github.com/kciter/awesome-style-guide) | [Awesome YouTube Channels](https://github.com/epoyraz/Awesome-Youtube-Channels)
 
-[Containers](https://github.com/ngEdmundas/awesome-technology/wiki/Containers) | [Docker](https://github.com/ngEdmundas/awesome-technology/wiki/Docker)
+[Containers](Containers) | [Docker](Docker)
 
-[Cloud](https://github.com/ngEdmundas/awesome-technology/wiki/Cloud) | [Serverless](https://github.com/ngEdmundas/awesome-technology/wiki/Serverless)
+[Cloud](Cloud) | [Serverless](Serverless)
 
-[Microservices](https://github.com/ngEdmundas/awesome-technology/wiki/Microservices)
+[Microservices](Microservices)
 
-[Self Hosting](https://github.com/ngEdmundas/awesome-technology/wiki/Self-hosting)
+[Self Hosting](Self-hosting)
 
-[Reactive Programming](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Programming)
-- [React](https://github.com/ngEdmundas/awesome-technology/wiki/React) | [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
+[Reactive Programming](Reactive-Programming)
+* [React](React) | [React Native](React-Native)
+  - [Redux](Redux)
+* [Cycle.js](Cycle.js) | [Marko](Marko)
+* [GraphQL](GraphQL) | [Apollo](Apollo)
 
-  + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
-- [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
-- [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
+[Javascript](Javascript) | [JS on Desktop](JS-on-Desktop)
+* [Node.js](Node.js)
+* [Meteor](Meteor) | [Vue.js](Vue.js)
 
-[Javascript](https://github.com/ngEdmundas/awesome-technology/wiki/Javascript) | [JS on Desktop](https://github.com/ngEdmundas/awesome-technology/wiki/JS-on-Desktop)
-* [Node.js](https://github.com/ngEdmundas/awesome-technology/wiki/Node.js)
-* [Meteor](https://github.com/ngEdmundas/awesome-technology/wiki/Meteor) | [Vue.js](https://github.com/ngEdmundas/awesome-technology/wiki/Vue.js)
+[Databases](Databases)
+* [RethinkDB](RethinkDB) | [GUN](GUN)
 
-[Databases](https://github.com/ngEdmundas/awesome-technology/wiki/Databases)
-* [RethinkDB](https://github.com/ngEdmundas/awesome-technology/wiki/RethinkDB) | [GUN](https://github.com/ngEdmundas/awesome-technology/wiki/GUN)
+[Machine Intelligence](Machine-Intelligence)
 
-[Machine Intelligence](https://github.com/ngEdmundas/awesome-technology/wiki/Machine-Intelligence)
+[Blockchain](Blockchain)
 
-[Blockchain](https://github.com/ngEdmundas/awesome-technology/wiki/Blockchain)
+[Big Data](Big-Data) | [Open Data](Open-Data)
 
-[Big Data](https://github.com/ngEdmundas/awesome-technology/wiki/Big-Data) | [Open Data](https://github.com/ngEdmundas/awesome-technology/wiki/Open-Data)
+[Java](Java)
+* [Java Microframeworks](Java-Microframeworks)
 
-[Java](https://github.com/ngEdmundas/awesome-technology/wiki/Java)
-* [Java Microframeworks](https://github.com/ngEdmundas/awesome-technology/wiki/Java-Microframeworks)
+[Eve](Eve)
 
-[Eve](https://github.com/ngEdmundas/awesome-technology/wiki/Eve)
+[Web Dev](Web-Development) | [Real-time](Real-time)
 
-[Web Dev](https://github.com/ngEdmundas/awesome-technology/wiki/Web-Development) | [Real-time](https://github.com/ngEdmundas/awesome-technology/wiki/Real-time)
+[Design](Design) | [UX](UX)
 
-[Design](https://github.com/ngEdmundas/awesome-technology/wiki/Design) | [UX](https://github.com/ngEdmundas/awesome-technology/wiki/UX)
+[XML](XML)
 
-[XML](https://github.com/ngEdmundas/awesome-technology/wiki/XML)
-
-[Hardware](https://github.com/ngEdmundas/awesome-technology/wiki/Hardware)
+[Hardware](Hardware)
 
 [Quantum Computing](Quantum-Computing)
 
