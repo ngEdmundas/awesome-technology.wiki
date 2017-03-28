@@ -326,7 +326,7 @@
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
 * [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
 * [Awesome Deep Learning Papers](https://github.com/terryum/awesome-deep-learning-papers)
-* [Awesome Deep Learning for Computer Vision](https://github.com/kjw0612/awesome-deep-vision)
+* [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision)
 * [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
 * [Awesome NLP](https://github.com/keonkim/awesome-nlp)
 * [Getting Up to Speed on Deep Learning](https://medium.com/the-mission/getting-up-to-speed-on-deep-learning-20-resources-efec21e0aaf9) - 2016-04-28 on [The Mission](https://medium.com/the-mission) Medium blog by Isaac Madan
@@ -339,7 +339,7 @@
   - [September, Part 2, and October, Part 1](https://medium.com/the-mission/up-to-speed-on-deep-learning-september-part-2-and-october-part-1-d72d7e5df1ea) - 2016-10-17
   - [November Update](https://medium.com/the-mission/up-to-speed-on-deep-learning-november-update-c93663b59923)
 * [Why Deep Learning is Suddenly Changing Your Life?](http://fortune.com/ai-artificial-intelligence-deep-machine-learning/)
-* http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html#.V48yso8COzy.linkedin?platform=hootsuite 
+* [How to Start Learning Deep Learning](http://www.kdnuggets.com/2016/07/start-learning-deep-learning.html)
 * [Cloud based Deep Learning](http://spectrum.ieee.org/computing/software/now-you-too-can-buy-cloudbased-deep-learning)
 * [Machine Learning: Foundations](http://hackaday.com/2016/11/02/machine-learning-foundations/)
 * [Machine Learning and Data Science Resources You Should Know About](https://www.linkedin.com/pulse/machine-learning-data-science-resources-you-should-know-elise-breda)
