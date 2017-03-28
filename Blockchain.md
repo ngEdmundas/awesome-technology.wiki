@@ -25,6 +25,8 @@
   - [Eris](https://erisindustries.com/) | [HydraChain](http://hydrachain.com/) | [MultiChain](http://www.multichain.com/) | [OpenChain](https://www.openchain.org/) | [Ethereum Project](https://www.ethereum.org/)
 * [9 Things I Learned Working In Blockchain for 24 months](https://medium.com/@leecocking/9-things-i-learned-working-in-blockchain-for-24-months-cb64b8605780)
 * [99% of Blockchain Startups Are Bullshit](https://convergence.vc/99-of-blockchain-startups-are-bullshit-4cf11a549895)
+* [Say Hello to the Multi-Blockchain Business Model](http://www.coindesk.com/say-hello-multi-blockchain-business-model/)
+* [Blockchain Design Principles](https://medium.com/design-ibm/blockchain-design-principles-599c5c067b6e) from Design at IBM
 
 ***
 
@@ -37,6 +39,7 @@
   - [Docs](http://bcoin.io/docs/index.html)
   - [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
 * [10 Good Reasons To Buy Bitcoin Now](https://medium.com/@Technomage/10-good-reasons-to-buy-bitcoin-now-9c5438893df9)
+* [On the emerging consensus regarding Bitcoin’s block size limit: insights from my visit with Coinbase and Bitpay](https://medium.com/@peter_r/on-the-emerging-consensus-regarding-bitcoins-block-size-limit-insights-from-my-visit-with-2348878a16d8) - “The upgrade to larger blocks must be decisive and absolute.”
 
 ***
 
