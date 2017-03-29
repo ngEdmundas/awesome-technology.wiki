@@ -50,6 +50,7 @@
 * [“The Flippening” & How I Learned to Stop Loving Bitcoin](https://hackernoon.com/the-flippening-how-i-learned-to-stop-loving-bitcoin-663e5db40707)
 * [A Beginner’s Guide to Ethereum](https://medium.com/blockchannel/a-beginners-guide-to-ethereum-5e7e132a854d)
 * [Post-Bitcoin Technology Has Geeks, Giants, and Hackers Excited](https://www.bloomberg.com/news/articles/2017-03-23/post-bitcoin-technology-has-geeks-giants-and-hackers-excited)
+* [Synergy in Ethereum](https://medium.com/@codetractio/synergy-in-ethereum-52eb8fd6fa2e)
 * DApps - Decentralized Apps
   - [Golem](https://golem.network/)
   - [Gnosis](https://gnosis.pm/)
