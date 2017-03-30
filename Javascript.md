@@ -55,6 +55,7 @@
 * [What programming language should you learn first? ʇdıɹɔsɐʌɐɾ :ɹǝʍsuɐ](https://medium.freecodecamp.com/what-programming-language-should-i-learn-first-ʇdıɹɔsɐʌɐɾ-ɹǝʍsuɐ-19a33b0a467d)
 * [Who said javascript was easy ?](https://hackernoon.com/who-said-javascript-easy-f4a1d5b399b8)
 * [The top rising JavaScript trends to watch in 2017](https://medium.com/@ryanchartrand/the-top-rising-javascript-trends-to-watch-in-2017-86d8e87db3b3)
+* [Useful JS functions you aren't using: Array.map](https://dev.to/aeiche/useful-js-functions-you-arent-using-arraymap)
 * [Different ways to debug JavaScript code](https://medium.com/@sandeep.scet/different-ways-to-debug-javascript-code-579e7f58cf10)
   - alert(), Breakpoints, debugger;, Object.observe(), debug(), monitor(), monitorEvents()
  - console.*(): assert, clear, count, debug, dir, dirxml, error, group, groupCollapsed, groupEnd, info, log, profile, profileEnd, time, timeEnd, timeStamp, trace, warn
@@ -193,6 +194,7 @@
   - [Webpack Performance Budgets](https://medium.com/webpack/webpack-performance-budgets-13d4880fbf6d)
   - [A Guide to Managing Webpack Dependencies](https://www.toptal.com/javascript/a-guide-to-managing-webpack-dependencies)
   - [🚀 webpack 2 and beyond 🚀](https://medium.com/webpack/webpack-2-and-beyond-40520af9067f)
+  - [Webpack is your Achilles’ heel](https://medium.com/@jhabdas/webpack-is-your-achilles-heel-d3cd80821a4f) - And it’s slowing you down
 * [Yarn](https://yarnpkg.com/) - a collaboration between Facebook, Exponent, Google, and Tilde
   - [on GitHub](https://github.com/yarnpkg/yarn)
   - [@yarnpkg](https://twitter.com/yarnpkg|)
