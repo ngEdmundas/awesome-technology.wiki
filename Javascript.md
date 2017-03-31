@@ -104,6 +104,7 @@
 * [How JavaScript’s Reduce method works, when to use it, and some of the cool things it can do](https://medium.freecodecamp.com/reduce-f47a7da511a9)
 * [Interview Algorithm Questions in Javascript() {...}](https://github.com/kennymkchan/interview-questions-in-javascript)
 * [7 JavaScript Libraries for Dashboards](https://techshard.com/2017/03/19/7-javascript-libraries-for-dashboards/)
+* [12 Extremely Useful Hacks for JavaScript](https://hackernoon.com/12-extremely-useful-hacks-for-javascript-278567de2706)
 
 ***
 
