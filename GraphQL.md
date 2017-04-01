@@ -52,7 +52,8 @@
   - [Power tools for your API](https://medium.com/apollo-stack/power-tools-for-your-api-42529706ae78) - How GraphQL enables next-generation developer tools
 * Other articles
   - [REST API downfalls, and dawn of GraphQL](https://medium.com/@ottovw/rest-api-downfalls-and-dawn-of-graphql-dd00991a0eb8) - And getting started with GraphQL today
-  - [The Business Case for GraphQL](https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d) - Making a startup jump in an enterprise environment
+  - [The Business Case for GraphQL](https://medium.com/apollo-stack/the-business-case-for-graphql-cc7a2b93148d) 
+  - Making a startup jump in an enterprise environment
   - [Adopting GraphQL](https://voice.kadira.io/adopting-graphql-2f00dfe0fda2)
   - [Why I believe GraphQL will come to replace REST](https://dev.to/reactiveconf/why-i-believe-graphql-will-come-to-replace-rest)
   - [Choosing GraphQL to build Drift’s messaging platform](https://medium.com/drift-engineering/choosing-graphql-to-build-drifts-messaging-platform-8b4310facbc1)
@@ -65,6 +66,7 @@
   - [GraphQL Concepts Visualized](https://dev-blog.apollodata.com/the-concepts-of-graphql-bc68bd819be3)
   - [GraphQL as a best practice for modern Angular apps?](https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037) - Angular, meet GraphQL
   - [From REST to GraphQL](https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b)
+  - [Designing GraphQL Mutations](https://dev-blog.apollodata.com/designing-graphql-mutations-e09de826ed97) - Design principles for building effective GraphQL mutation systems that can evolve over time
 * [Apollo GraphQL on YouTube](https://www.youtube.com/channel/UC0pEW_GOrMJ23l8QcrGdKSw)
   - [GraphQL server tutorial for Node.js with SQL, MongoDB and REST](https://www.youtube.com/watch?v=PHabPhgRUuU) (video)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
