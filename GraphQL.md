@@ -92,6 +92,7 @@
   - [on GitHub](https://github.com/APIs-guru/graphql-voyager)
 * [GraphQL vs REST comparison - Is This Solution from Facebook Worth Taking the Risk?](https://www.netguru.co/blog/grapghql-vs-rest)
 * [Is GraphQL The End of REST Style APIs?](http://nordicapis.com/is-graphql-the-end-of-rest-style-apis/)
+* [Is GraphQL the Next Frontier for Web APIs?](https://brandur.org/api-paradigms)
 
 ***
 
