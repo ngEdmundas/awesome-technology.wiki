@@ -112,6 +112,7 @@
   - #9 The store is the component’s servant
   - #10 Importing components without relative paths
 * [Marko vs React: An In-depth Look](https://medium.com/@psteeleidem/marko-vs-react-an-in-depth-look-767de0a5f9a6)
+* [React Styleguidist 5](https://hackernoon.com/react-styleguidist-5-bf399305e34d)
 
 ***
 
