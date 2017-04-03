@@ -319,6 +319,7 @@
 ### Evolution Strategies
 * [Evolution Strategies as a Scalable Alternative to Reinforcement Learning](https://blog.openai.com/evolution-strategies/)
   - [Article on arXiv](https://arxiv.org/abs/1703.03864) ([PDF](https://arxiv.org/pdf/1703.03864.pdf))
+  - [Evolution Strategies: Almost Embarrassingly Parallel Optimization](http://www.inference.vc/evolutionary-strategies-embarrassingly-parallelizable-optimization/)
 
 ***
 
