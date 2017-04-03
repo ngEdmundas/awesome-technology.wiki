@@ -27,6 +27,7 @@
 * [99% of Blockchain Startups Are Bullshit](https://convergence.vc/99-of-blockchain-startups-are-bullshit-4cf11a549895)
 * [Say Hello to the Multi-Blockchain Business Model](http://www.coindesk.com/say-hello-multi-blockchain-business-model/)
 * [Blockchain Design Principles](https://medium.com/design-ibm/blockchain-design-principles-599c5c067b6e) from Design at IBM
+* [How to profit from the blockchain tech stack](https://venturebeat.com/2017/04/02/how-to-profit-from-the-blockchain-tech-stack/)
 
 ***
 
