@@ -63,6 +63,7 @@
 * [SCOUT](https://www.scout.ai/) [@join_scout](http://www.twitter.com/join_scout)
   - Scout combines science fiction and journalism to bring you weekly online dispatches on the future of technology
   - [The Rise of the Weaponized AI Propaganda Machine](https://www.scout.ai/story/the-rise-of-the-weaponized-ai-propaganda-machine) ([on Medium](https://medium.com/join-scout/the-rise-of-the-weaponized-ai-propaganda-machine-86dac61668b))
+* [News in AI and machine learning](https://hackernoon.com/ai-newsletter-issue18-6dfd07ddedeb) - 2017-01-19/03-28
 
 ***
 
