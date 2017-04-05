@@ -47,12 +47,16 @@
 
 ### Ethereum
 * [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
+* Enterprise Ethereum Alliance
+  - [Enterprise Ethereum Alliance Officially Launches](https://www.ethnews.com/enterprise-ethereum-alliance-officially-launches)
+  - [The Possibilities and the Enterprise Ethereum Alliance](https://medium.com/@SingularDTV/the-possibilities-and-the-enterprise-ethereum-alliance-3a11693399d2)
 * [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
 * [Can This 22-year-old Coder Out-Bitcoin Bitcoin?](http://fortune.com/ethereum-blockchain-vitalik-buterin/)
 * [“The Flippening” & How I Learned to Stop Loving Bitcoin](https://hackernoon.com/the-flippening-how-i-learned-to-stop-loving-bitcoin-663e5db40707)
 * [A Beginner’s Guide to Ethereum](https://medium.com/blockchannel/a-beginners-guide-to-ethereum-5e7e132a854d)
 * [Post-Bitcoin Technology Has Geeks, Giants, and Hackers Excited](https://www.bloomberg.com/news/articles/2017-03-23/post-bitcoin-technology-has-geeks-giants-and-hackers-excited)
 * [Synergy in Ethereum](https://medium.com/@codetractio/synergy-in-ethereum-52eb8fd6fa2e)
+* [I’m not worried about Bitcoin Unlimited, but I am losing sleep over Ethereum](https://medium.com/@tuurdemeester/im-not-worried-about-bitcoin-unlimited-but-i-am-losing-sleep-over-ethereum-b5251c54e66d)
 * DApps - Decentralized Apps
   - [Golem](https://golem.network/)
   - [Gnosis](https://gnosis.pm/)
