@@ -56,6 +56,12 @@
   - [repmgr](http://repmgr.org/) - Replication Manager for PostgreSQL clusters
   - [Is PostgreSQL good enough?](http://renesd.blogspot.lt/2017/02/is-postgresql-good-enough.html)
   - [Getting Started With JSONB in Postgres](http://www.craigkerstiens.com/2017/03/12/getting-started-with-jsonb-in-postgres/)
+* [TimescaleDB](http://www.timescale.com/) - An open-source time-series database optimized for fast ingest and complex queries
+  - [on GitHub](https://github.com/timescale/timescaledb/)
+  - [PDF](http://www.timescaledb.com/papers/timescaledb.pdf)
+  - [How it works](http://www.timescale.com/how-it-works.html)
+  - [When Boring is Awesome: Building a scalable time-series database on PostgreSQL](https://blog.timescale.com/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2)
+  - [Hacker News](https://news.ycombinator.com/item?id=14035416)
 * MySQL, MariaDB, Percona
   - [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql)
   - [MariaDB](https://mariadb.org/)
