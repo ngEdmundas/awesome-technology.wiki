@@ -329,6 +329,10 @@
 ***
 
 ### Frameworks
+* Ember/GlimmerJS
+  - [Ember](https://emberjs.com/) ([on GitHub](https://github.com/emberjs/ember.js))
+  - [Glimmer](https://glimmerjs.com/) ([on GitHub](https://github.com/glimmerjs/))
+  - [Why I’m excited about GlimmerJS](https://hackernoon.com/why-im-excited-about-glimmerjs-3631bd0c95c4)
 * [Inferno](https://github.com/trueadm/inferno/tree/dev)
   - [nferno - Blazing fast, React-like UI library - Interview with Dominic Gannaway](http://survivejs.com/blog/inferno-interview/)
 * tabris.js, Fuse, NativeScript
