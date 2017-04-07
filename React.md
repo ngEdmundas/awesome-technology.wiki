@@ -113,6 +113,7 @@
   - #10 Importing components without relative paths
 * [Marko vs React: An In-depth Look](https://medium.com/@psteeleidem/marko-vs-react-an-in-depth-look-767de0a5f9a6)
 * [React Styleguidist 5](https://hackernoon.com/react-styleguidist-5-bf399305e34d)
+* [Simple React Development in 2017](https://hackernoon.com/simple-react-development-in-2017-113bd563691f)
 
 ***
 
