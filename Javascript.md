@@ -139,6 +139,7 @@
 * [Polyfills: everything you ever wanted to know, or maybe a bit less](https://hackernoon.com/polyfills-everything-you-ever-wanted-to-know-or-maybe-a-bit-less-7c8de164e423)
 * [The Evolution Of Asynchronous JavaScript](https://pusher.com/sessions/meetup/front-end-london/the-evolution-of-asynchronous-javascript)
 * [ECMAScript 2016+ in Firefox](https://blog.mozilla.org/javascript/2017/02/22/ecmascript-2016plus-in-firefox/)
+* [Announcing TypeScript 2.3 RC](https://blogs.msdn.microsoft.com/typescript/2017/04/10/announcing-typescript-2-3-rc/)
 
 ***
 
