@@ -205,7 +205,10 @@
 * [Google Translate](https://translate.google.com/)
   - [Google says its new AI-powered translation tool scores nearly identically to human translators](http://qz.com/792621/googles-new-ai-powered-translation-tool-is-nearly-as-good-as-a-human-translator/)
 * [Facebook Torch](http://torch.ch) [@TorchML](https://twitter.com/TorchML)
-  + [Awesome Torch](https://github.com/carpedm20/awesome-torch)
+  - [Awesome Torch](https://github.com/carpedm20/awesome-torch)
+  - [PyTorch](http://pytorch.org/) - Tensors and Dynamic neural networks in Python with strong GPU acceleration
+    + [on GitHub](https://github.com/pytorch/pytorch)
+    + [Recursive Neural Networks with PyTorch](https://devblogs.nvidia.com/parallelforall/recursive-neural-networks-pytorch/)
 * [Facebook FastText](https://github.com/facebookresearch/fastText)
   + https://techcrunch.com/2016/08/18/facebooks-artificial-intelligence-research-lab-releases-open-source-fasttext-on-github/
 * [Twitter Cortex](https://cortex.twitter.com/)
