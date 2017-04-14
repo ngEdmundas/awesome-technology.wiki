@@ -157,6 +157,9 @@
   - [Jest cheat sheet](https://github.com/sapegin/jest-cheat-sheet)
 * Aibnb [Enzyme](http://airbnb.io/enzyme/)
 * [Testing React Components Best Practices](https://medium.com/selleo/testing-react-components-best-practices-2f77ac302d12)
+* [TestCafe](https://devexpress.github.io/testcafe/)
+  - [on GitHub](https://github.com/DevExpress/testcafe)
+  - [E2E Testing React applications with TestCafe](https://hackernoon.com/e2e-testing-react-applications-with-testcafe-8edb605ec66c)
 
 ***
 
