@@ -41,7 +41,7 @@
 * [The Two ID Problem](http://tech.trello.com/sync-two-id-problem/)
 * [Microservice Weekly](https://microserviceweekly.com/) by [@microservicely](https://twitter.com/microservicely)
 * [Microservices Weekly](http://www.microservicesweekly.com/) by [@microweekly](https://twitter.com/microweekly)
-
+* [Micro-monolith anti-pattern](http://chi.pl/2017/01/30/Micro-monolith-Anti-pattern.html)
 
 ***
 
