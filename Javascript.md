@@ -105,6 +105,9 @@
 * [Interview Algorithm Questions in Javascript() {...}](https://github.com/kennymkchan/interview-questions-in-javascript)
 * [7 JavaScript Libraries for Dashboards](https://techshard.com/2017/03/19/7-javascript-libraries-for-dashboards/)
 * [12 Extremely Useful Hacks for JavaScript](https://hackernoon.com/12-extremely-useful-hacks-for-javascript-278567de2706)
+* [Prettier](https://github.com/prettier/prettier)
+  - [A Prettier JavaScript Formatter](http://jlongster.com/A-Prettier-Formatter)
+  - [Releasing Prettier 1.0](http://jlongster.com/prettier-1.0)
 
 ***
 
