@@ -24,3 +24,4 @@
 * [Where did Vue.js come from?](https://modernweb.com/where-did-vue-js-come-from/)
 * [Basic Server Side Rendering with Vue.js and Express](https://alligator.io/vuejs/basic-ssr/)
 * [Introducing Moon](https://hackernoon.com/introducing-moon-1d44a99635f0) - A blazing fast UI library
+* [Fetching Data from a Third-Party API with Vue.js and Axios](https://www.sitepoint.com/fetching-data-third-party-api-vue-axios/)
