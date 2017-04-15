@@ -44,6 +44,7 @@
 * [Continuous Deployment of a Dockerized Node.js Application to AWS ECS](https://semaphoreci.com/community/tutorials/continuous-deployment-of-a-dockerized-node-js-application-to-aws-ecs)
 * [NodeJS and Good Practices](https://blog.codeminer42.com/nodejs-and-good-practices-354e7d763626) - Separation of concerns doesn’t need to be boring
 * [How to build a Node.js API using Postgres, Lambda and API Gateway](https://medium.com/@peterhanssens/how-to-build-a-node-js-api-using-postgres-lambda-and-api-gateway-3211a4570cea)
+* [The Definitive Guide for Monitoring Node.js Applications](https://hackernoon.com/the-definitive-guide-for-monitoring-node-js-applications-404feeea5951)
 
 ***
 
