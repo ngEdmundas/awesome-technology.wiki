@@ -7,7 +7,7 @@
 * [Node.js](#nodejs)
 * [Package Managers](#package-managers)
 * [Tools](#tools)
-* [Testing Tools](#testing-tools)ni
+* [Testing Tools](#testing-tools)
 * [Meteor Links](#meteor-links)
 * [Vue.js Links](#vuejs-links)
 * [Angular, Ionic](#angular-ionic)
@@ -59,6 +59,7 @@
 * [Different ways to debug JavaScript code](https://medium.com/@sandeep.scet/different-ways-to-debug-javascript-code-579e7f58cf10)
   - alert(), Breakpoints, debugger;, Object.observe(), debug(), monitor(), monitorEvents()
  - console.*(): assert, clear, count, debug, dir, dirxml, error, group, groupCollapsed, groupEnd, info, log, profile, profileEnd, time, timeEnd, timeStamp, trace, warn
+* [Quick and dirty tricks to debug Javascript 🕵](https://medium.com/@cheapsteak/quick-and-dirty-tricks-for-debugging-javascript-d0e911c3afa)
 * Promises
   - [Three Javascript performance fundamentals that make Bluebird fast](https://reaktor.com/blog/javascript-performance-fundamentals-make-bluebird-fast/)
   - [A quick guide to JavaScript Promises](https://www.twilio.com/blog/2016/10/guide-to-javascript-promises.html)
@@ -303,7 +304,7 @@
 
 ***
 
-### Angular 2, Ionic 2
+### Angular, Ionic
 * https://angular.io/ 
 * [Awesome Angular 2](https://github.com/AngularClass/awesome-angular2)
 * [Awesome Angular](https://github.com/gianarb/awesome-angularjs)
