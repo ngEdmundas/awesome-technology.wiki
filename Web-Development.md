@@ -23,6 +23,8 @@
 * [HTTPLab](https://github.com/gchaincl/httplab) - An interactive web server
   - HTTPLabs let you inspect HTTP requests and forge responses
 * [Understanding JSON Web Tokens (JWT)](https://webuilddesign.com/understanding-json-web-tokens-jwt/)
+* [TestCafe](https://devexpress.github.io/testcafe/) - Automated browser testing for the modern web development stack
+  - [on GitHub](https://github.com/DevExpress/testcafe)
 
 ***
 
