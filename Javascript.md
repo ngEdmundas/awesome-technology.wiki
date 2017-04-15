@@ -275,6 +275,7 @@
 ***
 
 ### Testing tools
+* [Learning JavaScript Test-Driven Development by Example](https://www.sitepoint.com/learning-javascript-test-driven-development-by-example/)
 * [Jasmine](http://jasmine.github.io/)
 * [Mocha](https://mochajs.org/)
 * [Tape](https://github.com/substack/tape)
