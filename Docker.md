@@ -66,6 +66,7 @@ Table of Contents
 * [Crafting perfect Java Docker build flow](https://codefresh.io/blog/java_docker_pipeline/)
 * [Life and death of a container](https://medium.com/@lherrera/life-and-death-of-a-container-146dfc62f808) - Self-healing resets, health-check probes, and live restore
 * [Top 5 Docker Swarm tutorials](http://blog.alexellis.io/top-5-docker-swarm/)
+* [dockerscan](https://github.com/cr0hn/dockerscan): A Docker analysis & hacking tools
 
 ***
 
