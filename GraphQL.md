@@ -65,7 +65,6 @@
   - [Give it a REST: use GraphQL for your APIs!](https://medium.com/@davidcelis/give-it-a-rest-use-graphql-for-your-apis-40a2761e6336)
   - [GraphQL Concepts Visualized](https://dev-blog.apollodata.com/the-concepts-of-graphql-bc68bd819be3)
   - [GraphQL as a best practice for modern Angular apps?](https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037) - Angular, meet GraphQL
-  - [From REST to GraphQL](https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b)
   - [Designing GraphQL Mutations](https://dev-blog.apollodata.com/designing-graphql-mutations-e09de826ed97) - Design principles for building effective GraphQL mutation systems that can evolve over time
 * [Apollo GraphQL on YouTube](https://www.youtube.com/channel/UC0pEW_GOrMJ23l8QcrGdKSw)
   - [GraphQL server tutorial for Node.js with SQL, MongoDB and REST](https://www.youtube.com/watch?v=PHabPhgRUuU) (video)
@@ -89,7 +88,9 @@
 * [Building Data-driven React Applications with Relay, GraphQL, and Flux](https://app.pluralsight.com/library/courses/react-apps-with-relay-graphql-flux) 3:09
   - In this course, we create a React.js application on top of an Express.js project on Node.js. We'll have our data stored in MongoDB and exposed with a GraphQL endpoint on the server. For the clients on the frontend, we'll see examples of how to work with data using the Flux pattern first, then using the Relay.js framework. We'll be using Babel and Webpack in this project, and we'll install all our dependencies with npm. The application we will be building is a list of educational resources about React, GraphQL, and Relay. Users can add new resources and browse and search the list.
 * [Use GraphQL to load from any database in your Meteor app](https://blog.meteor.com/use-graphql-to-load-from-any-database-in-your-meteor-app-ab458925da78)
+* [From REST to GraphQL](https://blog.jacobwgillespie.com/from-rest-to-graphql-b4e95e94c26b)
 * [From REST to GraphQL a real world experiment](https://blog.dev-area.net/2017/01/17/from-rest-to-graphql/)
+* [From REST to GraphQL: Why and How to Make the Move](https://www.programmableweb.com/news/rest-to-graphql-why-and-how-to-make-move/analysis/2017/03/30)
 * [GraphQL Voyager](https://apis.guru/graphql-voyager/)
   - [on GitHub](https://github.com/APIs-guru/graphql-voyager)
 * [GraphQL vs REST comparison - Is This Solution from Facebook Worth Taking the Risk?](https://www.netguru.co/blog/grapghql-vs-rest)
