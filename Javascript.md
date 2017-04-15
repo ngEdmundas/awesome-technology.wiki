@@ -10,7 +10,7 @@
 * [Testing Tools](#testing-tools)
 * [Meteor Links](#meteor-links)
 * [Vue.js Links](#vuejs-links)
-* [Angular 2, Ionic 2](#angular-2-ionic-2)
+* [Angular, Ionic](#angular-ionic)
 * [Aurelia](#aurelia)
 * [Next.js](#nextjs)
 * [Frameworks](#frameworks)
@@ -287,6 +287,10 @@
 * Facebook [Jest](http://facebook.github.io/jest/) - Painless JavaScript Testing
   - [on GitHub](https://github.com/facebook/jest)
   - [2016 in Jest](https://facebook.github.io/jest/blog/2016/12/15/2016-in-jest.html)
+* [Nightwatch.js](http://nightwatchjs.org/) - Browser automated testing done easy
+  - Write End-to-End tests in Node.js quickly and effortlessly that run against a Selenium/WebDriver server
+  - [on GitHub](https://github.com/nightwatchjs/nightwatch)
+  - [Node.js End-to-End Testing with Nightwatch.js](https://blog.risingstack.com/end-to-end-testing-with-nightwatch-js-node-js-at-scale/)
 
 ***
 
