@@ -42,6 +42,7 @@
 * [5 Pitfalls to Avoid When Developing a Node.js Web Application](https://blog.qmo.io/common-problems-when-developing-a-node-js-web-application/)
 * [AWS Lambda Supports Node.js v6.10](https://aws.amazon.com/about-aws/whats-new/2017/03/aws-lambda-supports-node-js-6-10/)
 * [Continuous Deployment of a Dockerized Node.js Application to AWS ECS](https://semaphoreci.com/community/tutorials/continuous-deployment-of-a-dockerized-node-js-application-to-aws-ecs)
+* [NodeJS and Good Practices](https://blog.codeminer42.com/nodejs-and-good-practices-354e7d763626) - Separation of concerns doesn’t need to be boring
 
 ***
 
