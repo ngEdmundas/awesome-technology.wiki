@@ -65,6 +65,11 @@
   - [Status](http://status.im/)
   - [WeTrust](http://wetrust.io/)
   - [ROSCA](https://rosca.wetrust.io/tutorial)
+* [Lunyr](https://lunyr.com/) - Decentralized World Knowledge Base
+  - [Lunyr Token Sale: A distributed knowledge-base built on Ethereum](https://www.smithandcrown.com/sale/lunyr/)
+  - [The Ethereum Based 'Lunyr' Project ICO - Explained - PART 1](https://steemit.com/steemit/@deanero/the-lunyr-project-ico-explained)
+  - [The Lunyr Project ICO – A New Age Ecosystem of Knowledge and the Lunyr Economy - PART 2](https://steemit.com/steemit/@deanero/the-lunyr-project-ico-a-new-age-ecosystem-of-knowledge-and-the-lunyr-economy)
+  - [The Lunyr Project - ICO & Interstellar Roadmap - PART 3](https://steemit.com/steemit/@deanero/the-lunyr-project-ico-and-roadmap-part-3)
 
 ***
 
