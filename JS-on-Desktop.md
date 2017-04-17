@@ -12,6 +12,7 @@ Javascript Desktop Apps
 * [Electron considered harmful](https://drewdevault.com/2016/11/24/Electron-considered-harmful.html)
 * [The web is swallowing the desktop whole and nobody noticed](http://char.gd/web/the-web-is-swallowing-the-desktop/)
 * [Building Small Apps with React - Cerebro](https://dev.to/brainmaestro/building-small-apps-with-react---cerebro)
+* [Tips and Tricks for Debugging Electron Applications](https://www.sitepoint.com/debugging-electron-application/)
 
 ***
 
