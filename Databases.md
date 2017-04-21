@@ -7,6 +7,7 @@
 ### Databases
 * [Awesome DB](https://github.com/numetriclabz/awesome-db)
 * [When to Choose SQL and When to Choose NoSQL](https://blog.jooq.org/2016/09/28/when-to-choose-sql-and-when-to-choose-nosql/)
+* [QL is the perfect interface](http://dangoldin.com/2017/04/11/sql-is-the-perfect-interface/) by [@dangoldin](https://twitter.com/dangoldin)
 * [Databases 101: ACID, MVCC vs Locks, Transaction Isolation Levels, and Concurrency](http://ithare.com/databases-101-acid-mvcc-vs-locks-transaction-isolation-levels-and-concurrency/)
 * Saga Pattern - Eventual Consistency
   - [Applying the Saga Pattern](https://speakerdeck.com/caitiem20/applying-the-saga-pattern)
