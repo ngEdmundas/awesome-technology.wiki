@@ -175,6 +175,7 @@
 * [Overcoming Material Design](https://uxdesign.cc/ive-grown-to-hate-material-design-5a6d9fc9bc00)
   - Why I’ve developed a negative relationship with the design language, and why you soon will too — that is if it hasn’t happened to you yet
 * [An Exploration in Material Design](https://blog.marvelapp.com/exploration-material-design/)
+* [Material Design on Desktop](https://uxstudioteam.com/ux-blog/material-design-on-desktop/) by [UXstudio](http://uxstudioteam.com/)
 
 ***
 
