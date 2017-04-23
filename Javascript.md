@@ -276,6 +276,7 @@
 ***
 
 ### Testing tools
+* [An Overview of JavaScript Testing in 2017](https://medium.com/powtoon-engineering/a-complete-guide-to-testing-javascript-in-2017-a217b4cd5a2a)
 * [Learning JavaScript Test-Driven Development by Example](https://www.sitepoint.com/learning-javascript-test-driven-development-by-example/)
 * [Jasmine](http://jasmine.github.io/)
 * [Mocha](https://mochajs.org/)
