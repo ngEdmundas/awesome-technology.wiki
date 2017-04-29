@@ -1,5 +1,6 @@
 * [Client side rendering](#client-side-rendering)
 * [Server side rendering](#server-side-rendering)
+* [Relay](#relay)
 * [Cerebro](#cerebro)
 * [Electrode](#electrode)
 * [Recompose](#recompose)
@@ -128,6 +129,15 @@
 * [Server-side Rendering Shootout with Marko, Preact, Rax, React and Vue](https://hackernoon.com/server-side-rendering-shootout-with-marko-preact-rax-react-and-vue-25e1ae17800f)
 
 ***
+
+### [Relay](https://facebook.github.io/relay/)
+* Relay couples React with GraphQL
+* [on GitHub](https://github.com/facebook/relay)
+* [Relay Modern](https://facebook.github.io/relay/docs/relay-modern.html)
+* [Relay Modern: Simpler, faster, more extensible](https://code.facebook.com/posts/1362748677097871)
+
+***
+
 ### [Cerebro](https://github.com/KELiON/cerebro)
 * [Building Small Apps with React - Cerebro](https://dev.to/brainmaestro/building-small-apps-with-react---cerebro)
 
