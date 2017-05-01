@@ -159,6 +159,7 @@
 
 ### [WebAssembly](http://webassembly.org/)
 * [on GitHub](https://github.com/webassembly/)
+* [Awesome wasm](https://github.com/mbasso/awesome-wasm)
 * [WebAssembly Community Group](https://www.w3.org/community/webassembly/)
 * [What is WebAssembly?](https://medium.com/javascript-scene/what-is-webassembly-the-dawn-of-a-new-era-61256ec5a8f6) - The Dawn of a New Era
 * [Why we Need WebAssembly. An Interview with Brendan Eich](https://medium.com/javascript-scene/why-we-need-webassembly-an-interview-with-brendan-eich-7fb2a60b0723)
