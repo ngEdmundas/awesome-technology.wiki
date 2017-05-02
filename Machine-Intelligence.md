@@ -41,6 +41,7 @@
 * [Do machines actually beat doctors?](https://lukeoakdenrayner.wordpress.com/2016/11/27/do-computers-already-outperform-doctors/)
 * [The 10 Best AI, Data Science and Machine Learning Podcasts](https://medium.com/startup-grind/the-10-best-ai-data-science-and-machine-learning-podcasts-d7495cfb127c)
 * [The Great A.I. Awakening](http://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html)
+* [Design In An Age of Artificial Intelligence](https://medium.com/startup-grind/design-in-an-age-of-artificial-intelligence-739e656b44ba)
 * [Why bees could be the secret to superhuman intelligence](http://www.bbc.com/future/story/20161215-why-bees-could-be-the-secret-to-superhuman-intelligence)
 * The Artificial Intelligence Revolution by Tim Urban (January 2015)
   - Part 1: [The Road to Superintelligence](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html)
