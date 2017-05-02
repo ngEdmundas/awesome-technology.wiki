@@ -28,6 +28,7 @@
 * [Say Hello to the Multi-Blockchain Business Model](http://www.coindesk.com/say-hello-multi-blockchain-business-model/)
 * [Blockchain Design Principles](https://medium.com/design-ibm/blockchain-design-principles-599c5c067b6e) from Design at IBM
 * [How to profit from the blockchain tech stack](https://venturebeat.com/2017/04/02/how-to-profit-from-the-blockchain-tech-stack/)
+* [FAQ: What is blockchain and how can it help business?](http://www.computerworld.com/article/3191077/security/faq-what-is-blockchain-and-how-can-it-help-business.html)
 * [The Basics of Blockchain](https://www.udemy.com/the-basics-of-blockchain/) on Udemy - A Beginner's Guide to Blockchain (30 €)
 * [Bitcoin and Ether prices hit all-time high](https://techcrunch.com/2017/04/28/bitcoin-and-ether-prices-hit-all-time-high/)
 * [How to fix the blockchain ‘fail whale’ problem](https://techcrunch.com/2017/04/27/how-to-fix-the-blockchain-fail-whale-problem/)
