@@ -31,6 +31,7 @@
 * [The Basics of Blockchain](https://www.udemy.com/the-basics-of-blockchain/) on Udemy - A Beginner's Guide to Blockchain (30 €)
 * [Bitcoin and Ether prices hit all-time high](https://techcrunch.com/2017/04/28/bitcoin-and-ether-prices-hit-all-time-high/)
 * [How to fix the blockchain ‘fail whale’ problem](https://techcrunch.com/2017/04/27/how-to-fix-the-blockchain-fail-whale-problem/)
+* [Tokens, tokens and more tokens](https://thecontrol.co/tokens-tokens-and-more-tokens-d4b177fbb443)
 
 ***
 
