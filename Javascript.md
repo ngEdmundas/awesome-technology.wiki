@@ -55,6 +55,7 @@
 * [What programming language should you learn first? ʇdıɹɔsɐʌɐɾ :ɹǝʍsuɐ](https://medium.freecodecamp.com/what-programming-language-should-i-learn-first-ʇdıɹɔsɐʌɐɾ-ɹǝʍsuɐ-19a33b0a467d)
 * [Who said javascript was easy ?](https://hackernoon.com/who-said-javascript-easy-f4a1d5b399b8)
 * [The top rising JavaScript trends to watch in 2017](https://medium.com/@ryanchartrand/the-top-rising-javascript-trends-to-watch-in-2017-86d8e87db3b3)
+* [Stanford just abandoned Java in favor of JavaScript for its intro CS course](https://medium.freecodecamp.com/stanford-just-abandoned-java-in-favor-of-javascript-for-its-intro-cs-course-fe40543e81d8)
 * [Useful JS functions you aren't using: Array.map](https://dev.to/aeiche/useful-js-functions-you-arent-using-arraymap)
 * [Different ways to debug JavaScript code](https://medium.com/@sandeep.scet/different-ways-to-debug-javascript-code-579e7f58cf10)
   - alert(), Breakpoints, debugger;, Object.observe(), debug(), monitor(), monitorEvents()
