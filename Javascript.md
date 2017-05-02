@@ -382,8 +382,15 @@
   - [D3.js Data Visualization Fundamentals](https://app.pluralsight.com/library/courses/d3js-data-visualization-fundamentals)
   - [A gentle introduction to D3: how to build a reusable bubble chart](https://medium.freecodecamp.com/a-gentle-introduction-to-d3-how-to-build-a-reusable-bubble-chart-9106dc4f6c46)
   - https://app.pluralsight.com/library/courses/geospatial-mapping-d3
+  - [How (and why) to use D3 with React](https://hackernoon.com/how-and-why-to-use-d3-with-react-d239eb1ea274)
 * [5 open source dashboard tools for visualizing data](https://opensource.com/business/16/11/open-source-dashboard-tools-visualizing-data)
   - [Freeboard](http://freeboard.io/), [Mozaïk](http://mozaik.rocks/), [Dashbuilder](http://dashbuilder.org/), [Grafana](http://grafana.org), [Stashboard](http://www.stashboard.org/)
+* [Vega](http://vega.github.io/vega) - A visualization grammar ([on GitHub](https://github.com/vega/vega))
+  - Vega is a visualization grammar, a declarative format for creating, saving, and sharing interactive visualization designs. With Vega you can describe data visualizations in a JSON format, and generate interactive views using either HTML5 Canvas or SVG.
+* [Victory](http://formidable.com/open-source/victory/) - an ecosystem of composable React components for building interactive data visualizations
+  - [on GitHub](https://github.com/FormidableLabs/victory)
+* [Recharts](http://recharts.org/) - Redefined chart library built with React and D3
+  - [on GitHub](https://github.com/recharts/recharts)
 
 ***
 
