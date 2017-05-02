@@ -44,3 +44,4 @@
 * [Learn Redux by coding a Mini-Redux](http://blog.jakoblind.no/2017/03/13/learn-redux-by-coding-a-mini-redux/)
 * [Redux Offline](https://github.com/jevakallio/redux-offline) - Build Offline-First Apps for Web and React Native
   - [Introducing Redux Offline: Offline-First Architecture for Progressive Web Applications and React Native](https://medium.com/@jevakallio/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0)
+* [Redux for state management in large web apps](https://www.mapbox.com/blog/redux-for-state-management-in-large-web-apps/)
