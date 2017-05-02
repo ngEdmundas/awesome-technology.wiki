@@ -223,6 +223,9 @@
 * [Comma.io](https://github.com/commaai/research)
   - [OpenPilot](https://github.com/commaai/openpilot)
   - [Neo](http://github.com/commaai/neo)
+* [Caffe2](http://caffe2.ai/) - A New Lightweight, Modular, and Scalable Deep Learning Framework
+  - [on GitHub](http://github.com/caffe2/caffe2)
+  - [Caffe2: Deep learning with flexibility and scalability](http://www.zdnet.com/article/caffe2-deep-learning-wide-ambitions-flexibility-scalability-and-advocacy/)
 * [Open Source Car Control](https://github.com/PolySync/OSCC)
 * [eBrain](http://www.ebrain.technology/en-us/index.html)
 * [api.ai](https://api.ai/) - Conversational UX Platform
