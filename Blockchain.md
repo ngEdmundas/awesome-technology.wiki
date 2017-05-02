@@ -29,6 +29,7 @@
 * [Blockchain Design Principles](https://medium.com/design-ibm/blockchain-design-principles-599c5c067b6e) from Design at IBM
 * [How to profit from the blockchain tech stack](https://venturebeat.com/2017/04/02/how-to-profit-from-the-blockchain-tech-stack/)
 * [The Basics of Blockchain](https://www.udemy.com/the-basics-of-blockchain/) on Udemy - A Beginner's Guide to Blockchain (30 €)
+* [Bitcoin and Ether prices hit all-time high](https://techcrunch.com/2017/04/28/bitcoin-and-ether-prices-hit-all-time-high/)
 
 ***
 
@@ -57,6 +58,7 @@
 * [Post-Bitcoin Technology Has Geeks, Giants, and Hackers Excited](https://www.bloomberg.com/news/articles/2017-03-23/post-bitcoin-technology-has-geeks-giants-and-hackers-excited)
 * [Synergy in Ethereum](https://medium.com/@codetractio/synergy-in-ethereum-52eb8fd6fa2e)
 * [I’m not worried about Bitcoin Unlimited, but I am losing sleep over Ethereum](https://medium.com/@tuurdemeester/im-not-worried-about-bitcoin-unlimited-but-i-am-losing-sleep-over-ethereum-b5251c54e66d)
+* [A Branch of the UN Just Launched Its First Large-Scale Ethereum Test](http://www.coindesk.com/the-united-nations-just-launched-its-first-large-scale-ethereum-test/)
 * DApps - Decentralized Apps
   - [Golem](https://golem.network/)
   - [Gnosis](https://gnosis.pm/)
