@@ -324,6 +324,8 @@
   - [This cutting edge AI startup from Finland is challenging tech giants and universities alike](http://nordic.businessinsider.com/this-cutting-edge-ai-startup-from-finland-is-challenging-the-tech-giants-and-universities---to-usher-in-the-next-level-of-ai-technology-2017-3/)
 * [Deep Learning and Machine Learning Killer Tools, Libraries, and Apps](https://dzone.com/articles/deep-learning-and-machine-learning-killer-tools-li)
 * [The German Artificial Intelligence Landscape](https://www.linkedin.com/pulse/german-artificial-intelligence-landscape-fabian-j-g-westerheide)
+* [Lyrebird](https://lyrebird.ai/)
+  - [This AI can learn your voice and mimic it in a minute or less, and that’s incredibly scary](http://bgr.com/2017/05/01/lyrebird-voice-mimic-privacy-security/)
 
 ***
 
