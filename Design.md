@@ -79,6 +79,7 @@
 * [Google’s greatest design triumph](https://medium.com/the-design-innovator/google-s-greatest-design-triumph-bf73755687c6)
 * [Before you can master design, you must first master the fundamentals](https://medium.freecodecamp.com/before-you-can-master-design-you-must-first-master-the-fundamentals-1981a2af1fda)
 * [How Facebook will kill the gradient](https://medium.muz.li/how-facebook-killed-the-gradient-6eebdf1110f0)
+* [How to not suck at design, a 5 minute guide for the non-designer](https://medium.com/startup-grind/how-to-not-suck-at-design-a-5-minute-guide-for-the-non-designer-291efac43037)
 
 ***
 
