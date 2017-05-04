@@ -67,6 +67,9 @@ Table of Contents
 * [Life and death of a container](https://medium.com/@lherrera/life-and-death-of-a-container-146dfc62f808) - Self-healing resets, health-check probes, and live restore
 * [Top 5 Docker Swarm tutorials](http://blog.alexellis.io/top-5-docker-swarm/)
 * [dockerscan](https://github.com/cr0hn/dockerscan): A Docker analysis & hacking tools
+* Networking for Docker Containers
+  - Psrt I. [A Primer](https://mesosphere.com/blog/2017/03/23/networking-docker-containers/)
+  - Part II. [Service Discovery for Traditional Apps and Microservices](https://mesosphere.com/blog/2017/04/25/networking-docker-containers-part-ii-service-discovery-traditional-apps-microservices/)
 
 ***
 
