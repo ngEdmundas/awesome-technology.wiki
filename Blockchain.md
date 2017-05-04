@@ -33,6 +33,7 @@
 * [Bitcoin and Ether prices hit all-time high](https://techcrunch.com/2017/04/28/bitcoin-and-ether-prices-hit-all-time-high/)
 * [How to fix the blockchain ‘fail whale’ problem](https://techcrunch.com/2017/04/27/how-to-fix-the-blockchain-fail-whale-problem/)
 * [Tokens, tokens and more tokens](https://thecontrol.co/tokens-tokens-and-more-tokens-d4b177fbb443)
+* [Decentralized Self-Organizing Systems](http://avc.com/2017/04/decentralized-self-organizing-systems/)
 
 ***
 
@@ -46,6 +47,7 @@
   - [Introducing BCoin, Purse’s Bitcoin Javascript Library](http://coinjournal.net/introducing-bcoin-purses-open-javascript-bitcoin-implementation/)
 * [10 Good Reasons To Buy Bitcoin Now](https://medium.com/@Technomage/10-good-reasons-to-buy-bitcoin-now-9c5438893df9)
 * [On the emerging consensus regarding Bitcoin’s block size limit: insights from my visit with Coinbase and Bitpay](https://medium.com/@peter_r/on-the-emerging-consensus-regarding-bitcoins-block-size-limit-insights-from-my-visit-with-2348878a16d8) - “The upgrade to larger blocks must be decisive and absolute.”
+* [Bitcoin is Eating Itself](https://hackernoon.com/bitcoin-is-eating-itself-bda69493c938)
 
 ***
 
@@ -63,6 +65,7 @@
 * [I’m not worried about Bitcoin Unlimited, but I am losing sleep over Ethereum](https://medium.com/@tuurdemeester/im-not-worried-about-bitcoin-unlimited-but-i-am-losing-sleep-over-ethereum-b5251c54e66d)
 * [A Branch of the UN Just Launched Its First Large-Scale Ethereum Test](http://www.coindesk.com/the-united-nations-just-launched-its-first-large-scale-ethereum-test/)
 * [The Blockchain Killer App: Ethereum Tokens](https://media.consensys.net/the-blockchain-killer-app-ethereum-tokens-c3f5e6f4ce7f)
+* [Programmable blockchains in context: Ethereum’s future](https://medium.com/humanizing-the-singularity/by-the-end-of-this-article-youre-going-to-understand-blockchains-in-general-and-ethereum-a-next-e11df6a1d7cf), by [Vinay Gupta](https://medium.com/@leashless)
 * DApps - Decentralized Apps
   - [Golem](https://golem.network/)
   - [Gnosis](https://gnosis.pm/)
