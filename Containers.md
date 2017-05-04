@@ -60,6 +60,7 @@
 * [Kubernetes: A True Cloud Platform](https://www.linux.com/news/learn/kubernetes/kubernetes-true-cloud-platform)
 * [Kubernetes — the Destroyer of Worlds?](https://medium.com/@anne_e_currie/kubernetes-the-destroyer-of-worlds-4615dec3027b)
 * [AWS Quickstart for Kubernetes](https://blog.heptio.com/aws-quickstart-for-kubernetes-26ccaf7e1c8f) ([PDF: Heptio Kubernetes on the AWS Cloud](https://s3.amazonaws.com/quickstart-reference/heptio/latest/doc/heptio-kubernetes-on-the-aws-cloud.pdf))
+* [Docker and Kubernetes: Friends or Foes?](https://www.forbes.com/sites/mikekavis/2017/04/28/docker-and-kubernetes-friends-or-foes/#613c01703394)
 
 #### Rancher
 * [Overview of Rancher](http://docs.rancher.com/)
