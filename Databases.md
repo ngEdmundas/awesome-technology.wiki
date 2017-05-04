@@ -57,6 +57,7 @@
   - [repmgr](http://repmgr.org/) - Replication Manager for PostgreSQL clusters
   - [Is PostgreSQL good enough?](http://renesd.blogspot.lt/2017/02/is-postgresql-good-enough.html)
   - [Getting Started With JSONB in Postgres](http://www.craigkerstiens.com/2017/03/12/getting-started-with-jsonb-in-postgres/)
+  - [A Preview of Coming Features in PostgreSQL 10](https://www.infoq.com/news/2017/04/postgresql-10-features)
 * [TimescaleDB](http://www.timescale.com/) - An open-source time-series database optimized for fast ingest and complex queries
   - [on GitHub](https://github.com/timescale/timescaledb/)
   - [PDF](http://www.timescaledb.com/papers/timescaledb.pdf)
