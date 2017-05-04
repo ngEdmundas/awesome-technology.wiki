@@ -48,6 +48,7 @@
   - Part 2: [Our Immortality or Extinction](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html)
 * [Researchers "Translate" Bat Talk. Turns Out, They Argue—A Lot](http://www.smithsonianmag.com/smart-news/researchers-translate-bat-talk-and-they-argue-lot-180961564/)
 * [How Blockchains Could Transform Artificial Intelligence](http://dataconomy.com/2016/12/blockchains-for-artificial-intelligence/)
+* [Microsoft’s new head of research has spent his career building powerful AI—and making sure it’s safe](https://qz.com/973005/microsofts-new-head-of-research-has-spent-his-career-building-powerful-ai-and-making-sure-its-safe/)
 * [6 areas of AI and Machine Learning to watch closely](http://www.kdnuggets.com/2017/01/6-areas-ai-machine-learning.html)
   1. Reinforcement learning (RL)
     + Google DeepMind, Prowler.io, Osaro, MicroPSI, Maluuba/Microsoft, NVIDIA, Mobileye
