@@ -85,6 +85,7 @@ Reactive Programming
   - https://medium.com/fuzz/howdy-rxjava-8f40fef88181
   - [RxJava by Example](https://www.infoq.com/articles/rxjava-by-example)
   - [Reactive Programming with RxAndroid](http://www.androidauthority.com/reactive-programming-with-rxandroid-711104/)
+  - [LCE: Modeling Data Loading in RxJava](https://tech.instacart.com/lce-modeling-data-loading-in-rxjava-b798ac98d80) by [Laimonas Turauskas](https://tech.instacart.com/@ThatLime)
 
 ***
 
