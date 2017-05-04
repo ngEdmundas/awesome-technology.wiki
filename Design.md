@@ -206,6 +206,7 @@
 * [A Beginner’s Guide to Pure CSS Images](https://medium.com/dailycssimages/a-beginners-guide-to-pure-css-images-ef9a5d069dd2)
 * [CSS Loaders](http://freefrontend.com/css-loaders/)
 * [Better CSS with JavaScript](https://medium.com/making-internets/better-css-with-javascript-88463deecf3)
+* [A step-by-step guide to making pure-CSS tooltips](https://medium.freecodecamp.com/a-step-by-step-guide-to-making-pure-css-tooltips-3d5a3e237346)
 
 ***
 
