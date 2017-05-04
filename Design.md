@@ -207,7 +207,7 @@
 * [CSS Loaders](http://freefrontend.com/css-loaders/)
 * [Better CSS with JavaScript](https://medium.com/making-internets/better-css-with-javascript-88463deecf3)
 * [A step-by-step guide to making pure-CSS tooltips](https://medium.freecodecamp.com/a-step-by-step-guide-to-making-pure-css-tooltips-3d5a3e237346)
-* [Winning with CSS Variables](https://getpocket.com/a/read/1724215867)
+* [Winning with CSS Variables](https://vgpena.github.io/winning-with-css-variables/)
 
 ***
 
