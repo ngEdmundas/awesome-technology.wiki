@@ -217,6 +217,7 @@
   - [Replacing npm with Yarn](https://dev.to/bugsnag/replacing-npm-with-yarn)
   - [Faster, More Reliable CI Builds with Yarn](https://medium.com/javascript-scene/faster-more-reliable-ci-builds-with-yarn-7dbc0ef31580)
   - [Adventures with NPM or: How I Learned to Stop Shrinkwrapping and Love Yarn](https://medium.com/work-market-engineering/adventures-with-npm-shrinkwrap-facebook-yarn-fc157b713ac4)
+  - [Understanding differences between npm, yarn and pnpm](https://www.alexkras.com/understanding-differences-between-npm-yarn-and-pnpm/)
 * [Babel](https://github.com/babel/babel)
 * [StealJS](http://stealjs.com/)
   - Futuristic JavaScript dependency loader and builder. Speeds up application load times. Works with ES6, CommonJS, AMD, CSS, LESS and more. Simplifies modular workflows
