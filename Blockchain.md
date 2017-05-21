@@ -87,6 +87,34 @@
   - [Documentation](http://developers.tokenbrowser.com)
   - [Blog](https://blog.tokenbrowser.com/)
     + [Introducing Token](https://blog.tokenbrowser.com/introducing-token-2f2ceeab6d4c)
+* [ConsenSys](https://consensys.net/) [@ConsenSysLLC](https://twitter.com/ConsenSysLLC) ([on GitHub](https://github.com/ConsenSys))
+  - [Core Components](https://consensys.net/ventures/core-components/)
+    + Benefactory helps decentralized nonprofit foundations, also known as commonwealths fund progress for all people
+    + [BlockApps](http://blockapps.net/) - a full stack application platform for decentralized applications
+    + [BTC Relay](http://btcrelay.org/) allows Ethereum smart contracts and dapps to securely verify transactions on the Bitcoin blockchain
+      * [on GitHub](https://github.com/ethereum/btcrelay)
+    + [Infura](http://infura.io/) [@infura_io](https://twitter.com/infura_io) - secure, stable, fault tolerant, and scalable Ethereum and IPFS nodes
+      * [on GitHub](https://github.com/INFURA)
+    + [LightWallet](http://lightwallet.io/) is a HD wallet that can store your private keys encrypted in the browser to allow you to run Ethereum dapps even if you’re not running a local Ethereum node
+    + [MetaMask](http://metamask.io/) [@metamask_io](https://twitter.com/metamask_io) is a browser extension that enables access to web Dapps through popular browsers
+      * [Chrome plugin](https://chrome.google.com/webstore/detail/nkbihfbeogaeaoehlefnkodbefgpgknn) ([on GitHub](https://github.com/MetaMask/metamask-plugin))
+    + [Nethereum](http://www.nethereum.com/) is the .Net integration library for Ethereum, it allows users to interact with Ethereum clients like geth, eth or parity using RPC
+      * [on GitHub](https://github.com/Nethereum/Nethereum)
+    + [ProvID](https://proofofphysicaladdress.com/) offers Know-Your-Customer address verification on Ethereum
+    + [Regis](https://regis.nu/) - a powerful tool for creating, auctioning, managing and deploying decentralized registries on the Ethereum blockchain
+    + RepSys is a multifaceted, multi-tiered reputation system that is embedded in Dapps including uPort
+    + [Stabl](https://stabl.money/) enables dApps to hold and manage stable values in their Ethereum contracts, protecting their users from the Ether price volatility
+    + [Truffle](http://truffleframework.com/) [@trufflesuite](https://twitter.com/trufflesuite) is a development framework designed for Ethereum. Written in Javascript ES6, Truffle provides the building blocks to quickly create, compile, deploy, and test blockchain-based applications.
+      * [on GitHub](https://github.com/ConsenSys/truffle) | [on Waffle](https://waffle.io/trufflesuite/truffle)
+    + [uPort](https://uport.me/) [@uport_me](https://twitter.com/uport_me) is a decentralized digital identity platform focused on enabling self-sovereign identity, allowing users to be in complete control of their identity, personal information and digital assets
+      * on GitHub: [uport-lib](https://github.com/consensys/uport-lib) | [uport-project](https://github.com/uport-project)
+      * uport-connect [on GitHub](http://github.com/uport-project/uport-connect)
+    + ethereumjs-accounts is an in-browser Javascript module for securely managing Ethereum accounts and signing transactions remotely, without a local RPC node
+    + ethereumH - Haskell Ethereum Client
+    + ethereumJ - The Java Ethereum Client
+  - GridX
+    + [GridX — The future of energy markets](https://medium.com/gridx/gridx-the-future-of-energy-markets-da104c285363)
+* [@WeiFund](https://twitter.com/WeiFund)
 
 ***
 
