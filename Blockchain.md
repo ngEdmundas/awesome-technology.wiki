@@ -9,7 +9,7 @@
 * [Nasdaq Linq](#nasdaq-linq)
 * [Other](#other)
 * [Articles](#articles)
-
+gridx
 ***
 
 ### Awesome lists
@@ -112,7 +112,7 @@
     + ethereumjs-accounts is an in-browser Javascript module for securely managing Ethereum accounts and signing transactions remotely, without a local RPC node
     + ethereumH - Haskell Ethereum Client
     + ethereumJ - The Java Ethereum Client
-  - GridX
+  - GridX [@gridx_network](https://twitter.com/gridx_network)
     + [GridX — The future of energy markets](https://medium.com/gridx/gridx-the-future-of-energy-markets-da104c285363)
 * [@WeiFund](https://twitter.com/WeiFund)
 
