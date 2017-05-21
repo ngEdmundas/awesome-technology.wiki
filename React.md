@@ -115,6 +115,16 @@
 * [Marko vs React: An In-depth Look](https://medium.com/@psteeleidem/marko-vs-react-an-in-depth-look-767de0a5f9a6)
 * [React Styleguidist 5](https://hackernoon.com/react-styleguidist-5-bf399305e34d)
 * [Simple React Development in 2017](https://hackernoon.com/simple-react-development-in-2017-113bd563691f)
+* React.js for the Visual Learner
+  * Chapter 1 | [What is This All About?](https://medium.com/coding-artist/react-js-for-the-visual-learner-chapter-1-what-is-this-all-about-a0d28cfd33c6)
+  - Chapter 2 | [What is React and Why is it Cool?](https://medium.com/coding-artist/react-js-for-the-visual-learner-chapter-2-what-is-react-and-why-is-it-cool-d1f9bac69a63)
+  - Chapter 3 | [Building Our Houses](https://medium.com/coding-artist/react-js-for-the-visual-learner-chapter-3-building-our-houses-295c43304b18)
+  - Chapter 4 | [Our First Village](https://medium.com/coding-artist/react-js-for-the-visual-learner-chapter-4-our-first-village-8b44427d4762)
+  - Chapter 5 | [Additions to Our Houses]()
+  - Chapter 6 | [Moving Our Villages]()
+  - Chapter 7 | [Crafting Our First User Interface (Static Chat Bot Landing Page)]()
+  - Chapter 8 | [Making Things Dynamic (Create Chat Bot Demo)]()
+  - Chapter 9 | [Reacting to What We Learned]()
 
 ***
 
