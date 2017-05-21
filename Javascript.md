@@ -7,7 +7,7 @@
 * [Node.js](#nodejs)
 * [Package Managers](#package-managers)
 * [Tools](#tools)
-* [Testing Tools](#testing-tools)
+* [Testing Tools](#testing-tools)a
 * [Meteor Links](#meteor-links)
 * [Vue.js Links](#vuejs-links)
 * [Angular, Ionic](#angular-ionic)
@@ -330,6 +330,15 @@
 * [Angular 2 Code Tutorials by Envato Tuts+-](https://code.tutsplus.com/categories/angular-2)
   - [How to Build an Angular 2 Service](https://code.tutsplus.com/tutorials/how-to-build-an-angular-2-service--cms-27943)
 * [Build Awesome Desktop Apps with Ionic’s NEW Responsive Grid](http://blog.ionic.io/build-awesome-desktop-apps-with-ionics-new-responsive-grid/)
+* [Essential Angular](https://blog.nrwl.io/essential-angular-7-blog-posts-book-7f7d9923773d)
+  - Part 1: [Compilation](https://blog.nrwl.io/essential-angular-2-compilation-cfbebf9bb6e4)
+  - Part 2: [NgModules](https://blog.nrwl.io/essential-angular-ngmodules-16474ea99713)
+  - Part 3: [Components and Directives](https://blog.nrwl.io/essential-angular-components-and-directives-ab65172ba60)
+  - Part 4: [Dependency Injection](https://blog.nrwl.io/essential-angular-dependency-injection-a6b9dcca1761)
+  - Part 5: [Change Detection](https://blog.nrwl.io/essential-angular-change-detection-fe0e868dcc00)
+  - Part 6: [Testing](https://blog.nrwl.io/essential-angular-testing-192315f8be9b)
+  - Part 7: [Forms in Depth](https://blog.nrwl.io/angular-forms-in-depth-ecb7c58166b5)
+
 
 ***
 
