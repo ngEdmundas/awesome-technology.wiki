@@ -249,6 +249,7 @@
     + Angular 1 |  Angular 2 | Aurelia | Ember | Meteor | React | Vue
 * [Where are JavaScript frameworks going in 2017?](http://blog.debugme.eu/javascript-frameworks-libraries-2017/)
 * [Front-End Tooling Trends for 2017](https://www.sitepoint.com/front-end-tooling-trends-2017/)
+* [Writing modern JavaScript code](https://dev.to/scastiel/writing-modern-javascript-code)
 * [JavaScript Stack from Scratch](https://github.com/verekia/js-stack-from-scratch) (Node, NPM, Yarn, ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow)
 * [ESLint](http://eslint.org/)
   - [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
