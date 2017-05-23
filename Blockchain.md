@@ -117,6 +117,7 @@ gridx
     + [GridX — The future of energy markets](https://medium.com/gridx/gridx-the-future-of-energy-markets-da104c285363)
 * [@WeiFund](https://twitter.com/WeiFund)
  * [The Financial Tech Revolution Will Be Tokenized](http://fortune.com/2017/05/20/ethereum-ico-blockchain-token/)
+* [Introducing Dharma: A Protocol for Decentralized Peer-to-Peer Lending](https://blog.dharma.io/introducing-dharma-a-decentralized-protocol-for-peer-to-peer-lending-9922964fa8c5)
 
 ***
 
