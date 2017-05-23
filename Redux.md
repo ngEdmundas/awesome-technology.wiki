@@ -46,4 +46,5 @@
   - [Introducing Redux Offline: Offline-First Architecture for Progressive Web Applications and React Native](https://medium.com/@jevakallio/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0)
 * [Redux for state management in large web apps](https://www.mapbox.com/blog/redux-for-state-management-in-large-web-apps/)
 * [json-api-normalizer: An Easy Way To Integrate The JSON API And Redux](https://www.smashingmagazine.com/2017/05/json-api-normalizer-redux/)
+  - [on GitHub](https://github.com/yury-dymov/json-api-normalizer)
 * [Dispatch Redux actions as events, not commands!](https://hackernoon.com/dispatch-redux-actions-as-events-not-commands-4de8a92b1ea5)
