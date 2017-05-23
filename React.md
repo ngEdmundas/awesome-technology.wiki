@@ -23,8 +23,12 @@
 * [React v15.4.0](https://facebook.github.io/react/blog/2016/11/16/react-v15.4.0.html)
 * YouTube channels
   - [KnowThen.com](https://www.youtube.com/channel/UC4nNCN49Fxexd30qtbzPDkg)
-* [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native) wiki pages
-* [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux) wiki pages
+* **[React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)** wiki pages
+* **[Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)** wiki pages
+* [Create React App](https://github.com/facebookincubator/create-react-app) ([npm](https://www.npmjs.com/package/create-react-app))
+  - [What's New in Create React App](https://facebook.github.io/react/blog/2017/05/18/whats-new-in-create-react-app.html)
+  - [Facebook's new open source project makes it easier to get started with React](https://techcrunch.com/2016/07/22/facebooks-new-open-source-project-makes-it-easier-to-get-started-with-react/)
+  - [Code Splitting in Create React App](http://serverless-stack.com/chapters/code-splitting-in-create-react-app.html)
 * [React Axiom](http://react-axiom.com/) by [@wrgoto](https://twitter.com/wrgoto) from [@periscopeco](https://twitter.com/periscopeco)
   - [on gitHub](https://github.com/wgoto/react-axiom)
   - [Introducing React Axiom](https://hackernoon.com/introducing-react-axiom-84bf37a50adb)
@@ -66,8 +70,6 @@
 * [React.js in Patterns](http://krasimirtsonev.com/blog/article/react-js-in-design-patterns)
   - [on GitHub](https://github.com/krasimir/react-in-patterns)
   - [Children in JSX](http://krasimirtsonev.com/blog/article/children-in-jsx)
-* [Create React App](https://github.com/facebookincubator/create-react-app)
-  - [Facebook's new open source project makes it easier to get started with React](https://techcrunch.com/2016/07/22/facebooks-new-open-source-project-makes-it-easier-to-get-started-with-react/)
 * [Bridging React With Other Popular Web Languages (PHP, Rails. Meteor](http://code.tutsplus.com/tutorials/bridging-react-with-other-popular-web-languages--cms-25205)
 * [Working with data in React: Properties & State](https://www.sitepoint.com/working-with-data-in-react-properties-state/)
 * [Elegant Form Validation Using React](https://spin.atomicobject.com/2016/10/05/form-validation-react/)
