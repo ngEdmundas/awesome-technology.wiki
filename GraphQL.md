@@ -63,6 +63,7 @@
   - [GraphQL Seems Like We Do Not Want To Do The Hard Work Of API Design](http://apievangelist.com/2016/08/30/graphql-seems-like-we-do-not-want-to-do-the-hard-work-of-api-design/)
     + [GraphQL: The next generation of API design](https://dev-blog.apollodata.com/graphql-the-next-generation-of-api-design-f24b1689756a)
   - [Give it a REST: use GraphQL for your APIs!](https://medium.com/@davidcelis/give-it-a-rest-use-graphql-for-your-apis-40a2761e6336)
+  - [So what’s this GraphQL thing I keep hearing about?](https://medium.freecodecamp.com/so-whats-this-graphql-thing-i-keep-hearing-about-baf4d36c20cf)
   - [GraphQL Concepts Visualized](https://dev-blog.apollodata.com/the-concepts-of-graphql-bc68bd819be3)
   - [GraphQL as a best practice for modern Angular apps?](https://medium.com/apollo-stack/graphql-as-the-new-standard-for-modern-angular-apps-c84cb21e1037) - Angular, meet GraphQL
   - [Designing GraphQL Mutations](https://dev-blog.apollodata.com/designing-graphql-mutations-e09de826ed97) - Design principles for building effective GraphQL mutation systems that can evolve over time
@@ -97,6 +98,7 @@
 * [Is GraphQL The End of REST Style APIs?](http://nordicapis.com/is-graphql-the-end-of-rest-style-apis/)
 * [Is GraphQL the Next Frontier for Web APIs?](https://brandur.org/api-paradigms)
 * [GraphQL-API](https://github.com/coldog/graphql-api) is an opinionated Graphql framework for Rails that supports auto generating queries based on Active Record models and plain Ruby objects
+* [The steady rise of GraphQL](https://medium.freecodecamp.com/the-steady-rise-of-graphql-27b14e938164)
 
 ***
 
