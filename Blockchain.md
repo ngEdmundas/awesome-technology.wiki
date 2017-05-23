@@ -35,6 +35,7 @@ gridx
 * [How to fix the blockchain ‘fail whale’ problem](https://techcrunch.com/2017/04/27/how-to-fix-the-blockchain-fail-whale-problem/)
 * [Tokens, tokens and more tokens](https://thecontrol.co/tokens-tokens-and-more-tokens-d4b177fbb443)
 * [Decentralized Self-Organizing Systems](http://avc.com/2017/04/decentralized-self-organizing-systems/)
+* [Blockchain Moves Ahead With Nasdaq-Citi Platform, Hyperledger and Ethereum Growth](https://www.forbes.com/sites/tomgroenfeldt/2017/05/22/blockchain-moves-ahead-with-nasdaq-citi-platform-hyperledger-and-ethereum-growth/#6e7186fe7333)
 
 ***
 
