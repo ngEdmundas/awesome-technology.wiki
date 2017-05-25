@@ -12,8 +12,16 @@
 * [Awesome APIs](https://github.com/abhishekbanthia/Awesome-APIs)
 * [Istio](https://istio.io/) - An open platform to connect, manage, and secure microservices [@IstioMesh](https://twitter.com/IstioMesh)
   - [on GitHub](https://github.com/istio/istio)
+  - [Lyft Envoy L7 proxy](https://lyft.github.io/envoy/)
   - [Istio: a modern approach to developing and managing microservices](https://cloudplatform.googleblog.com/2017/05/istio-modern-approach-to-developing-and.html)
   - [IBM, Google and Lyft give microservices a ride on the Istio Service Mesh](https://developer.ibm.com/dwblog/2017/istio/)
+  - [Introducing Istio: A robust service mesh for microservices](https://istio.io/blog/istio-service-mesh-for-microservices.html)
+  - [Roadmap](https://istio.io/docs/reference/release-roadmap.html)
+  - [Introducing Istio – The Application Service Mesh Moves to the Platform](https://blog.openshift.com/red-hat-istio-launch/)
+  - [Pivotal and Istio: Advancing the Ecosystem for Microservices in the Enterprise](https://content.pivotal.io/blog/pivotal-and-istio-advancing-the-ecosystem-for-microservices-in-the-enterprise)
+  - [Understand Istio With Weave Cloud](https://www.weave.works/blog/istio-weave-cloud)
+  - [Welcoming Istio to the Kubernetes networking community](https://www.projectcalico.org/welcoming-istio-to-the-kubernetes-networking-community/)
+  - [Istio, Lyft Envoy, and microservices](https://www.datawire.io/istio-and-datawire-ecosystem/)
 * http://www.slideshare.net/ewolff/nanoservices-and-microservices-with-java 
 * http://microservices-book.com/primer.html
 * [Microservices antipatterns and pitfalls](https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls)
@@ -46,6 +54,7 @@
 * [Microservice Weekly](https://microserviceweekly.com/) by [@microservicely](https://twitter.com/microservicely)
 * [Microservices Weekly](http://www.microservicesweekly.com/) by [@microweekly](https://twitter.com/microweekly)
 * [Micro-monolith anti-pattern](http://chi.pl/2017/01/30/Micro-monolith-Anti-pattern.html)
+* [Enough with the microservices](https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html)
 
 ***
 
