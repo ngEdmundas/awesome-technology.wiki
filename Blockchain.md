@@ -188,6 +188,10 @@ gridx
 * [Lisk](https://lisk.io/) - Blockchain Applications. Written in JavaScript. Running on Sidechains.
   - [These cofounders live in separate countries and have never even met — and they're trying to create a new kind of money](http://nordic.businessinsider.com/24-year-old-raises-66-million-for-bitcoin-app-store-2016-5/)
 * [Chain of Things](http://www.chainofthings.com/)
+* [Blockstack](https://blockstack.org/) - A New Internet for Decentralized Apps
+  - Blockstack is a new decentralized internet where users own their data and apps run locally. A browser portal is all that’s needed to get started.
+  - [Blockstack Browser and Token](https://www.usv.com/blog/blockstack-browser-and-token)
+* [Consensus 2017](http://www.coindesk.com/events/consensus-2017/)
 
 ***
 
