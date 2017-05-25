@@ -127,6 +127,7 @@
   - Chapter 7 | [Crafting Our First User Interface (Static Chat Bot Landing Page)]()
   - Chapter 8 | [Making Things Dynamic (Create Chat Bot Demo)]()
   - Chapter 9 | [Reacting to What We Learned]()
+* [React Forms: Using Refs](https://css-tricks.com/react-forms-using-refs/)
 
 ***
 
