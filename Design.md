@@ -268,6 +268,7 @@
 * [3 CSS Grid Features That Make My Heart Flutter ⬇](https://una.im/css-grid/)
 * [Does CSS Grid Replace Flexbox?](https://css-tricks.com/css-grid-replace-flexbox/)
 * [Grid Garden](http://cssgridgarden.com/) - A game for learning CSS grid
+* [Guide to CSS Grid Layout Fr Unit](http://www.hongkiat.com/blog/css-grid-layout-fr-unit/)
 
 ***
 
