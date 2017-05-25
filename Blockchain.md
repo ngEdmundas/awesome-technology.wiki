@@ -69,6 +69,7 @@ gridx
 * [A Branch of the UN Just Launched Its First Large-Scale Ethereum Test](http://www.coindesk.com/the-united-nations-just-launched-its-first-large-scale-ethereum-test/)
 * [The Blockchain Killer App: Ethereum Tokens](https://media.consensys.net/the-blockchain-killer-app-ethereum-tokens-c3f5e6f4ce7f)
 * [Programmable blockchains in context: Ethereum’s future](https://medium.com/humanizing-the-singularity/by-the-end-of-this-article-youre-going-to-understand-blockchains-in-general-and-ethereum-a-next-e11df6a1d7cf), by [Vinay Gupta](https://medium.com/@leashless)
+* [Bigger than bitcoin? Enterprise Ethereum Alliance grows in size](http://www.cnbc.com/2017/05/23/bigger-than-bitcoin-enterprise-ethereum-alliance-grows-in-size.html)
 * DApps - Decentralized Apps
   - [Golem](https://golem.network/)
   - [Gnosis](https://gnosis.pm/)
