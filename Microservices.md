@@ -10,6 +10,10 @@
 * [Awesome REST](https://github.com/marmelab/awesome-rest)
 * [Awesome API](https://github.com/Kikobeats/awesome-api)
 * [Awesome APIs](https://github.com/abhishekbanthia/Awesome-APIs)
+* [Istio](https://istio.io/) - An open platform to connect, manage, and secure microservices [@IstioMesh](https://twitter.com/IstioMesh)
+  - [on GitHub](https://github.com/istio/istio)
+  - [Istio: a modern approach to developing and managing microservices](https://cloudplatform.googleblog.com/2017/05/istio-modern-approach-to-developing-and.html)
+  - [IBM, Google and Lyft give microservices a ride on the Istio Service Mesh](https://developer.ibm.com/dwblog/2017/istio/)
 * http://www.slideshare.net/ewolff/nanoservices-and-microservices-with-java 
 * http://microservices-book.com/primer.html
 * [Microservices antipatterns and pitfalls](https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls)
