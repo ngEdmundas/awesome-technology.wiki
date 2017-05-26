@@ -37,6 +37,7 @@
   - [Part 3](https://read.acloud.guru/thinking-serverless-data-and-workflow-issues-part-3-32557d37c743) ([Repost](http://highscalability.com/blog/2017/2/13/part-3-of-thinking-serverless-dealing-with-data-and-workflow.html)) - Dealing with Data and Workflow Issues
 * [Evolution of Business Logic from Monoliths through Microservices, to Functions
 ](https://medium.com/@adrianco/evolution-of-business-logic-from-monoliths-through-microservices-to-functions-ff464b95a44d)
+* [Serverless and GraphQL: A Perfect Match for the New Cloud Paradigm](https://thenewstack.io/serverless-graphql-perfect-match-new-cloud-paradigm/)
 
 ***
 
