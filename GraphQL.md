@@ -100,6 +100,7 @@
 * [GraphQL-API](https://github.com/coldog/graphql-api) is an opinionated Graphql framework for Rails that supports auto generating queries based on Active Record models and plain Ruby objects
 * [The steady rise of GraphQL](https://medium.freecodecamp.com/the-steady-rise-of-graphql-27b14e938164)
 * [Building APIs with Ruby on Rails and GraphQL](https://www.sitepoint.com/building-apis-ruby-rails-graphql/)
+* [Serverless and GraphQL: A Perfect Match for the New Cloud Paradigm](https://thenewstack.io/serverless-graphql-perfect-match-new-cloud-paradigm/)
 
 ***
 
