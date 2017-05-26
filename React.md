@@ -67,6 +67,9 @@
   - [on GitHub](https://github.com/reagent-project/reagent)
 * [Re-frame](https://github.com/Day8/re-frame/)
 * [React Forms](https://blog.risingstack.com/handling-react-forms-with-mobx-observables/)
+* [Styled components](https://styled-components.com/)
+  - [on GitHub](https://github.com/styled-components/styled-components)
+  - [Announcing 💅 styled-components v2: A smaller, faster drop-in upgrade with even more features](https://medium.com/styled-components/announcing-v2-f01ef3766ac2)
 * [React.js in Patterns](http://krasimirtsonev.com/blog/article/react-js-in-design-patterns)
   - [on GitHub](https://github.com/krasimir/react-in-patterns)
   - [Children in JSX](http://krasimirtsonev.com/blog/article/children-in-jsx)
@@ -128,6 +131,8 @@
   - Chapter 8 | [Making Things Dynamic (Create Chat Bot Demo)]()
   - Chapter 9 | [Reacting to What We Learned]()
 * [React Forms: Using Refs](https://css-tricks.com/react-forms-using-refs/)
+* Optimizing React Rendering
+  - [Part 1](https://flexport.engineering/optimizing-react-rendering-part-1-9634469dca02) 
 
 ***
 
