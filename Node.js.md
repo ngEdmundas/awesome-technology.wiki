@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Node.js](#node-js)
+* [npm](#npm)
 * [µWebSockets](#µwebsockets)
 
 ***
@@ -45,6 +46,11 @@
 * [NodeJS and Good Practices](https://blog.codeminer42.com/nodejs-and-good-practices-354e7d763626) - Separation of concerns doesn’t need to be boring
 * [How to build a Node.js API using Postgres, Lambda and API Gateway](https://medium.com/@peterhanssens/how-to-build-a-node-js-api-using-postgres-lambda-and-api-gateway-3211a4570cea)
 * [The Definitive Guide for Monitoring Node.js Applications](https://hackernoon.com/the-definitive-guide-for-monitoring-node-js-applications-404feeea5951)
+
+***
+
+### [npm](https://www.npmjs.com/)
+* [v5.0.0](http://blog.npmjs.org/post/161081169345/v500)
 
 ***
 
