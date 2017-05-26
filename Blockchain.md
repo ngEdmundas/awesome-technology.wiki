@@ -9,7 +9,7 @@
 * [Nasdaq Linq](#nasdaq-linq)
 * [Other](#other)
 * [Articles](#articles)
-gridx
+
 ***
 
 ### Awesome lists
@@ -37,6 +37,9 @@ gridx
 * [Decentralized Self-Organizing Systems](http://avc.com/2017/04/decentralized-self-organizing-systems/)
 * [Blockchain Moves Ahead With Nasdaq-Citi Platform, Hyperledger and Ethereum Growth](https://www.forbes.com/sites/tomgroenfeldt/2017/05/22/blockchain-moves-ahead-with-nasdaq-citi-platform-hyperledger-and-ethereum-growth/#6e7186fe7333)
 * [The new dream team: Business process management (BPM) and blockchain](https://developer.ibm.com/dwblog/2017/bpm-business-process-management-automation-blockchain/)
+* [Blockchain explained in plain English](https://www.constellationr.com/research/blockchain-explained-plain-english) ($995)
+  - [Article on ZDNet](http://www.zdnet.com/article/blockchain-explained-in-plain-english/)
+* [It's not just Bitcoin anymore...](http://www.bbc.com/news/business-40021902)
 
 ***
 
@@ -122,6 +125,8 @@ gridx
 * [The Dharma Protocol](https://dharma.io/) [@dharmaprotocol](https://twitter.com/dharmaprotocol)
   - [White paper](https://dharma.io/whitepaper)
   - [Introducing Dharma: A Protocol for Decentralized Peer-to-Peer Lending](https://blog.dharma.io/introducing-dharma-a-decentralized-protocol-for-peer-to-peer-lending-9922964fa8c5)
+* [Kin](http://kin.kik.com/)
+  - [Announcing Kin, a Cryptocurrency for an Open Future](https://medium.com/kinfoundation/announcing-kin-a-cryptocurrency-for-an-open-future-98f1da2f498a)
 
 ***
 
