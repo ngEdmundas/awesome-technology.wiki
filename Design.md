@@ -82,6 +82,7 @@
 * [How to not suck at design, a 5 minute guide for the non-designer](https://medium.com/startup-grind/how-to-not-suck-at-design-a-5-minute-guide-for-the-non-designer-291efac43037)
 * [8 graphic design trends for 2017](https://thenextweb.com/contributors/2017/05/23/8-graphic-design-trends-2017/)
 * [The Do’s And Don’ts of Infographic Color Selection](https://venngage.com/blog/infographic-design-the-dos-and-donts-of-color-selection/)
+* [Google launches animation tool so you can turn boring data into cool GIFs](https://thenextweb.com/google/2017/05/26/google-data-gif-maker/)
 
 ***
 
