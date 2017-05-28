@@ -132,6 +132,7 @@
   - [Introducing Dharma: A Protocol for Decentralized Peer-to-Peer Lending](https://blog.dharma.io/introducing-dharma-a-decentralized-protocol-for-peer-to-peer-lending-9922964fa8c5)
 * [Kin](http://kin.kik.com/)
   - [Announcing Kin, a Cryptocurrency for an Open Future](https://medium.com/kinfoundation/announcing-kin-a-cryptocurrency-for-an-open-future-98f1da2f498a)
+  - [Chat app Kik takes on Facebook with developer ecosystem built on the blockchain](https://techcrunch.com/2017/05/25/kik-makes-a-move-into-the-blockchain/)
 
 ***
 
