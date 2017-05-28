@@ -40,6 +40,7 @@
 * [Blockchain explained in plain English](https://www.constellationr.com/research/blockchain-explained-plain-english) ($995)
   - [Article on ZDNet](http://www.zdnet.com/article/blockchain-explained-in-plain-english/)
 * [It's not just Bitcoin anymore...](http://www.bbc.com/news/business-40021902)
+* [Thoughts on Tokens](https://medium.com/@balajis/thoughts-on-tokens-436109aabcbe): Tokens are early today, but will transform technology tomorrow
 
 ***
 
