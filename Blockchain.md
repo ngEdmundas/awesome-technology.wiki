@@ -41,6 +41,10 @@
   - [Article on ZDNet](http://www.zdnet.com/article/blockchain-explained-in-plain-english/)
 * [It's not just Bitcoin anymore...](http://www.bbc.com/news/business-40021902)
 * [Thoughts on Tokens](https://medium.com/@balajis/thoughts-on-tokens-436109aabcbe): Tokens are early today, but will transform technology tomorrow
+* Blockchains from the ground up
+  - Part 1: [How to maintain a reliable list across a small network without a central authority](http://johnmathews.eu/blockchain-introduction.html)
+    + Create a financial document that cannot be forged or disputed
+    + Create and maintain an accurate list of transactions
 
 ***
 
