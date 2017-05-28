@@ -68,6 +68,7 @@
 * [AWS API Gateway](https://aws.amazon.com/api-gateway/)
 * [Google Cloud Functions](https://cloud.google.com/functions/)
 * [Azure Functions](https://azure.microsoft.com/en-us/services/functions/)
+  - [Introducing Azure Functions Runtime preview](https://azure.microsoft.com/en-us/blog/introducing-azure-functions-runtime-preview/)
 * [iron.io](https://www.iron.io/)
   - [Iron Worker](https://www.iron.io/platform/ironworker/)
 * Joyent [Manta Functions](https://www.joyent.com/manta)
