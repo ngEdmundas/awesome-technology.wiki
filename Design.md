@@ -294,6 +294,7 @@
   - [350 Icons free pack](http://www.webalys.com/nova/free-icons.html)
   - Each icon line style and solid style
 * [Top 50 Free Icon Sets for Web Designers from 2016](https://speckyboy.com/top-50-free-icon-sets-2016/)
+* [Free Geometric UI Icons With A Fresh And Futuristic Twist (100 Icons, 6 Formats)](https://www.smashingmagazine.com/2017/05/free-geometric-ui-icons-ego/)
 
 ***
 
