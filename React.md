@@ -19,7 +19,8 @@
 * [@ReactJS_News](https://twitter.com/ReactJS_News)
 * [React Fiber Architecture](https://github.com/acdlite/react-fiber-architecture)
   - [The question Fiber answers for rendering in React](https://orlandohamsho.com/2017/03/26/the-question-fiber-answers-for-rendering-in-react/)
-* [React FAQ](https://github.com/timarney/react-faq)
+* [React FAQ](https://reactfaq.site/)
+  - [on GitHub](https://github.com/timarney/react-faq)
 * [React v15.4.0](https://facebook.github.io/react/blog/2016/11/16/react-v15.4.0.html)
 * YouTube channels
   - [KnowThen.com](https://www.youtube.com/channel/UC4nNCN49Fxexd30qtbzPDkg)
