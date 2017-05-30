@@ -29,6 +29,7 @@
   - [What's New in Create React App](https://facebook.github.io/react/blog/2017/05/18/whats-new-in-create-react-app.html)
   - [Facebook's new open source project makes it easier to get started with React](https://techcrunch.com/2016/07/22/facebooks-new-open-source-project-makes-it-easier-to-get-started-with-react/)
   - [Code Splitting in Create React App](http://serverless-stack.com/chapters/code-splitting-in-create-react-app.html)
+  - [How to get "create-react-app" to work with your API](https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/)
 * [React Axiom](http://react-axiom.com/) by [@wrgoto](https://twitter.com/wrgoto) from [@periscopeco](https://twitter.com/periscopeco)
   - [on gitHub](https://github.com/wgoto/react-axiom)
   - [Introducing React Axiom](https://hackernoon.com/introducing-react-axiom-84bf37a50adb)
