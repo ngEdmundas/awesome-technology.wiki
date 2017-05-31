@@ -135,7 +135,10 @@
   - Chapter 9 | [Reacting to What We Learned]()
 * [React Forms: Using Refs](https://css-tricks.com/react-forms-using-refs/)
 * Optimizing React Rendering
-  - [Part 1](https://flexport.engineering/optimizing-react-rendering-part-1-9634469dca02) 
+  - [Part 1](https://flexport.engineering/optimizing-react-rendering-part-1-9634469dca02)
+* [Storybook](https://storybook.js.org/) ([@storybookjs](https://twitter.com/storybookjs))
+  - [on GitHub](https://github.com/storybooks/storybook)
+  - [Announcing Storybook 3.0](https://medium.com/storybookjs/announcing-storybook-3-0-329748b8f4cd)
 
 ***
 
