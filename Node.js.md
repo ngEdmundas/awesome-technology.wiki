@@ -46,6 +46,16 @@
 * [NodeJS and Good Practices](https://blog.codeminer42.com/nodejs-and-good-practices-354e7d763626) - Separation of concerns doesn’t need to be boring
 * [How to build a Node.js API using Postgres, Lambda and API Gateway](https://medium.com/@peterhanssens/how-to-build-a-node-js-api-using-postgres-lambda-and-api-gateway-3211a4570cea)
 * [The Definitive Guide for Monitoring Node.js Applications](https://hackernoon.com/the-definitive-guide-for-monitoring-node-js-applications-404feeea5951)
+* [Node v8.0.0 (Current)](https://nodejs.org/en/blog/release/v8.0.0/)
+  - Say hello to npm version 5.0.0
+  - Say hello to V8 5.8
+  - Say hello to the Node.js API (N-API)
+  - Say hello to async_hooks
+  - Say hello to the WHATWG URL parser
+  - Buffer changes
+  - Improved support for Promises
+  - Experimental inspector JavaScript API
+  - Long Term Support
 
 ***
 
