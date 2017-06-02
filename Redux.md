@@ -2,6 +2,7 @@
 * [React-redux](https://github.com/reactjs/react-redux)
 * [Awesome Redux](https://github.com/xgrommx/awesome-redux)
 * [Awesome Redux](https://github.com/brillout/awesome-redux)
+* [React/Redux links](https://github.com/markerikson/react-redux-links) - Curated tutorial and resource links I've collected on React, Redux, ES6, and more
 * [Redux like Dan Abramov](https://medium.com/@hackupstate/redux-like-dan-abramov-7f4184979219)
 * [How should you React to Redux](http://www.slideshare.net/brainhubpl/how-should-you-react-to-redux)
 * [Minimal Redux Setup](https://medium.com/@benevolentNinja/minimal-redux-setup-e6a10fcbcb68)
