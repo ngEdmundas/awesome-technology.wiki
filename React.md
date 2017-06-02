@@ -65,7 +65,9 @@
 * [Exploring React’s State Propagation](https://www.sitepoint.com/exploring-reacts-state-propagation/)
 * [Remote Data JS](http://javascriptplayground.com/blog/2016/06/remote-data-js/)
   - [on GitHub](https://github.com/jackfranklin/remote-data-js)
-* [Nova](http://www.telescopeapp.org/blog/introducing-nova-a-new-kind-of-back-end-for-react-apps/)
+* [Vulcan.js](http://vulcanjs.org/) (formerly Telescope) - The full-stack React+GraphQL framework
+  - [on GitHub](https://github.com/VulcanJS/Vulcan)
+  - [Nova](http://www.telescopeapp.org/blog/introducing-nova-a-new-kind-of-back-end-for-react-apps/)
 * [Reagent](http://reagent-project.github.io/)
   - [on GitHub](https://github.com/reagent-project/reagent)
 * [Re-frame](https://github.com/Day8/re-frame/)
@@ -143,6 +145,8 @@
 * [React’s Five Fingers of Death. Master these five concepts, then master React](https://medium.freecodecamp.com/the-5-things-you-need-to-know-to-understand-react-a1dbd5d114a3)
 * [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0) by Dan Abramov
 * [React Training](https://github.com/ReactTraining/) on GitHub
+* [Recompose](https://github.com/acdlite/recompose/) on Github
+  - Recompose is a React utility belt for function components and higher-order components. Think of it like lodash for React
 
 ***
 
