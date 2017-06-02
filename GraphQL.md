@@ -101,6 +101,8 @@
 * [The steady rise of GraphQL](https://medium.freecodecamp.com/the-steady-rise-of-graphql-27b14e938164)
 * [Building APIs with Ruby on Rails and GraphQL](https://www.sitepoint.com/building-apis-ruby-rails-graphql/)
 * [Serverless and GraphQL: A Perfect Match for the New Cloud Paradigm](https://thenewstack.io/serverless-graphql-perfect-match-new-cloud-paradigm/)
+* [Vulcan.js](http://vulcanjs.org/) - The full-stack React+GraphQL framework
+  - [on GitHub](https://github.com/VulcanJS/Vulcan)
 
 ***
 
