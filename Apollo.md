@@ -7,6 +7,8 @@
   - [Blog of Sashko Stubailo](https://dev-blog.apollodata.com/@stubailo) [@stubailo](http://twitter.com/stubailo)
   - [Blog of Jonas Helfer](https://dev-blog.apollodata.com/@helfer) [@helferjs](http://twitter.com/helferjs)
 * [graphql-tools](http://dev.apollodata.com/tools/graphql-tools/index.html)
+  - [on GitHub](https://github.com/apollographql/graphql-tools) - Build and mock your GraphQL.js schema using the schema language
+  - [graphql-tools: A simpler way to create GraphQL APIs](https://dev-blog.apollodata.com/graphql-tools-a-simpler-way-to-create-graphql-apis-eadf018f3766)
 * [graphql-subscriptions](https://github.com/apollographql/graphql-subscriptions)
   - [subscriptions-transport-ws](https://github.com/apollographql/subscriptions-transport-ws)
   - [New release of GraphQL Subscriptions for Javascript](https://dev-blog.apollodata.com/new-release-of-graphql-subscriptions-for-javascript-f11be19e6569)
