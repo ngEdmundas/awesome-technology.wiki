@@ -147,6 +147,9 @@
 * [React Training](https://github.com/ReactTraining/) on GitHub
 * [Recompose](https://github.com/acdlite/recompose/) on Github
   - Recompose is a React utility belt for function components and higher-order components. Think of it like lodash for React
+* [React Live](https://react-live.philpl.com/)
+  - [on GitHub](https://github.com/FormidableLabs/react-live)
+  - [Demo](https://react-live-demo.philpl.com/)
 
 ***
 
