@@ -46,7 +46,7 @@
     + **Legal Tech**: [clause](http://clause.io/), [Blocknotary](http://blocknotary.com/), [Dot Blockchain Music](http://dotblockchainmusic.com/), [ascribe](https://www.ascribe.io/), [Aragon](https://aragon.one/), [BoardRoom](http://boardroom.to/)
     + **Supplychain & Logistics**: [Provenance](https://www.provenance.org/), [Wave](http://wavebl.com/), [EverLedger](https://www.everledger.io/), [SkuChain](https://www.skuchain.com/), [BlockVerify](http://www.blockverify.io/)
     + **Attention**: [UserFeeds](http://userfeeds.io/), [Steem](https://steem.io/), [basic attention token](https://basicattentiontoken.org), [Brave](https://brave.com/)
-    + **Energy**: [innogy](http://www.innogy.co.uk/), [GSy](http://gridsingularity.com/), [Share & Charge](https://shareandcharge.com/), ?, [LO3 Energy](http://lo3energy.com/), [Electron](http://www.electron.org.uk/)
+    + **Energy**: [innogy](http://www.innogy.co.uk/), [GSy](http://gridsingularity.com/), [Share & Charge](https://shareandcharge.com/), ?, [LO3 Energy](http://lo3energy.com/), [Electron](http://www.electron.org.uk/), [Grid+](https://gridplus.io/)
     + **Cryptocurrencies**: [Monero](https://getmonero.org/), [Zcash](https://z.cash/), [Dash](https://www.dash.org/), [bitcoin](https://bitcoin.org/), [LiteCoin](https://litecoin.org/)
   - Medium accounts
     + bitcoin, ethereum, Ripple, Hyperledger Project, æternity, BigchainDB, OpenBazaar, Sia Tech, Storj, Golem Project, Augur, Gnosis, Oraclize, Blockstack Inc, The uPort Project, Filament, Lisk, Token, slock.it, Neufund, Blockchain Capital, ShapeShift.io, Coinbase, Ledger, CoinDash.io, Melon Project, The Bancor Protocol, ICONOMI, Smith and Crown, CoinFund, ICO Alert, Clause, Block Notary, ascribe, Provenance, Basic Attention Token
@@ -151,10 +151,14 @@
     + ethereumjs-accounts is an in-browser Javascript module for securely managing Ethereum accounts and signing transactions remotely, without a local RPC node
     + ethereumH - Haskell Ethereum Client
     + ethereumJ - The Java Ethereum Client
-  - GridX [@gridx_network](https://twitter.com/gridx_network)
-    + [GridX — The future of energy markets](https://medium.com/gridx/gridx-the-future-of-energy-markets-da104c285363)
+  - Grid+ [@gridplus_energy](https://twitter.com/gridplus_energy)
+    + [on GitHub]https://github.com/GridPlus)
+    + Blog
+      * 1. [The future of energy markets](https://blog.gridplus.io/gridx-the-future-of-energy-markets-da104c285363)
+      * 2. [Electricity Markets 101](https://blog.gridplus.io/grid-2-electricity-markets-101-c61fefcb6531)
+      * 3. [User Agency and IoT Identity](https://blog.gridplus.io/grid-3-user-agency-and-iot-identity-ce36239b9e2b)
 * [@WeiFund](https://twitter.com/WeiFund)
- * [The Financial Tech Revolution Will Be Tokenized](http://fortune.com/2017/05/20/ethereum-ico-blockchain-token/)
+* [The Financial Tech Revolution Will Be Tokenized](http://fortune.com/2017/05/20/ethereum-ico-blockchain-token/)
 * [The Dharma Protocol](https://dharma.io/) [@dharmaprotocol](https://twitter.com/dharmaprotocol)
   - [White paper](https://dharma.io/whitepaper)
   - [Introducing Dharma: A Protocol for Decentralized Peer-to-Peer Lending](https://blog.dharma.io/introducing-dharma-a-decentralized-protocol-for-peer-to-peer-lending-9922964fa8c5)
