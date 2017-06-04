@@ -19,6 +19,7 @@
   - [The Elements of UX & UI Visualized](https://medium.com/@bankai_ux/the-elements-of-ux-ui-visualized-5140254a8b76)
 * [The Best User Experience (UX) tools – an overview](https://mopinion.com/best-user-experience-ux-tools-overview/)
 * [The End of Web Forms](https://www.toptal.com/designers/ux/end-of-web-forms-conversational-uis-chatbots)
+* [Designing More Efficient Forms: Structure, Inputs, Labels And Actions](https://blogs.adobe.com/creativecloud/designing-more-efficient-forms-structure-inputs-labels-and-actions/)
 
 ### Lean UX
 * [What is Lean UX?](https://www.oreilly.com/ideas/what-is-lean-ux)
