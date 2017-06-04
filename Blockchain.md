@@ -26,24 +26,24 @@
 * [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203)
   - Protocols and Infrastructure
     + **Public Blockchains**: [bitcoin](https://bitcoin.org/), [ethereum](https://www.ethereum.org/), [Tendermint](https://tendermint.com/), [Nxt.](https://nxt.org/)
-    + **Private Blockchains**: A, *, C., Ripple, Chain, Hyperledger
-    + **Scallability & Interoperability**: æternity, BigchainDB, CØSMOS, Interledger, Raiden Network, Lightning Network
-    + **Marketplaces Infrastructure**: OpenBazaar, ?, ?, particl
+    + **Private Blockchains**: ?A?, [MultiChain](http://www.multichain.com/), [Corda](https://www.corda.net/), [Ripple](https://ripple.com/), [Chain](https://chain.com/), [Hyperledger](https://www.hyperledger.org/)
+    + **Scallability & Interoperability**: [æternity](https://www.aeternity.com/), [BigchainDB](https://www.bigchaindb.com/), [CØSMOS](https://cosmos.network/), [Interledger](https://interledger.org/), [Raiden Network](http://raiden.network/), [Lightning Network](https://lightning.network/)
+    + **Marketplaces Infrastructure**: [OpenBazaar](https://www.openbazaar.org/), ?, [particl](https://particl.io/)
   - Middleware & DevTech
-    + **Distributed Storage**: IPFS, Filecoin, Storj, Sia Tech, ?Wivebox?
-    + **Distributed Computing**: golem, [ethereum](https://www.ethereum.org/), ?ifx.ec?
-    + **External Data**: augur, GNOSIS, oraclize
-    + **Identity & Privacy**: Blockstack, uport, Mysterium Network, civic, MadHive
-    + **IoT & mesh networks**: IOTA, Chain of Things, Filament
-    + **DevTech**: Lisk, Token, Slock.it, parity, MetaMesh
+    + **Distributed Storage**: [IPFS](https://ipfs.io/), Filecoin, Storj, [sia](http://sia.tech/), ?Wiuebox?
+    + **Distributed Computing**: [golem](https://golem.network/), [ethereum](https://www.ethereum.org/), [iEx.ec](http://iex.ec/)
+    + **External Data**: [augur](https://augur.net/), [GNOSIS](https://gnosis.pm/), [oraclize](http://www.oraclize.it/)
+    + **Identity & Privacy**: [Blockstack](https://blockstack.org/), [uPort](https://www.uport.me/), [Mysterium Network](https://mysterium.network/), [civic](https://www.civic.com/), [MadHive](http://madhive.com/)
+    + **IoT & mesh networks**: [IOTA](https://www.iotatoken.com/), [Chain of Things](https://www.chainofthings.com/), [Filament](https://filament.com/)
+    + **DevTech**: [Lisk](https://lisk.io/), [Token](https://www.tokenbrowser.com/), [Slock.it](https://slock.it/), [parity](https://parity.io/), [MetaMask](https://metamask.io/)
   - Capital & Liquidity
-    + **Crypto Funds**: NeuFund, Polychain Capital, ?D?, Blockchain Capital, Digital Currency Group
-    + **Exchanges & Wallets**: ShapeShift, coinbase, Kraken, exodus, Jaxxx, Poloniex, Ledger Wallet
-    + **Asset Management**: CoinDash, PRISM, Melonport, EDC, ICONOMY, Bancor
-    + **Analytics & Resources**: CryptoCompare, CoinCap, Santiment, Smith + Crown, Adel, Icorating Beta, TokenMarket, Wings, CoinFund, ICO Alert, CoinGecko
+    + **Crypto Funds**: [NeuFund](https://neufund.org/), [Polychain Capital](http://polychain.capital/), [DAO](https://forum.daohub.org/), [Blockchain Capital](http://blockchain.capital/), [Digital Currency Group](http://dcg.co/)
+    + **Exchanges & Wallets**: [ShapeShift](https://shapeshift.io/), [coinbase](https://www.coinbase.com/), [Kraken](https://www.kraken.com/), [Exodus](https://www.exodus.io/), [Jaxx](https://jaxx.io/), [Poloniex](https://poloniex.com/), [Ledger Wallet](https://www.ledgerwallet.com/)
+    + **Asset Management**: [CoinDash](https://www.coindash.io/), [PRISM](https://prism.exchange/), [Melonport](https://melonport.com/), [EDC Equibit](https://equibit.org/), [ICONOMY](https://www.iconomi.net/), [Bancor Protocol](https://bancor.network/)
+    + **Analytics & Resources**: [CryptoCompare](https://www.cryptocompare.com/), [CoinCap](https://coincap.io/), [Santiment](http://www.santiment.net/), [Smith + Crown](https://www.smithandcrown.com/), [Adel](https://www.adelphoi.io/), [ICOrating Beta](http://icorating.com/), [TokenMarket](https://www.tokenmarket.net/), [Wings](https://wings.ai/), [CoinFund](https://coinfund.io/), [ICO Alert](https://www.icoalert.com/), [CoinGecko](https://www.coingecko.com/)
   - Applications
-    + **GovTech**: Democracy Earth, FLUX, Bitnation
-    + **Legal Tech**: caluse, Blocknotary, dot blockchain music, ascribe, ?, BoardRoom
+    + **GovTech**: [Democracy Earth](http://democracy.earth/), [FLUX](https://voteflux.org/)/[The Flux Startup](http://thefluxstartup.com/), [BITNATION](https://bitnation.co/)
+    + **Legal Tech**: [clause](http://clause.io/), Blocknotary, dot blockchain music, ascribe, [Aragon](https://aragon.one/), BoardRoom
     + **Supplychain & Logistics**: Provenance, Wave, EverLedger, SkuChain, BlockVerify
     + **Attention**: UserFeeds, Steem, Basic Attention Token, ?, ?
     + **Energy**: innogy, GSy, Share & Charge, ?, ?
