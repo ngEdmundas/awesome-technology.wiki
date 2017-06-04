@@ -30,7 +30,7 @@
     + **Scallability & Interoperability**: [æternity](https://www.aeternity.com/), [BigchainDB](https://www.bigchaindb.com/), [CØSMOS](https://cosmos.network/), [Interledger](https://interledger.org/), [Raiden Network](http://raiden.network/), [Lightning Network](https://lightning.network/)
     + **Marketplaces Infrastructure**: [OpenBazaar](https://www.openbazaar.org/), ?, [particl](https://particl.io/)
   - Middleware & DevTech
-    + **Distributed Storage**: [IPFS](https://ipfs.io/), [Filecoin](https://filecoin.io/), [Storj](https://storj.io/), [sia](http://sia.tech/), ?Wiuebox?
+    + **Distributed Storage**: [IPFS](https://ipfs.io/), [Filecoin](https://filecoin.io/), [Storj](https://storj.io/), [sia](http://sia.tech/), [MINEBOX](https://minebox.io/)
     + **Distributed Computing**: [golem](https://golem.network/), [ethereum](https://www.ethereum.org/), [iEx.ec](http://iex.ec/)
     + **External Data**: [augur](https://augur.net/), [GNOSIS](https://gnosis.pm/), [oraclize](http://www.oraclize.it/)
     + **Identity & Privacy**: [Blockstack](https://blockstack.org/), [uPort](https://www.uport.me/), [Mysterium Network](https://mysterium.network/), [civic](https://www.civic.com/), [MadHive](http://madhive.com/)
