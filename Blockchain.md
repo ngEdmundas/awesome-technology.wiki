@@ -30,7 +30,7 @@
     + **Scallability & Interoperability**: [æternity](https://www.aeternity.com/), [BigchainDB](https://www.bigchaindb.com/), [CØSMOS](https://cosmos.network/), [Interledger](https://interledger.org/), [Raiden Network](http://raiden.network/), [Lightning Network](https://lightning.network/)
     + **Marketplaces Infrastructure**: [OpenBazaar](https://www.openbazaar.org/), ?, [particl](https://particl.io/)
   - Middleware & DevTech
-    + **Distributed Storage**: [IPFS](https://ipfs.io/), Filecoin, Storj, [sia](http://sia.tech/), ?Wiuebox?
+    + **Distributed Storage**: [IPFS](https://ipfs.io/), [Filecoin](https://filecoin.io/), [Storj](https://storj.io/), [sia](http://sia.tech/), ?Wiuebox?
     + **Distributed Computing**: [golem](https://golem.network/), [ethereum](https://www.ethereum.org/), [iEx.ec](http://iex.ec/)
     + **External Data**: [augur](https://augur.net/), [GNOSIS](https://gnosis.pm/), [oraclize](http://www.oraclize.it/)
     + **Identity & Privacy**: [Blockstack](https://blockstack.org/), [uPort](https://www.uport.me/), [Mysterium Network](https://mysterium.network/), [civic](https://www.civic.com/), [MadHive](http://madhive.com/)
@@ -43,7 +43,7 @@
     + **Analytics & Resources**: [CryptoCompare](https://www.cryptocompare.com/), [CoinCap](https://coincap.io/), [Santiment](http://www.santiment.net/), [Smith + Crown](https://www.smithandcrown.com/), [Adel](https://www.adelphoi.io/), [ICOrating Beta](http://icorating.com/), [TokenMarket](https://www.tokenmarket.net/), [Wings](https://wings.ai/), [CoinFund](https://coinfund.io/), [ICO Alert](https://www.icoalert.com/), [CoinGecko](https://www.coingecko.com/)
   - Applications
     + **GovTech**: [Democracy Earth](http://democracy.earth/), [FLUX](https://voteflux.org/)/[The Flux Startup](http://thefluxstartup.com/), [BITNATION](https://bitnation.co/)
-    + **Legal Tech**: [clause](http://clause.io/), Blocknotary, dot blockchain music, ascribe, [Aragon](https://aragon.one/), BoardRoom
+    + **Legal Tech**: [clause](http://clause.io/), [Blocknotary](http://blocknotary.com/), [Dot Blockchain Music](http://dotblockchainmusic.com/), [ascribe](https://www.ascribe.io/), [Aragon](https://aragon.one/), [BoardRoom](http://boardroom.to/)
     + **Supplychain & Logistics**: Provenance, Wave, EverLedger, SkuChain, BlockVerify
     + **Attention**: UserFeeds, Steem, Basic Attention Token, ?, ?
     + **Energy**: innogy, GSy, Share & Charge, ?, ?
