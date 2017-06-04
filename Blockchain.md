@@ -25,13 +25,13 @@
 ### Blockchain
 * [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203)
   - Protocols and Infrastructure
-    + **Public Blockchains**: bitcoin, ethereum, Tendermint, Nxt
+    + **Public Blockchains**: [bitcoin](https://bitcoin.org/), [ethereum](https://www.ethereum.org/), [Tendermint](https://tendermint.com/), [Nxt.](https://nxt.org/)
     + **Private Blockchains**: A, *, C., Ripple, Chain, Hyperledger
     + **Scallability & Interoperability**: æternity, BigchainDB, CØSMOS, Interledger, Raiden Network, Lightning Network
     + **Marketplaces Infrastructure**: OpenBazaar, ?, ?, particl
   - Middleware & DevTech
     + **Distributed Storage**: IPFS, Filecoin, Storj, Sia Tech, ?Wivebox?
-    + **Distributed Computing**: golem, ethereum, ?ifx.ec?
+    + **Distributed Computing**: golem, [ethereum](https://www.ethereum.org/), ?ifx.ec?
     + **External Data**: augur, GNOSIS, oraclize
     + **Identity & Privacy**: Blockstack, uport, Mysterium Network, civic, MadHive
     + **IoT & mesh networks**: IOTA, Chain of Things, Filament
@@ -90,7 +90,7 @@
 
 ***
 
-### Ethereum
+### [Ethereum](https://www.ethereum.org/)
 * [Awesome Ethereum](https://github.com/btomashvili/awesome-ethereum)
 * Enterprise Ethereum Alliance
   - [Enterprise Ethereum Alliance Officially Launches](https://www.ethnews.com/enterprise-ethereum-alliance-officially-launches)
