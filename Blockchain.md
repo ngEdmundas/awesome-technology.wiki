@@ -25,49 +25,29 @@
 ### Blockchain
 * [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203)
   - Protocols and Infrastructure
-    + Public Blockchains
-      * bitcoin, ethereum, Tendermint, Nxt
-    + Private Blockchains
-      * A, *, C., Ripple, Chain, Hyperledger
-    + Scallability & Interoperability
-      * æternity, BigchainDB, CØSMOS, Interledger, Raiden Network, Lightning Network
-    + Marketplaces Infrastructure
-      OpenBazaar, ?, ?, particl
+    + **Public Blockchains**: bitcoin, ethereum, Tendermint, Nxt
+    + **Private Blockchains**: A, *, C., Ripple, Chain, Hyperledger
+    + **Scallability & Interoperability**: æternity, BigchainDB, CØSMOS, Interledger, Raiden Network, Lightning Network
+    + **Marketplaces Infrastructure**: OpenBazaar, ?, ?, particl
   - Middleware & DevTech
-    + Distributed Storage
-      * IPFS, Filecoin, Storj, Sia Tech, ?Wivebox?
-    + Distributed Computing
-      * golem, ethereum, ?ifx.ec?
-    + External Data
-      * augur, GNOSIS, oraclize
-    + Identity & Privacy
-      * Blockstack, uport, Mysterium Network, civic, MadHive
-    + IoT & mesh networks
-      * IOTA, chain of things, Filament
-    + DevTech
-      Lisk, Token, Slock.it, parity, MetaMesh
+    + **Distributed Storage**: IPFS, Filecoin, Storj, Sia Tech, ?Wivebox?
+    + **Distributed Computing**: golem, ethereum, ?ifx.ec?
+    + **External Data**: augur, GNOSIS, oraclize
+    + **Identity & Privacy**: Blockstack, uport, Mysterium Network, civic, MadHive
+    + **IoT & mesh networks**: IOTA, Chain of Things, Filament
+    + **DevTech**: Lisk, Token, Slock.it, parity, MetaMesh
   - Capital & Liquidity
-    + Crypto Funds
-      * NeuFund, Polychain Capital, ?D?, Blockchain Capital, Digital Currency Group
-    + Exchanges & Wallets
-      * ShapeShift, coinbase, Kraken, exodus, Jaxxx, Poloniex, Ledger Wallet
-    + Asset Management
-      * CoinDash, PRISM, Melonport, EDC, ICONOMY, Bancor
-    + Analytics & Resources
-      * CryptoCompare, CoinCap, Santiment, Smith + Crown, Adel, Icorating Beta, TokenMarket, Wings, CoinFund, ICO Alert, CoinGecko
+    + **Crypto Funds**: NeuFund, Polychain Capital, ?D?, Blockchain Capital, Digital Currency Group
+    + **Exchanges & Wallets**: ShapeShift, coinbase, Kraken, exodus, Jaxxx, Poloniex, Ledger Wallet
+    + **Asset Management**: CoinDash, PRISM, Melonport, EDC, ICONOMY, Bancor
+    + **Analytics & Resources**: CryptoCompare, CoinCap, Santiment, Smith + Crown, Adel, Icorating Beta, TokenMarket, Wings, CoinFund, ICO Alert, CoinGecko
   - Applications
-    + GovTech
-      * Democracy Earth, FLUX, Bitnation
-    + Legal Tech
-      * caluse, Blocknotary, dot blockchain music, ascribe, ?, BoardRoom
-    + Supplychain & Logistics
-      * Provenance, Wave, EverLedger, SkuChain, BlockVerify
-    + Attention
-      * UserFeeds, Steem, Basic Attention Token, ?, ?
-    + Energy
-      * innogy, GSy, Ahare & Charge, ?, ?
-    + Cryptocurrencies
-      Monero, Zcash, Dash, Bitcoin, LiteCoin
+    + **GovTech**: Democracy Earth, FLUX, Bitnation
+    + **Legal Tech**: caluse, Blocknotary, dot blockchain music, ascribe, ?, BoardRoom
+    + **Supplychain & Logistics**: Provenance, Wave, EverLedger, SkuChain, BlockVerify
+    + **Attention**: UserFeeds, Steem, Basic Attention Token, ?, ?
+    + **Energy**: innogy, GSy, Share & Charge, ?, ?
+    + **Cryptocurrencies**: Monero, Zcash, Dash, Bitcoin, LiteCoin
   - Medium accounts
     + bitcoin, ethereum, Ripple, Hyperledger Project, æternity, BigchainDB, OpenBazaar, Sia Tech, Storj, Golem Project, Augur, Gnosis, Oraclize, Blockstack Inc, The uPort Project, Filament, Lisk, Token, slock.it, Neufund, Blockchain Capital, ShapeShift.io, Coinbase, Ledger, CoinDash.io, Melon Project, The Bancor Protocol, ICONOMI, Smith and Crown, CoinFund, ICO Alert, Clause, Block Notary, ascribe, Provenance, Basic Attention Token
 * [Open source Blockchain platforms](https://lightrains.com/blogs/opensource-blockchain-platforms)
