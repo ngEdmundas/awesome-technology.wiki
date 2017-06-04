@@ -23,7 +23,7 @@
 ***
 
 ### Blockchain
-* [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203)
+* [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203) by Alexander Ruppert [@EarlybirdVC](https://twitter.com/EarlybirdVC)
   - Protocols and Infrastructure
     + **Public Blockchains**: [bitcoin](https://bitcoin.org/), [ethereum](https://www.ethereum.org/), [Tendermint](https://tendermint.com/), [Nxt.](https://nxt.org/)
     + **Private Blockchains**: ?A?, [MultiChain](http://www.multichain.com/), [Corda](https://www.corda.net/), [Ripple](https://ripple.com/), [Chain](https://chain.com/), [Hyperledger](https://www.hyperledger.org/)
@@ -44,10 +44,10 @@
   - Applications
     + **GovTech**: [Democracy Earth](http://democracy.earth/), [FLUX](https://voteflux.org/)/[The Flux Startup](http://thefluxstartup.com/), [BITNATION](https://bitnation.co/)
     + **Legal Tech**: [clause](http://clause.io/), [Blocknotary](http://blocknotary.com/), [Dot Blockchain Music](http://dotblockchainmusic.com/), [ascribe](https://www.ascribe.io/), [Aragon](https://aragon.one/), [BoardRoom](http://boardroom.to/)
-    + **Supplychain & Logistics**: Provenance, Wave, EverLedger, SkuChain, BlockVerify
-    + **Attention**: UserFeeds, Steem, Basic Attention Token, ?, ?
-    + **Energy**: innogy, GSy, Share & Charge, ?, ?
-    + **Cryptocurrencies**: Monero, Zcash, Dash, Bitcoin, LiteCoin
+    + **Supplychain & Logistics**: [Provenance](https://www.provenance.org/), [Wave](http://wavebl.com/), [EverLedger](https://www.everledger.io/), [SkuChain](https://www.skuchain.com/), [BlockVerify](http://www.blockverify.io/)
+    + **Attention**: [UserFeeds](http://userfeeds.io/), [Steem](https://steem.io/), [basic attention token](https://basicattentiontoken.org), [Brave](https://brave.com/)
+    + **Energy**: [innogy](http://www.innogy.co.uk/), [GSy](http://gridsingularity.com/), [Share & Charge](https://shareandcharge.com/), ?, [LO3 Energy](http://lo3energy.com/), [Electron](http://www.electron.org.uk/)
+    + **Cryptocurrencies**: [Monero](https://getmonero.org/), [Zcash](https://z.cash/), [Dash](https://www.dash.org/), [bitcoin](https://bitcoin.org/), [LiteCoin](https://litecoin.org/)
   - Medium accounts
     + bitcoin, ethereum, Ripple, Hyperledger Project, æternity, BigchainDB, OpenBazaar, Sia Tech, Storj, Golem Project, Augur, Gnosis, Oraclize, Blockstack Inc, The uPort Project, Filament, Lisk, Token, slock.it, Neufund, Blockchain Capital, ShapeShift.io, Coinbase, Ledger, CoinDash.io, Melon Project, The Bancor Protocol, ICONOMI, Smith and Crown, CoinFund, ICO Alert, Clause, Block Notary, ascribe, Provenance, Basic Attention Token
 * [Open source Blockchain platforms](https://lightrains.com/blogs/opensource-blockchain-platforms)
