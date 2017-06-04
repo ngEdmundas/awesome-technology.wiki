@@ -7,6 +7,7 @@
 * [Hyperledger](#hyperledger)
 * [Chain](#chain)
 * [Nasdaq Linq](#nasdaq-linq)
+* [BigChainDB](#bigchaindb)
 * [Other](#other)
 * [Articles](#articles)
 
@@ -22,6 +23,53 @@
 ***
 
 ### Blockchain
+* [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203)
+  - Protocols and Infrastructure
+    + Public Blockchains
+      * bitcoin, ethereum, Tendermint, Nxt
+    + Private Blockchains
+      * A, *, C., Ripple, Chain, Hyperledger
+    + Scallability & Interoperability
+      * æternity, BigchainDB, CØSMOS, Interledger, Raiden Network, Lightning Network
+    + Marketplaces Infrastructure
+      OpenBazaar, ?, ?, particl
+  - Middleware & DevTech
+    + Distributed Storage
+      * IPFS, Filecoin, Storj, Sia Tech, ?Wivebox?
+    + Distributed Computing
+      * golem, ethereum, ?ifx.ec?
+    + External Data
+      * augur, GNOSIS, oraclize
+    + Identity & Privacy
+      * Blockstack, uport, Mysterium Network, civic, MadHive
+    + IoT & mesh networks
+      * IOTA, chain of things, Filament
+    + DevTech
+      Lisk, Token, Slock.it, parity, MetaMesh
+  - Capital & Liquidity
+    + Crypto Funds
+      * NeuFund, Polychain Capital, ?D?, Blockchain Capital, Digital Currency Group
+    + Exchanges & Wallets
+      * ShapeShift, coinbase, Kraken, exodus, Jaxxx, Poloniex, Ledger Wallet
+    + Asset Management
+      * CoinDash, PRISM, Melonport, EDC, ICONOMY, Bancor
+    + Analytics & Resources
+      * CryptoCompare, CoinCap, Santiment, Smith + Crown, Adel, Icorating Beta, TokenMarket, Wings, CoinFund, ICO Alert, CoinGecko
+  - Applications
+    + GovTech
+      * Democracy Earth, FLUX, Bitnation
+    + Legal Tech
+      * caluse, Blocknotary, dot blockchain music, ascribe, ?, BoardRoom
+    + Supplychain & Logistics
+      * Provenance, Wave, EverLedger, SkuChain, BlockVerify
+    + Attention
+      * UserFeeds, Steem, Basic Attention Token, ?, ?
+    + Energy
+      * innogy, GSy, Ahare & Charge, ?, ?
+    + Cryptocurrencies
+      Monero, Zcash, Dash, Bitcoin, LiteCoin
+  - Medium accounts
+    + bitcoin, ethereum, Ripple, Hyperledger Project, æternity, BigchainDB, OpenBazaar, Sia Tech, Storj, Golem Project, Augur, Gnosis, Oraclize, Blockstack Inc, The uPort Project, Filament, Lisk, Token, slock.it, Neufund, Blockchain Capital, ShapeShift.io, Coinbase, Ledger, CoinDash.io, Melon Project, The Bancor Protocol, ICONOMI, Smith and Crown, CoinFund, ICO Alert, Clause, Block Notary, ascribe, Provenance, Basic Attention Token
 * [Open source Blockchain platforms](https://lightrains.com/blogs/opensource-blockchain-platforms)
   - [Eris](https://erisindustries.com/) | [HydraChain](http://hydrachain.com/) | [MultiChain](http://www.multichain.com/) | [OpenChain](https://www.openchain.org/) | [Ethereum Project](https://www.ethereum.org/)
 * [9 Things I Learned Working In Blockchain for 24 months](https://medium.com/@leecocking/9-things-i-learned-working-in-blockchain-for-24-months-cb64b8605780)
@@ -164,27 +212,39 @@
 
 ### Nasdaq Linq
   - [Hands On With Linq, Nasdaq's Private Markets Blockchain Project](http://www.coindesk.com/hands-on-with-linq-nasdaqs-private-markets-blockchain-project/)
-* [BigchainDB](https://www.bigchaindb.com/) - A Scalable Blockchain Database
-  - [on Github](https://github.com/bigchaindb)
-  - [@BigchainDB](https://twitter.com/BigchainDB)
-  - [Whitepaper](https://www.bigchaindb.com/whitepaper/) ([PDF](https://www.bigchaindb.com/whitepaper/bigchaindb-whitepaper.pdf))
-    + 1M writes/sec
-    + PB capacity
-    + Linear scaling
-    + Native Support for Multiassets
-    + Big Data Query
-    + Custom assets, transactions, permissions and transparency
-    + Permissions at transaction level
-    + Federation Consensus Model - super-peer P2P network
-    + Open Source
-    + Public or Private
-  - [How it Works?](https://www.bigchaindb.com/features/)
-  - [Roadmap](https://github.com/bigchaindb/org/blob/master/ROADMAP.md)
-  - [Blog](https://blog.bigchaindb.com/)
-    + [BigchainDB Features, Present & Future](https://blog.bigchaindb.com/bigchaindb-features-present-future-2cc6cdb93ddd) - A Guideline for Developers
-    + [Blockchains for Big Data](https://blog.bigchaindb.com/blockchains-for-big-data-from-data-audit-trails-to-a-universal-data-exchange-cf9956ec58ea) - From Data Audit Trails to a Universal Data Exchange
-    + [Blockchains for Artificial Intelligence](https://blog.bigchaindb.com/blockchains-for-artificial-intelligence-ec63b0284984) - From Decentralized Model Exchanges to Model Audit Trails
-  - [Docker image](https://store.docker.com/community/images/bigchaindb/bigchaindb)
+
+***
+
+### [DFINITY](https://dfinity.network/)
+* The Intelligent Decentralized Cloud
+* [@dfinity_network](https://twitter.com/dfinity_network)
+* [DFINITY In A Nutshell — A Non Technical Introduction](https://medium.com/dfinity-network-blog/dfinity-in-a-nutshell-a-non-technical-introduction-ec45ec5967c1)
+* [String Labs](http://string.technology/)
+
+***
+
+### [BigchainDB](https://www.bigchaindb.com/)
+* A Scalable Blockchain Database
+* [on Github](https://github.com/bigchaindb)
+* [@BigchainDB](https://twitter.com/BigchainDB)
+* [Whitepaper](https://www.bigchaindb.com/whitepaper/) ([PDF](https://www.bigchaindb.com/whitepaper/bigchaindb-whitepaper.pdf))
+  - 1M writes/sec
+  - PB capacity
+  - Linear scaling
+  - Native Support for Multiassets
+  - Big Data Query
+  - Custom assets, transactions, permissions and transparency
+  - Permissions at transaction level
+  - Federation Consensus Model - super-peer P2P network
+  - Open Source
+  - Public or Private
+* [How it Works?](https://www.bigchaindb.com/features/)
+* [Roadmap](https://github.com/bigchaindb/org/blob/master/ROADMAP.md)
+* [Blog](https://blog.bigchaindb.com/)
+  - [BigchainDB Features, Present & Future](https://blog.bigchaindb.com/bigchaindb-features-present-future-2cc6cdb93ddd) - A Guideline for Developers
+  - [Blockchains for Big Data](https://blog.bigchaindb.com/blockchains-for-big-data-from-data-audit-trails-to-a-universal-data-exchange-cf9956ec58ea) - From Data Audit Trails to a Universal Data Exchange
+  - [Blockchains for Artificial Intelligence](https://blog.bigchaindb.com/blockchains-for-artificial-intelligence-ec63b0284984) - From Decentralized Model Exchanges to Model Audit Trails
+* [Docker image](https://store.docker.com/community/images/bigchaindb/bigchaindb)
 
 ***
 
