@@ -26,7 +26,7 @@
 * [Mapping the decentralized world of tomorrow](https://medium.com/birds-view/mapping-the-decentralized-world-of-tomorrow-5bf36b973203) by Alexander Ruppert [@EarlybirdVC](https://twitter.com/EarlybirdVC)
   - Protocols and Infrastructure
     + **Public Blockchains**: [bitcoin](https://bitcoin.org/), [ethereum](https://www.ethereum.org/), [Tendermint](https://tendermint.com/), [Nxt.](https://nxt.org/)
-    + **Private Blockchains**: ?A?, [MultiChain](http://www.multichain.com/), [Corda](https://www.corda.net/), [Ripple](https://ripple.com/), [Chain](https://chain.com/), [Hyperledger](https://www.hyperledger.org/)
+    + **Private Blockchains**: [Monax](https://monax.io/), [MultiChain](http://www.multichain.com/), [Corda](https://www.corda.net/), [Ripple](https://ripple.com/), [Chain](https://chain.com/), [Hyperledger](https://www.hyperledger.org/)
     + **Scallability & Interoperability**: [æternity](https://www.aeternity.com/), [BigchainDB](https://www.bigchaindb.com/), [CØSMOS](https://cosmos.network/), [Interledger](https://interledger.org/), [Raiden Network](http://raiden.network/), [Lightning Network](https://lightning.network/)
     + **Marketplaces Infrastructure**: [OpenBazaar](https://www.openbazaar.org/), ?, [particl](https://particl.io/)
   - Middleware & DevTech
