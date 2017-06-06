@@ -49,3 +49,4 @@
 * [json-api-normalizer: An Easy Way To Integrate The JSON API And Redux](https://www.smashingmagazine.com/2017/05/json-api-normalizer-redux/)
   - [on GitHub](https://github.com/yury-dymov/json-api-normalizer)
 * [Dispatch Redux actions as events, not commands!](https://hackernoon.com/dispatch-redux-actions-as-events-not-commands-4de8a92b1ea5)
+* [Redux is the Pivotal Frontend Innovation](https://medium.com/@maxlynch/redux-is-the-pivotal-frontend-innovation-a406736552cb)
