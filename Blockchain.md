@@ -183,6 +183,7 @@
 * [IBM Creates Open-Source Blockchain With Linux and Big Banks](http://www.coindesk.com/ibm-launches-open-source-blockchain-project-backed-by-linux-and-big-banks/)
 * [IBM unveils Blockchain as a Service based on open source Hyperledger Fabric technology](https://techcrunch.com/2017/03/19/ibm-unveils-blockchain-as-a-service-based-on-open-source-hyperledger-fabric-technology/)
 * [Hyperledger Fabric](https://github.com/hyperledger/fabric): Implementation of blockchain technology
+* [eutsche Börse Reveals Three 'Pillars' of Its Pervasive Blockchain Integration](http://www.coindesk.com/deutsche-borse-reveals-three-pillars-pervasive-blockchain-integration/)
 
 ***
 
