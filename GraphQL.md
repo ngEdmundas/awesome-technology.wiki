@@ -103,6 +103,7 @@
 * [Serverless and GraphQL: A Perfect Match for the New Cloud Paradigm](https://thenewstack.io/serverless-graphql-perfect-match-new-cloud-paradigm/)
 * [Vulcan.js](http://vulcanjs.org/) - The full-stack React+GraphQL framework
   - [on GitHub](https://github.com/VulcanJS/Vulcan)
+* [GraphQL: Java Server, Javascript client](https://nwillc.wordpress.com/2016/10/13/graphql-java-server-javascript-client/)
 
 ***
 
