@@ -7,7 +7,7 @@
 * [Node.js](#nodejs)
 * [Package Managers](#package-managers)
 * [Tools](#tools)
-* [Testing Tools](#testing-tools)a
+* [Testing Tools](#testing-tools)
 * [Meteor Links](#meteor-links)
 * [Vue.js Links](#vuejs-links)
 * [Angular, Ionic](#angular-ionic)
@@ -146,6 +146,10 @@
 * [The Evolution Of Asynchronous JavaScript](https://pusher.com/sessions/meetup/front-end-london/the-evolution-of-asynchronous-javascript)
 * [ECMAScript 2016+ in Firefox](https://blog.mozilla.org/javascript/2017/02/22/ecmascript-2016plus-in-firefox/)
 * [Announcing TypeScript 2.3 RC](https://blogs.msdn.microsoft.com/typescript/2017/04/10/announcing-typescript-2-3-rc/)
+* [ESnext class features for JavaScript](https://github.com/tc39/proposal-class-fields)
+  - Field declarations
+  - Private fields
+    + [JavaScript’s new #private class fields](https://medium.com/the-thinkmill/javascripts-new-private-class-fields-93106e37647a) - What they are, how they work, and why they are the way they are
 
 ***
 
