@@ -73,6 +73,7 @@
   - Part 1: [How to maintain a reliable list across a small network without a central authority](http://johnmathews.eu/blockchain-introduction.html)
     + Create a financial document that cannot be forged or disputed
     + Create and maintain an accurate list of transactions
+* [First Quantum-Secured Blockchain Technology Tested in Moscow](https://www.technologyreview.com/s/608041/first-quantum-secured-blockchain-technology-tested-in-moscow/)
 
 ***
 
