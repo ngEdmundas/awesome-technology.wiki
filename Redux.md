@@ -51,3 +51,4 @@
 * [Dispatch Redux actions as events, not commands!](https://hackernoon.com/dispatch-redux-actions-as-events-not-commands-4de8a92b1ea5)
 * [Redux is the Pivotal Frontend Innovation](https://medium.com/@maxlynch/redux-is-the-pivotal-frontend-innovation-a406736552cb)
 * [Redux Tiles](https://github.com/Bloomca/redux-tiles)
+  - [Documentation](https://bloomca.gitbooks.io/redux-tiles-documentation/content/)
