@@ -74,6 +74,10 @@
     + Create a financial document that cannot be forged or disputed
     + Create and maintain an accurate list of transactions
 * [First Quantum-Secured Blockchain Technology Tested in Moscow](https://www.technologyreview.com/s/608041/first-quantum-secured-blockchain-technology-tested-in-moscow/)
+* Blockchain for non-techies
+  - 1. [Agreement](https://hackernoon.com/blockchain-for-non-techies-1-agreement-4a54857b82ba)
+  - 2. [How they work](https://hackernoon.com/blockchain-for-non-techies-2-how-they-work-2f94d313c7e5)
+* [A blockchain explanation your parents could understand](https://www.linkedin.com/pulse/blockchain-explanation-your-mum-could-understand-jamie-skella)
 
 ***
 
