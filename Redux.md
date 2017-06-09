@@ -52,3 +52,4 @@
 * [Redux is the Pivotal Frontend Innovation](https://medium.com/@maxlynch/redux-is-the-pivotal-frontend-innovation-a406736552cb)
 * [Redux Tiles](https://github.com/Bloomca/redux-tiles)
   - [Documentation](https://bloomca.gitbooks.io/redux-tiles-documentation/content/)
+  - [on Hacker News](https://news.ycombinator.com/item?id=14482215)
