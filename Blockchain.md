@@ -19,6 +19,7 @@
 * https://github.com/Blockchain-DC/awesome-blockchain
 * https://github.com/cyberFund/awesome-blockchain
 * https://github.com/McFrankline/Blockchain-stuff
+* [The Ultimate Reading List for Blockchain, Token and Cryptocurrency Sources](http://startupmanagement.org/2017/06/06/the-ultimate-reading-list-for-blockchain-token-and-cryptocurrency-sources/)
 
 ***
 
