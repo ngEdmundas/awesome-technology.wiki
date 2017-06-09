@@ -53,3 +53,8 @@
 * [Redux Tiles](https://github.com/Bloomca/redux-tiles)
   - [Documentation](https://bloomca.gitbooks.io/redux-tiles-documentation/content/)
   - [on Hacker News](https://news.ycombinator.com/item?id=14482215)
+* JavaScript Power Tools:
+  - [Redux-Saga](http://formidable.com/blog/2017/javascript-power-tools-redux-saga/)
+  - Part II: [Composition Patterns In Redux-Saga](http://formidable.com/blog/2017/composition-patterns-in-redux-saga/)
+  - Part III: [Real-World Redux-Saga Patterns](http://formidable.com/blog/2017/real-world-redux-saga-patterns/)
+* [React State vs. Redux State: When and Why?](https://spin.atomicobject.com/2017/06/07/react-state-vs-redux-state/)
