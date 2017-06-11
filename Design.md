@@ -223,7 +223,9 @@
 ### Flexbox
 * [Awesome Flexbox](https://github.com/afonsopacifer/awesome-flexbox)
 * [Flexbox Grid](http://flexboxgrid.com/)
-* [CSS Flexible Box Layout Module Level 1](https://www.w3.org/TR/css-flexbox/) by W3C
+* CSS Flexible Box Layout Module Level 1 by W3C
+  - [W3C Candidate Recommendation](https://www.w3.org/TR/css-flexbox/), 26 May 2016
+  - [Editor’s Draft](https://drafts.csswg.org/css-flexbox/), 11 June 2017
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [Grd](https://1000ch.github.io/grd/)
 * [Bulma](http://bulma.io/)
@@ -236,6 +238,8 @@
   - [on GitHub](https://github.com/cjcenizal/flexbox-patterns)
   - [Flexbox Patterns: The Ultimate CSS Flexbox Code Library](http://www.hongkiat.com/blog/flexbox-patterns/)
 * [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35)
+* [How to learn Flexbox in 10 minutes](https://medium.com/@jyek/flexbox-in-10-minutes-7295497804ed)
+* [Don't use flexbox for overall page layout](https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/)
 
 ***
 
