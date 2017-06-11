@@ -38,6 +38,9 @@
 * [Evolution of Business Logic from Monoliths through Microservices, to Functions
 ](https://medium.com/@adrianco/evolution-of-business-logic-from-monoliths-through-microservices-to-functions-ff464b95a44d)
 * [Serverless and GraphQL: A Perfect Match for the New Cloud Paradigm](https://thenewstack.io/serverless-graphql-perfect-match-new-cloud-paradigm/)
+* [How serverless changes application development](http://www.infoworld.com/article/3199243/application-development/how-serverless-changes-application-development.html)
+  - Serverless architecture and function-as-a-service platforms open a whole new world of simplicity, speed, and flexibility for developers
+
 
 ***
 
