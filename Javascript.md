@@ -55,6 +55,8 @@
 * [What programming language should you learn first? ʇdıɹɔsɐʌɐɾ :ɹǝʍsuɐ](https://medium.freecodecamp.com/what-programming-language-should-i-learn-first-ʇdıɹɔsɐʌɐɾ-ɹǝʍsuɐ-19a33b0a467d)
 * [Who said javascript was easy ?](https://hackernoon.com/who-said-javascript-easy-f4a1d5b399b8)
 * [The top rising JavaScript trends to watch in 2017](https://medium.com/@ryanchartrand/the-top-rising-javascript-trends-to-watch-in-2017-86d8e87db3b3)
+* [15 Interesting JavaScript and CSS Libraries for June 2017](https://tutorialzine.com/2017/06/15-interesting-javascript-and-css-libraries-for-june-2017)
+  - [Moon](http://moonjs.ga/) | [React + D3 = vx](https://vx-demo.now.sh/) | [AmartPhoto](https://github.com/appleple/SmartPhoto) | [Feathers](https://feathersjs.com/) | [embedo](https://shobhitsharma.github.io/embedo/) | [Microtip](https://ghosh.github.io/microtip/) | [Prettier](https://github.com/prettier/prettier) | [UPNG.js](https://github.com/photopea/UPNG.js) | [Tinytime](https://github.com/aweary/tinytime) | [{St}r{M}an](https://github.com/dleitee/strman) | [IotaCSS](https://www.iotacss.com/) | [PKG](https://github.com/zeit/pkg) \ [Sakura](https://github.com/oxalorg/sakura) | [Birdview.js](http://achrafkassioui.com/birdview/) | [Timeline.js](https://ilkeryilmaz.github.io/timelinejs/)
 * [Stanford just abandoned Java in favor of JavaScript for its intro CS course](https://medium.freecodecamp.com/stanford-just-abandoned-java-in-favor-of-javascript-for-its-intro-cs-course-fe40543e81d8)
 * [Useful JS functions you aren't using: Array.map](https://dev.to/aeiche/useful-js-functions-you-arent-using-arraymap)
 * [Different ways to debug JavaScript code](https://medium.com/@sandeep.scet/different-ways-to-debug-javascript-code-579e7f58cf10)
