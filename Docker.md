@@ -70,6 +70,7 @@ Table of Contents
 * Networking for Docker Containers
   - Psrt I. [A Primer](https://mesosphere.com/blog/2017/03/23/networking-docker-containers/)
   - Part II. [Service Discovery for Traditional Apps and Microservices](https://mesosphere.com/blog/2017/04/25/networking-docker-containers-part-ii-service-discovery-traditional-apps-microservices/)
+* [The Complete Guide to a Super Productive Docker Development Environment](https://nrempel.com/guides/docker-development-environment.html)
 
 ***
 
