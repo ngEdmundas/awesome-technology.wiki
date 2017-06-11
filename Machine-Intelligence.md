@@ -81,6 +81,7 @@
 * [The Home of AI Info](http://homeai.info/) ([@homeAIinfo](https://twitter.com/homeAIinfo))
 * Partnership on Artificial Intelligence to Benefit People and Society
   - [Google, Facebook, Amazon, IBM, Microsoft](https://www.theguardian.com/technology/2016/sep/28/google-facebook-amazon-ibm-microsoft-partnership-on-ai-tech-firms)
+* [Why we need to create AI that thinks in ways that we can’t even imagine](http://ideas.ted.com/why-we-need-to-create-ais-that-think-in-ways-that-we-cant-even-imagine/) - Kevin Kelly on TED
 * [OpenAI](https://openai.com/)
   - [Gym](https://gym.openai.com/)
     + [Docs](https://gym.openai.com/docs)
