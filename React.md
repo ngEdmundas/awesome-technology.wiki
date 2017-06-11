@@ -1,4 +1,6 @@
-* [Client side rendering](#client-side-rendering)
+### Table of contents
+* [React](#react)
+* [Preact](#preact)
 * [Server side rendering](#server-side-rendering)
 * [Relay](#relay)
 * [Cerebro](#cerebro)
@@ -9,7 +11,7 @@
 
 ***
 
-### Client side rendering
+### React
 
 * [React](https://facebook.github.io/react/)
 * [Awesome React](https://github.com/enaqx/awesome-react)
@@ -91,6 +93,7 @@
 * [React Elements VS React Components](https://medium.freecodecamp.com/react-elements-vs-react-components-fdc776705880)
 * [React "Aha" Moments](https://tylermcginnis.com/react-aha-moments/)
 * [Animating 2048 SVG nodes in React, Preact, Inferno, and Vue2 – a side-by-side comparison](https://swizec.com/blog/animating-svg-nodes-react-preact-inferno-vue/swizec/7311)
+* [Server-side Rendering Shootout with Marko, Preact, Rax, React and Vue](https://hackernoon.com/server-side-rendering-shootout-with-marko-preact-rax-react-and-vue-25e1ae17800f)
 * [React Overdrive](https://react-overdrive.now.sh/) - a simple component based API to transition any element to any element
   - [on GitHub](https://github.com/berzniz/react-overdrive)
 * [React or Vue: Which Javascript UI Library Should You Be Using?](https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d)
@@ -153,6 +156,13 @@
 
 ***
 
+### [Preact](https://preactjs.com/)
+* Fast 3kB alternative to React with the same ES6 API
+* [on GitHub](https://github.com/developit/preact/)
+* [Getting started with PreactJS — A Step By Step Guide](https://blog.codeinfuse.com/getting-started-with-preactjs-a-step-by-step-guide-f3197f871753)
+
+***
+
 ### Server side rendering
 
 * [Next.js](https://zeit.co/blog/next) - minimalistic framework for server-rendered React applications
@@ -161,7 +171,6 @@
   - [Next.js 2.0](https://zeit.co/blog/next2)
 * Alibaba [RAX](http://rax.taobaofed.org/) - A universal React-compatible render engine
   - [on GitHub](https://github.com/alibaba/rax)
-* [Server-side Rendering Shootout with Marko, Preact, Rax, React and Vue](https://hackernoon.com/server-side-rendering-shootout-with-marko-preact-rax-react-and-vue-25e1ae17800f)
 
 ***
 
