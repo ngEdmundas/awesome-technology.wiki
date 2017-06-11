@@ -38,6 +38,9 @@
   - [MigLayout on StackOverflow](http://www.we-edit.de/stackoverflow/miglayout.html)
   - [JavaFX Native Themes Demo with MigLayout](https://searchcode.com/codesearch/view/39690277/)
 * Nashorn, jjs
+* [Kotlin](https://kotlinlang.org/)
+  - Statically typed programming language for modern multiplatform applications
+  - [Kotlin — A deeper look](https://hackernoon.com/kotlin-a-deeper-look-8569d4da36f)
 * CompletableFuture
 * [Java Without If](http://ashtonkemerling.com/blog/2017/01/26/java-without-if/)
 * [Project Lombok](https://projectlombok.org/)
