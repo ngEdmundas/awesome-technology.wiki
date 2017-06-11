@@ -231,7 +231,7 @@
 * [Bulma](http://bulma.io/)
 * [Flexbox Patterns](http://www.flexboxpatterns.com/home)
 * [Flexbox Editor](http://briandiehr.com/#/layout-editor)
-* [Playground](http://codepen.io/enxaneta/details/adLPwv)
+* [Using CSS Flexible Boxes](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes) on MDN
 * [Flex-grow 9999 Hack](http://joren.co/flex-grow-9999-hack/)
 * [Fukol](https://github.com/Heydon/fukol-grids)
 * [Flexbox Patterns](http://www.flexboxpatterns.com/home)
@@ -240,6 +240,16 @@
 * [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35)
 * [How to learn Flexbox in 10 minutes](https://medium.com/@jyek/flexbox-in-10-minutes-7295497804ed)
 * [Don't use flexbox for overall page layout](https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/)
+* Flexbox playgrounds
+  - [Flexbox Froggy](http://flexboxfroggy.com/)
+  - [Flexy Boxes](http://the-echoplex.net/flexyboxes/)
+  - [Flexbox Playground on Codepen](https://codepen.io/enxaneta/pen/adLPwv) by Gabi
+  - [Visual Guide to CSS3 Flexbox: Flexbox Playground](https://demos.scotch.io/visual-guide-to-css3-flexbox-flexbox-playground/demos/)
+  - [Flexbox Playground](http://flexboxplayground.catchmyfame.com/) by Catch My Fame
+  - [Flexbox Playground](https://coveloping.com/tools/flexbox-playground) by by Coveloping
+  - [Flexbox Playground](http://www.j2inn.com/playground/flexbox/) by J2 Innovations
+  - [CSS Flexbox Please!](https://demo.agektmr.com/flexbox/)
+  - [Flexbox Playground](https://expo.io/@rmotr/flexbox-example) - Available for Expo on iOS and Android
 
 ***
 
@@ -278,6 +288,15 @@
 * [Guide to CSS Grid Layout Fr Unit](http://www.hongkiat.com/blog/css-grid-layout-fr-unit/)
 * [Introduction to CSS Grid](https://designmodo.com/css-grid/)
 * [How to Build Web Form Layouts With CSS Grid](https://webdesign.tutsplus.com/tutorials/how-to-build-web-form-layouts-with-css-grid--cms-28776)
+* CSS Grid Playgrounds
+  - [CSS Grid Playground](https://www.cssgridplayground.com/)
+    + [on GitHub](https://github.com/purplecones/css-grid-playground)
+    + [Playing with CSS Grid Layout](https://medium.com/@purplecones/playing-with-css-grid-layout-a75836098370)
+  - [Css Grid Layout playground](https://codepen.io/sirinity/pen/ONqxjG) on Codepen by Olga
+  - [ZURB CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
+  - [CSS Grid Playground](http://aofry.alwaysdata.net/)
+  - [CSS Grid Inspector: Examine grid layouts](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_grid_layouts)
+    + Starting in Firefox 52 DevTools, you can ask the Inspector to overlay a representation of the grid when inspecting grid layouts
 
 ***
 
