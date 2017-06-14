@@ -4,7 +4,9 @@ This Wiki collects several groups of technology related web resources. It includ
 
 #### [Technology list on Google Docs](https://docs.google.com/document/d/1mgdN8KrhjPkehVW3x0I2hE-yMwmaFxNLKYddAHwmloU) - a collection of Awesome lists
 
-[Awesome Resources](https://github.com/lyfeyaj/awesome-resources) | [Awesome Style Guide](https://github.com/kciter/awesome-style-guide) | [Awesome YouTube Channels](https://github.com/epoyraz/Awesome-Youtube-Channels) | **[Spellbook of Modern Web Dev](https://github.com/dexteryy/spellbook-of-modern-webdev)**
+#### **[Spellbook of Modern Web Dev](https://github.com/dexteryy/spellbook-of-modern-webdev)**
+
+[Awesome Resources](https://github.com/lyfeyaj/awesome-resources) | [Awesome Style Guide](https://github.com/kciter/awesome-style-guide) | [Awesome YouTube Channels](https://github.com/epoyraz/Awesome-Youtube-Channels)
 
 [Containers](Containers) | [Docker](Docker)
 
