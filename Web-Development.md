@@ -5,6 +5,10 @@
 
 ***
 
+[Our 500+ engineers all use this front end development guide](https://medium.freecodecamp.com/grabs-front-end-guide-for-large-teams-484d4033cc41)
+
+***
+
 ### Web Development
 * [Awesome Full Stack](https://github.com/kevindeasis/awesome-fullstack)
 * [100+ Free resources for learning Full Stack Web Development](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer)
