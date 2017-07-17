@@ -43,8 +43,6 @@
   - [Projects](https://js.foundation/projects/)
   - [The Linux Foundation Unites JavaScript Community for Open Web Development](https://js.foundation/announcements/2016/10/17/Linux-Foundation-Unites-JavaScript-Community-Open-Web-Development/)
 * [Vanilla JS](http://vanilla-js.com/)
-* [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
-* [Airbnb JavaScript Style Guide()](https://github.com/airbnb/javascript) { _A mostly reasonable approach to JavaScript_ };
 * [How it feels to learn JavaScript in 2016](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f)
   - [on HackerNews](https://news.ycombinator.com/item?id=12628921)
   - [on Reddit](https://www.reddit.com/r/programming/comments/55okik/how_it_feels_to_learn_javascript_in_2016_xpost/)
@@ -115,6 +113,16 @@
 * [Prettier](https://github.com/prettier/prettier)
   - [A Prettier JavaScript Formatter](http://jlongster.com/A-Prettier-Formatter)
   - [Releasing Prettier 1.0](http://jlongster.com/prettier-1.0)
+
+***
+
+### Style Guides
+* [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
+* [Google JSON Style Guide](https://google.github.io/styleguide/jsoncstyleguide.xml)
+* [Airbnb JavaScript Style Guide() {](https://github.com/airbnb/javascript) - _A mostly reasonable approach to JavaScript_ };
+* [Node.js Style Guide](https://github.com/felixge/node-style-guide) by [Felix Geisendörfer](http://felixge.de/)
+* [Principles of Writing Consistent, Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js)
+* [JavaScript The Right Way](http://jstherightway.org/)
 
 ***
 
