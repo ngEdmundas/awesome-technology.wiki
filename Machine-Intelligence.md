@@ -448,6 +448,7 @@
 ***
 
 ### Autonomous Driving
-* [Apollo](https://github.com/ApolloAuto/apollo) - An open autonomous driving platform (on GitHub)
+* [Apollo](http://apollo.auto/) - An open autonomous driving platform
+  - [on GitHub](https://github.com/ApolloAuto/apollo)
 
 ***
