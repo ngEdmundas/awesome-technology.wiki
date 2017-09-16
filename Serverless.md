@@ -25,6 +25,8 @@
 * [The Serverless Cast](http://serverlesscast.io/)
 * [Serverless Data Sync in Web Apps with Bit Torrent](https://paul.kinlan.me/serverless-sync-in-web-apps/)
 * [A Short Introduction to Serverless Architecture](https://dzone.com/articles/a-short-introduction-to-serverless-architecture)
+* [AWS SAM](https://github.com/awslabs/serverless-application-model) - AWS Serverless Application Model
+  - [How to create serverless applications using AWS SAM](https://github.com/awslabs/serverless-application-model/blob/master/HOWTO.md)
 * [Serverless system architecture using AWS, React and Node.js](http://www.bebetterdeveloper.com/coding/architecture/serverless-system-architecture-using-aws.html)
 * [Serverless: Redefining DevOps](https://redmonk.com/fryan/2017/03/02/serverless-redefining-devops/)
 * [Economics May Drive Serverless](http://highscalability.com/blog/2016/7/27/economics-may-drive-serverless.html)
@@ -40,7 +42,6 @@
 * [Serverless and GraphQL: A Perfect Match for the New Cloud Paradigm](https://thenewstack.io/serverless-graphql-perfect-match-new-cloud-paradigm/)
 * [How serverless changes application development](http://www.infoworld.com/article/3199243/application-development/how-serverless-changes-application-development.html)
   - Serverless architecture and function-as-a-service platforms open a whole new world of simplicity, speed, and flexibility for developers
-
 
 ***
 
@@ -61,7 +62,12 @@
   - [Claudia.js](https://claudiajs.com/) - Deploy Node.js projects to AWS Lambda easily
   - [How to claw your way out of AWS Lambda function hell using the power of Docker](https://medium.freecodecamp.com/escaping-lambda-function-hell-using-docker-40b187ec1e48)
   - [Best practices – AWS Lambda function](https://cloudncode.blog/2017/03/02/best-practices-aws-lambda-function/)
-* [AWS Lambda Supports Node.js v6.10](https://aws.amazon.com/about-aws/whats-new/2017/03/aws-lambda-supports-node-js-6-10/)
+  - [AWS Lambda Supports Node.js v6.10](https://aws.amazon.com/about-aws/whats-new/2017/03/aws-lambda-supports-node-js-6-10/)
+  - [AWS SAM Local](https://github.com/awslabs/aws-sam-local)
+    + [Introducing AWS SAM Local, a CLI Tool to Test AWS Lambda Functions Locally](https://aws.amazon.com/about-aws/whats-new/2017/08/introducing-aws-sam-local-a-cli-tool-to-test-aws-lambda-functions-locally/)
+    + [Docker images and test runners that replicate the live AWS Lambda environment](https://github.com/lambci/docker-lambda)
+    + [New – AWS SAM Local (Beta) – Build and Test Serverless Applications Locally](https://aws.amazon.com/blogs/aws/new-aws-sam-local-beta-build-and-test-serverless-applications-locally/)
+    + [AWS Release ‘SAM Local’ to Facilitate Local Build and Test of AWS Lambda Serverless Applications](https://www.infoq.com/news/2017/08/sam-local-beta)
 * [AWS Step Functions](https://aws.amazon.com/step-functions/) - Build distributed applications using visual workflows
   1. Define your Application Visually as a Series of Steps
   2. Verify Everything is Operating as Intended
