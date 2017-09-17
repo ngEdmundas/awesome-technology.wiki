@@ -124,6 +124,20 @@
   - [Status](http://status.im/)
   - [WeTrust](http://wetrust.io/)
   - [ROSCA](https://rosca.wetrust.io/tutorial)
+* [ethereumj](https://github.com/ethereum/ethereumj) - a pure-Java implementation of the Ethereum protocol (GPL licensed, Java 7)
+  - [FreeEthereum](https://github.com/loxal/FreeEthereum) (MIT licensed, Java 8, Kotlin)
+* [web3j](https://web3j.io/) - a lightweight, reactive, type safe Java and Android library for integrating with nodes on Ethereum blockchains
+  - [on GitHub](https://github.com/web3j/web3j)
+* [Ethereum in Practice - Quick Start Guide](http://candidtim.github.io/ethereum/2016/03/24/ethereum-quick-start.html)
+  - [How to setup a local test Ethereum Blockchain](https://lightrains.com/blogs/setup-local-ethereum-blockchain-private-testnet)
+* Ethereum on Docker
+  - [Go Ethereum](https://hub.docker.com/r/ethereum/client-go/) - Official golang implementation of the Ethereum protocol
+    + [vertigo/ethereum](https://hub.docker.com/r/vertigo/ethereum/) - Ethereum playground for private networks
+      * [on GitHub](https://github.com/vertigobr/ethereum)
+  - [Docker-Ethereum](https://github.com/rupshabagchi/Docker-Ethereum) - Docker cluster for Ethereum private network
+  - [Ethereum Playground](https://github.com/gianluca-sabena/ethereum-playground) - A docker compose for a private ethereum network with geth
+  - [List of repos on Docker Hub](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=ethereum&starCount=0)
+* [Infura](https://infura.io/) - Scalable Blockchain Infrastructure, access to Ethereum and IPFS
 * [Lunyr](https://lunyr.com/) - Decentralized World Knowledge Base
   - [on GitHub](https://github.com/Lunyr/Lunyr) ([PDF in English](https://github.com/Lunyr/Lunyr/blob/master/Lunyr_White_Paper_ENG.pdf))
   - [Lunyr Token Sale: A distributed knowledge-base built on Ethereum](https://www.smithandcrown.com/sale/lunyr/)
