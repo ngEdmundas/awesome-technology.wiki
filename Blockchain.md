@@ -103,6 +103,8 @@
   - [The Possibilities and the Enterprise Ethereum Alliance](https://medium.com/@SingularDTV/the-possibilities-and-the-enterprise-ethereum-alliance-3a11693399d2)
 * [The Complete Ethereum Course](https://www.udemy.com/ethereum/?couponCode=DEVCON) (Free with Coupon Code DEVCON)
 * [WTF is Ethereum?](http://whatthefuckisethereum.com/)
+* [Plasma](http://plasma.io/): Scalable Autonomous Smart Contracts
+  - [Whitepaper](http://plasma.io/plasma.pdf) by Joseph Poon (Lightning Network) and Vitalik Buterin (Ethereum)
 * [Solidity](https://solidity.readthedocs.io/)
   - Solidity is a contract-oriented, high-level language whose syntax is similar to that of JavaScript and it is designed to target the Ethereum Virtual Machine (EVM)
   - [The Ethereum Virtual Machine](https://solidity.readthedocs.io/en/develop/introduction-to-smart-contracts.html#the-ethereum-virtual-machine)
