@@ -41,6 +41,10 @@
 * [Kotlin](https://kotlinlang.org/)
   - Statically typed programming language for modern multiplatform applications
   - [Kotlin — A deeper look](https://hackernoon.com/kotlin-a-deeper-look-8569d4da36f)
+* [Vavr](http://www.vavr.io/) - turns java™ upside down
+  - [on GitHub](https://github.com/vavr-io/vavr)- an object-functional language extension to Java 8+, which aims to reduce the lines of code and increase code quality
+  - [Vavr User Guide](http://www.vavr.io/vavr-docs/)
+  - [Vavr integration for Kotlin](https://github.com/vavr-io/vavr-kotlin)
 * CompletableFuture
 * [Java Without If](http://ashtonkemerling.com/blog/2017/01/26/java-without-if/)
 * [Project Lombok](https://projectlombok.org/)
