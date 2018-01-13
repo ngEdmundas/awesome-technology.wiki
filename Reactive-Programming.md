@@ -17,12 +17,12 @@ Reactive Programming
 ***
 
 ### Other Wiki Pages for Reactive Technologies
-* [Reactive Streams](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Streams)
-* [ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
-  + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
-  + [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
-* [Cycle.js](https://github.com/ngEdmundas/awesome-technology/wiki/Cycle.js)
-* [GraphQL](https://github.com/ngEdmundas/awesome-technology/wiki/GraphQL)
+* [Reactive Streams](Reactive-Streams)
+* [ReactJS](ReactJS)
+  + [Redux](Redux)
+  + [React Native](React-Native)
+* [Cycle.js](Cycle.js)
+* [GraphQL](GraphQL)
 
 ***
 
