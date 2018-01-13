@@ -70,7 +70,7 @@
 * [Apollo GraphQL on YouTube](https://www.youtube.com/channel/UC0pEW_GOrMJ23l8QcrGdKSw)
   - [GraphQL server tutorial for Node.js with SQL, MongoDB and REST](https://www.youtube.com/watch?v=PHabPhgRUuU) (video)
 * [GraphQL with the Serverless Framework](https://serverless.zone/graphql-with-the-serverless-framework-79924829a8ca)
-* [GraphQL Java](https://github.com/graphql-java/graphql-java)
+* [GraphQL Java](https://github.com/graphql-java/graphql-java) | [Docs](http://graphql-java.readthedocs.io/)
 * [Rest is Aging](http://www.draconianoverlord.com/2015/08/11/rest-is-aging-graphql.html)
 * [GraphQL - A Data Query Language](https://code.facebook.com/posts/1691455094417024/graphql-a-data-query-language/)
 * [GraphQL - Your Schema](https://www.infoq.com/news/2015/10/graphql-your-schema)
