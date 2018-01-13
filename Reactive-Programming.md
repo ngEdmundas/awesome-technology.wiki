@@ -17,6 +17,7 @@ Reactive Programming
 ***
 
 ### Other Wiki Pages for Reactive Technologies
+* [Reactive Streams](https://github.com/ngEdmundas/awesome-technology/wiki/Reactive-Streams)
 * [ReactJS](https://github.com/ngEdmundas/awesome-technology/wiki/ReactJS)
   + [Redux](https://github.com/ngEdmundas/awesome-technology/wiki/Redux)
   + [React Native](https://github.com/ngEdmundas/awesome-technology/wiki/React-Native)
@@ -86,17 +87,6 @@ Reactive Programming
   - [RxJava by Example](https://www.infoq.com/articles/rxjava-by-example)
   - [Reactive Programming with RxAndroid](http://www.androidauthority.com/reactive-programming-with-rxandroid-711104/)
   - [LCE: Modeling Data Loading in RxJava](https://tech.instacart.com/lce-modeling-data-loading-in-rxjava-b798ac98d80) by [Laimonas Turauskas](https://tech.instacart.com/@ThatLime)
-
-***
-
-### [Reactive Streams](http://www.reactive-streams.org/) for JVM
-* [on GitHub](https://github.com/reactive-streams/reactive-streams-jvm)
-* [Specification](https://github.com/reactive-streams/reactive-streams-jvm#specification)
-* [Java API docs](http://www.reactive-streams.org/reactive-streams-1.0.0-javadoc/)
-* [Example unicast](https://github.com/reactive-streams/reactive-streams-jvm/tree/v1.0.0/examples/src/main/java/org/reactivestreams/example/unicast)
-  - [Examples JavaDoc](http://www.reactive-streams.org/reactive-streams-examples-1.0.0-javadoc/)
-* [Reactive-streams.io](http://reactive-streams.io/) (still not implemented)
-  - [Original issue](https://github.com/reactive-streams/reactive-streams-io/issues/1)
 
 ***
 
