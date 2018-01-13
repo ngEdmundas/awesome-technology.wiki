@@ -6,6 +6,7 @@
 * [Microservices](Microservices)
 * [Self Hosting](Self-hosting)
 * [Reactive Programming](Reactive-Programming)
+  - [Reactive Streams](Reactive-Streams)
   - [React](React) | [React Native](React-Native)
     + [Redux](Redux)
   - [Cycle.js](Cycle.js) | [Marko](Marko)
