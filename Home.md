@@ -43,7 +43,7 @@ This Wiki collects several groups of technology related web resources. It includ
 
 [Web Dev](Web-Development) | [Real-time](Real-time)
 
-[Design](Design) | [UX](UX) | (CSS](CSS)
+[Design](Design) | [UX](UX) | [CSS](CSS)
 
 [XML](XML)
 
