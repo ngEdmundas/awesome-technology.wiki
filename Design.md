@@ -9,7 +9,7 @@
 * [CSS](#css)
 * [Flexbox](#flexbox)
 * [Cards](#cards)
-* [Grid](#grid)
+* [CSS Grid](#grid)
 * [Fonts](#fonts)
 * [Icons](#icons)
 * [SVG](#svg)
@@ -264,8 +264,8 @@
 
 ***
 
-### Grid
-* [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C
+### CSS Grid
+* [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C [Editor's draft](https://drafts.csswg.org/css-grid/)
 * [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
 * [Things I’ve Learned About CSS Grid Layout](https://css-tricks.com/things-ive-learned-css-grid-layout/amp/)
