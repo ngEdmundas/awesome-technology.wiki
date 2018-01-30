@@ -221,8 +221,7 @@
   - [🚀 webpack 2 and beyond 🚀](https://medium.com/webpack/webpack-2-and-beyond-40520af9067f)
   - [Webpack is your Achilles’ heel](https://medium.com/@jhabdas/webpack-is-your-achilles-heel-d3cd80821a4f) - And it’s slowing you down
 * [Parcel](https://parceljs.org/) | [On GitHub](https://github.com/parcel-bundler/parcel)
-  - [Tutorial: Setting up React with Parcel. A comparison with Webpack 3]
-(https://www.valentinog.com/blog/tutorial-react-parcel-bundler/)
+  - [Tutorial: Setting up React with Parcel. A comparison with Webpack 3](https://www.valentinog.com/blog/tutorial-react-parcel-bundler/)
   - [Create a React app with zero configuration using Parcel](http://blog.jakoblind.no/react-parcel/)
   - [Parcel vs webpack](http://blog.jakoblind.no/parcel-webpack/)
 * [rollup.js](https://rollupjs.org/) | [On GitHub](https://github.com/rollup/rollup) | [Getting Started](https://parceljs.org/getting_started.html)
