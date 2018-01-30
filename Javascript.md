@@ -220,6 +220,18 @@
   - [A Guide to Managing Webpack Dependencies](https://www.toptal.com/javascript/a-guide-to-managing-webpack-dependencies)
   - [🚀 webpack 2 and beyond 🚀](https://medium.com/webpack/webpack-2-and-beyond-40520af9067f)
   - [Webpack is your Achilles’ heel](https://medium.com/@jhabdas/webpack-is-your-achilles-heel-d3cd80821a4f) - And it’s slowing you down
+* [Parcel](https://parceljs.org/) | [On GitHub](https://github.com/parcel-bundler/parcel)
+  - [Tutorial: Setting up React with Parcel. A comparison with Webpack 3]
+(https://www.valentinog.com/blog/tutorial-react-parcel-bundler/)
+  - [Create a React app with zero configuration using Parcel](http://blog.jakoblind.no/react-parcel/)
+  - [Parcel vs webpack](http://blog.jakoblind.no/parcel-webpack/)
+* [rollup.js](https://rollupjs.org/) | [On GitHub](https://github.com/rollup/rollup) | [Getting Started](https://parceljs.org/getting_started.html)
+  - [Handling 3rd-party JavaScript with Rollup](https://mixmax.com/blog/rollup-externals)
+  - [Webpack and Rollup: the same but different](https://medium.com/webpack/webpack-and-rollup-the-same-but-different-a41ad427058c)
+  - [How I set-up a React component library with Rollup](https://medium.com/tech-grandata-com/how-i-set-up-a-react-component-library-with-rollup-be6ccb700333)
+  - [Reuse Your React Components: Turn Them Into An Importable, External Dependency](https://medium.com/@justintulk/how-to-turn-your-reusable-react-components-into-an-external-dependency-part-1-ae29b4d4e5)
+  - [Reuse Your React Components: The Basics of Rollup.js](https://medium.com/@justintulk/reuse-your-react-components-the-basics-of-rollup-js-b84b963111bd)
+  - [babel-react-rollup-starter](https://www.npmjs.com/package/babel-react-rollup-starter) on NPM
 * [Yarn](https://yarnpkg.com/) - a collaboration between Facebook, Exponent, Google, and Tilde
   - [on GitHub](https://github.com/yarnpkg/yarn)
   - [@yarnpkg](https://twitter.com/yarnpkg|)
