@@ -145,7 +145,9 @@
   - [the Istanbul command line interface on GitHub](https://github.com/bcoe/nyc)
 * [Exploring TypeScript](https://lostechies.com/derekgreer/2016/08/30/exploring-typescript/)
 * [Why You Need Types](http://jaysoo.ca/2016/08/23/why-you-need-types/)
-* [ES6, var vs let](http://www.jstips.co/en/keyword-var-vs-let/)
+* [ES6, var vs let](http://www.jstips.co/en/keyword-var-vs-let/) Stage 1 Draft / January 3, 2018
+* [Optional Chaining](https://tc39.github.io/proposal-optional-chaining/) 
+  - [tc39/proposal-optional-chaining](https://github.com/tc39/proposal-optional-chaining)
 * [Javascript: Arrays vs Objects](http://frontendmayhem.com/2016/09/05/javascript-arrays-objects/)
 * [Recursion in JavaScript with ES6, destructuring and rest/spread](https://hackernoon.com/recursion-in-javascript-with-es6-destructuring-and-rest-spread-4b22ae5998fa)
 * [The ECMAScript 2016 change you probably don't know](https://www.nczonline.net/blog/2016/10/the-ecmascript-2016-change-you-probably-dont-know/)
