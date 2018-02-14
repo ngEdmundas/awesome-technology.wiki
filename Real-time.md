@@ -21,6 +21,7 @@
 ***
 
 ### Server sent events
+* [Stream Updates with Server-Sent Events](https://www.html5rocks.com/en/tutorials/eventsource/basics/) by Eric Bidelman, November 30th, 2010
 * [Server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events)
   - [Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events)
 * [Using SSE Instead Of WebSockets For Unidirectional Data Flow Over HTTP/2](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/)
