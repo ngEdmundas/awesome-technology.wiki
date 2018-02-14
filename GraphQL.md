@@ -1,4 +1,5 @@
 [GraphQL](#graphql)
+* [GrphQL Subscriptions](#graphql-subscriptions)
 * [GraphQL Connections](#graphql-connections)
 * [GraphiQL](#graphiql)
 * [PostGraphQL](#postgraphql)
@@ -104,6 +105,16 @@
 * [Vulcan.js](http://vulcanjs.org/) - The full-stack React+GraphQL framework
   - [on GitHub](https://github.com/VulcanJS/Vulcan)
 * [GraphQL: Java Server, Javascript client](https://nwillc.wordpress.com/2016/10/13/graphql-java-server-javascript-client/)
+
+***
+
+### GraphQL Subscriptions
+* [Introducing GraphQL Subscriptions](https://blog.graph.cool/introducing-graphql-subscriptions-86183029029a)
+* [[RFC] GraphQL Subscriptions](https://github.com/facebook/graphql/pull/267)
+* [Subscriptions | Graphcool Docs](https://www.graph.cool/docs/reference/graphql-api/subscription-api-aip7oojeiv/)
+* [Realtime Updates with GraphQL Subscriptions](https://www.howtographql.com/react-apollo/8-subscriptions/)
+* [GraphQL: Server-side Subscriptions](https://code.kiwi.com/graphql-server-side-subscriptions-bdafab5674f3)
+* [GraphQL Subscriptions - Real-Time Data](https://devpost.com/software/graphql-subscriptions)
 
 ***
 
