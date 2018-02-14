@@ -208,7 +208,8 @@
 
 ***
 
-### [Formik](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/) - Build forms in React, without the tears
+### [Formik](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/)
+* Build forms in React, without the tears
 * [npm package](https://www.npmjs.com/package/formik)
 
 ***
