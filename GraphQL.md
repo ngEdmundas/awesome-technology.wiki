@@ -1,5 +1,6 @@
 [GraphQL](#graphql)
-* [GrphQL Subscriptions](#graphql-subscriptions)
+* [GraphQL Subscriptions](#graphql-subscriptions)
+* [GraphQL Live Queries](#graphql-live-queries)
 * [GraphQL Connections](#graphql-connections)
 * [GraphiQL](#graphiql)
 * [PostGraphQL](#postgraphql)
@@ -115,6 +116,11 @@
 * [Realtime Updates with GraphQL Subscriptions](https://www.howtographql.com/react-apollo/8-subscriptions/)
 * [GraphQL: Server-side Subscriptions](https://code.kiwi.com/graphql-server-side-subscriptions-bdafab5674f3)
 * [GraphQL Subscriptions - Real-Time Data](https://devpost.com/software/graphql-subscriptions)
+
+***
+
+### GraphQL Live Queries
+* [Pre-RFC Live Queries](https://github.com/facebook/graphql/issues/386)
 
 ***
 
