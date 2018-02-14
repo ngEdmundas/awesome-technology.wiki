@@ -21,6 +21,7 @@
 ***
 
 ### Server sent events
+* [HTML Living Standard: 9.2 Server-sent events](https://html.spec.whatwg.org/multipage/server-sent-events.html)
 * [Stream Updates with Server-Sent Events](https://www.html5rocks.com/en/tutorials/eventsource/basics/) by Eric Bidelman, November 30th, 2010
 * [Server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events)
   - [Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events)
