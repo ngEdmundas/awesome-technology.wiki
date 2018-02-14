@@ -6,6 +6,7 @@
 * [Cerebro](#cerebro)
 * [Electrode](#electrode)
 * [Recompose](#recompose)
+* [Formik](#formik)
 * [Testing React](#testing-react)
 * [PluralSight training](#pluralsight-training)
 
@@ -204,6 +205,11 @@
 
 ### [Recompose](https://github.com/acdlite/recompose)
 * A React utility belt for function components and higher-order components. Think of it like lodash for React.
+
+***
+
+### [Formik](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/) - Build forms in React, without the tears
+* [npm package](https://www.npmjs.com/package/formik)
 
 ***
 
