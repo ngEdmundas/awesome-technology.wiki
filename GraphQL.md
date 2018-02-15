@@ -2,6 +2,7 @@
 * [GraphQL Subscriptions](#graphql-subscriptions)
 * [GraphQL Live Queries](#graphql-live-queries)
 * [GraphQL Connections](#graphql-connections)
+* [GraphQL de-duplication](#graphql-de-duplication)
 * [GraphiQL](#graphiql)
 * [PostGraphQL](#postgraphql)
 * [Relay](#relay)
@@ -128,6 +129,11 @@
 * [Relay Cursor Connections Specification](http://facebook.github.io/relay/graphql/connections.htm)
 * [Explaining GraphQL Connections](https://dev-blog.apollodata.com/explaining-graphql-connections-c48b7c3d6976)
 * [Understanding pagination: REST, GraphQL, and Relay](https://dev-blog.apollodata.com/understanding-pagination-rest-graphql-and-relay-b10f835549e7)
+
+***
+
+### GraphQL de-duplication
+* [Reducing GraphQL response size by… a lot](https://medium.com/@gajus/reducing-graphql-response-size-by-a-lot-ff5ba9dcb60) by Gajus Kuizinas
 
 ***
 
