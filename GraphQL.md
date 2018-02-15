@@ -1,4 +1,5 @@
 [GraphQL](#graphql)
+* [Prisma](#prisma)
 * [GraphQL Subscriptions](#graphql-subscriptions)
 * [GraphQL Live Queries](#graphql-live-queries)
 * [GraphQL Connections](#graphql-connections)
@@ -12,6 +13,11 @@
 ***
 
 * [*Apollo*](Apollo)
+
+***
+### [Prisma](https://www.prismagraphql.com/)
+* Turn your database into a GraphQL API
+* Prisma is a realtime GraphQL database layer. Connect directly from the frontend or build your own GraphQL server.
 
 ***
 
