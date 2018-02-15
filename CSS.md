@@ -31,6 +31,7 @@
 ### CSS Grid
 * [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/) by W3C | [Editor's draft](https://drafts.csswg.org/css-grid/)
 * [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+* [CSS Grid for UI Layouts](https://hacks.mozilla.org/2018/02/css-grid-for-ui-layouts/)
 * [Will we be flattening our HTML for CSS Grids?](https://css-tricks.com/will-flattening-html-css-grids/)
 * [Things I’ve Learned About CSS Grid Layout](https://css-tricks.com/things-ive-learned-css-grid-layout/amp/)
 * [CSS Grid. One layout method not the only layout method](https://rachelandrew.co.uk/archives/2017/01/18/css-grid-one-layout-method-not-the-only-layout-method)
