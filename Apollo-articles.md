@@ -1,5 +1,5 @@
 
-[Apollo - GraphQL over REST|https://www.apollographql.com/docs/react/]
+(Apollo - GraphQL over REST|https://www.apollographql.com/docs/react/)
 * [Apollo Client - React|https://www.apollographql.com/docs/react/]
 ++ [apollo-link-state|https://www.apollographql.com/docs/link/links/state.html]
 * [Apollo Engine - Node.js|https://www.apollographql.com/docs/react/]
