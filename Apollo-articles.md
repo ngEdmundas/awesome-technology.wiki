@@ -1,9 +1,9 @@
 [Apollo - GraphQL over REST](https://www.apollographql.com/docs/react/)
-* [Apollo Client - React|https://www.apollographql.com/docs/react/)
-++ [apollo-link-state](https://www.apollographql.com/docs/link/links/state.html)
+* [Apollo Client - React](https://www.apollographql.com/docs/react/)
+  + [apollo-link-state](https://www.apollographql.com/docs/link/links/state.html)
 * [Apollo Engine - Node.js](https://www.apollographql.com/docs/react/)
 * [Apollo Server](https://www.apollographql.com/docs/react/)
-++ [Apollo Server V2 - Node.js](https://www.apollographql.com/docs/apollo-server/v2/)
+  + [Apollo Server V2 - Node.js](https://www.apollographql.com/docs/apollo-server/v2/)
 
 [Implementing GraphQL in your Redux App](https://medium.com/react-weekly/implementing-graphql-in-your-redux-app-dad7acf39e1b) (2016-09-15)
 
