@@ -6,7 +6,7 @@
 * [Cerebro](#cerebro)
 * [Electrode](#electrode)
 * [Recompose](#recompose)
-* [Formik](#formik)
+* [Forms](#forms)
 * [Testing React](#testing-react)
 * [PluralSight training](#pluralsight-training)
 
@@ -208,9 +208,16 @@
 
 ***
 
-### [Formik](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/)
-* Build forms in React, without the tears
-* [npm package](https://www.npmjs.com/package/formik)
+### Forms
+* [Formik](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/)
+  - Build forms in React, without the tears
+  - [npm package](https://www.npmjs.com/package/formik)
+* [ReactJS Form Validation Approaches](https://moduscreate.com/blog/reactjs-form-validation-approaches/)
+* [How to use React’s controlled inputs for instant form field validation](https://medium.freecodecamp.org/how-to-use-reacts-controlled-inputs-for-instant-form-field-validation-b1c7b033527e)
+* [Form Validation in React](https://medium.com/code-monkey/client-side-form-validation-in-react-40e367de47ba)
+* [HTML5 form validation in React](https://medium.com/front-end-hacking/html5-form-validation-in-react-65712f778196)
+* [react-validation](https://www.npmjs.com/package/react-validation)
+* [Form data validation](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation)
 
 ***
 
