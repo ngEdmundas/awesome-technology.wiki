@@ -43,8 +43,6 @@
   - [on GitHub](https://github.com/facebook/draft-js)
   - A React framework for building text editors
   - [Awesome Draft.js](https://github.com/nikgraf/awesome-draft-js)
-* [React Form](https://react-form.js.org/) - A simple and powerful form builder for React
-  - [on GitHub](https://github.com/tannerlinsley/react-form)
 * [Inferno](https://www.infernojs.org/)
   - [on GitHub](https://github.com/infernojs/inferno)
   - [on Medium](https://medium.com/inferno-js)
@@ -209,15 +207,20 @@
 ***
 
 ### Forms
+* [React Form](https://react-form.js.org/) - A simple and powerful form builder for React
+  - [on GitHub](https://github.com/tannerlinsley/react-form)
 * [Formik](https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/)
   - Build forms in React, without the tears
   - [npm package](https://www.npmjs.com/package/formik)
-* [ReactJS Form Validation Approaches](https://moduscreate.com/blog/reactjs-form-validation-approaches/)
-* [How to use React’s controlled inputs for instant form field validation](https://medium.freecodecamp.org/how-to-use-reacts-controlled-inputs-for-instant-form-field-validation-b1c7b033527e)
-* [Form Validation in React](https://medium.com/code-monkey/client-side-form-validation-in-react-40e367de47ba)
-* [HTML5 form validation in React](https://medium.com/front-end-hacking/html5-form-validation-in-react-65712f778196)
-* [react-validation](https://www.npmjs.com/package/react-validation)
-* [Form data validation](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation)
+* [An imperative guide to forms in React](https://blog.logrocket.com/an-imperative-guide-to-forms-in-react-927d9670170a)
+* Form validation
+  - [ReactJS Form Validation Approaches](https://moduscreate.com/blog/reactjs-form-validation-approaches/)
+  - [How to use React’s controlled inputs for instant form field validation](https://medium.freecodecamp.org/how-to-use-reacts-controlled-inputs-for-instant-form-field-validation-b1c7b033527e)
+  - [Form Validation in React](https://medium.com/code-monkey/client-side-form-validation-in-react-40e367de47ba)
+  - [HTML5 form validation in React](https://medium.com/front-end-hacking/html5-form-validation-in-react-65712f778196)
+  - [react-validation](https://www.npmjs.com/package/react-validation)
+  - [Form data validation](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation)
+  - [How to do Simple Form Validation in #Reactjs](https://learnetto.com/blog/how-to-do-simple-form-validation-in-reactjs)
 
 ***
 
