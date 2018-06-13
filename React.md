@@ -72,7 +72,6 @@
 * [Reagent](http://reagent-project.github.io/)
   - [on GitHub](https://github.com/reagent-project/reagent)
 * [Re-frame](https://github.com/Day8/re-frame/)
-* [React Forms](https://blog.risingstack.com/handling-react-forms-with-mobx-observables/)
 * [Styled components](https://styled-components.com/)
   - [on GitHub](https://github.com/styled-components/styled-components)
   - [Announcing 💅 styled-components v2: A smaller, faster drop-in upgrade with even more features](https://medium.com/styled-components/announcing-v2-f01ef3766ac2)
@@ -81,7 +80,6 @@
   - [Children in JSX](http://krasimirtsonev.com/blog/article/children-in-jsx)
 * [Bridging React With Other Popular Web Languages (PHP, Rails. Meteor](http://code.tutsplus.com/tutorials/bridging-react-with-other-popular-web-languages--cms-25205)
 * [Working with data in React: Properties & State](https://www.sitepoint.com/working-with-data-in-react-properties-state/)
-* [Elegant Form Validation Using React](https://spin.atomicobject.com/2016/10/05/form-validation-react/)
 * [Building Your Own React Clone in Five Easy Steps](http://blog.javascripting.com/2016/10/05/building-your-own-react-clone-in-five-easy-steps/)
 * [React.JS Top 10 Articles of The Year (v.2017)](https://medium.mybridge.co/react-js-top-10-articles-of-the-year-v-2017-e95092964e49)
 * Progressive Web Apps with React.js
@@ -137,7 +135,6 @@
   - Chapter 7 | [Crafting Our First User Interface (Static Chat Bot Landing Page)]()
   - Chapter 8 | [Making Things Dynamic (Create Chat Bot Demo)]()
   - Chapter 9 | [Reacting to What We Learned]()
-* [React Forms: Using Refs](https://css-tricks.com/react-forms-using-refs/)
 * Optimizing React Rendering
   - [Part 1](https://flexport.engineering/optimizing-react-rendering-part-1-9634469dca02)
 * [Storybook](https://storybook.js.org/) ([@storybookjs](https://twitter.com/storybookjs))
@@ -213,10 +210,13 @@
   - Build forms in React, without the tears
   - [npm package](https://www.npmjs.com/package/formik)
 * [An imperative guide to forms in React](https://blog.logrocket.com/an-imperative-guide-to-forms-in-react-927d9670170a)
+* [React Forms](https://blog.risingstack.com/handling-react-forms-with-mobx-observables/)
+* [React Forms: Using Refs](https://css-tricks.com/react-forms-using-refs/)
 * Form validation
   - [ReactJS Form Validation Approaches](https://moduscreate.com/blog/reactjs-form-validation-approaches/)
   - [How to use React’s controlled inputs for instant form field validation](https://medium.freecodecamp.org/how-to-use-reacts-controlled-inputs-for-instant-form-field-validation-b1c7b033527e)
   - [Form Validation in React](https://medium.com/code-monkey/client-side-form-validation-in-react-40e367de47ba)
+  - [Elegant Form Validation Using React](https://spin.atomicobject.com/2016/10/05/form-validation-react/)
   - [HTML5 form validation in React](https://medium.com/front-end-hacking/html5-form-validation-in-react-65712f778196)
   - [react-validation](https://www.npmjs.com/package/react-validation)
   - [Form data validation](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation)
