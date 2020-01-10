@@ -1,5 +1,6 @@
 ### Table of contents
 * [React](#react)
+* [React components](#react-components)
 * [Preact](#preact)
 * [Server side rendering](#server-side-rendering)
 * [Relay](#relay)
@@ -150,6 +151,24 @@
   - [on GitHub](https://github.com/FormidableLabs/react-live)
   - [Demo](https://react-live-demo.philpl.com/)
 * [Componnet Playground](https://formidable.com/open-source/component-playground/)
+
+***
+
+### React components
+* [React Components Catalog](https://github.com/sapegin/react-components)
+* [Absolutely Awesome React Components & Libraries](https://github.com/brillout/awesome-react-components)
+* [React UI Kits and Component Libraries](https://github.com/graysonhicks/react-ui-component-collections)
+* [Ant Design](https://ant.design/)
+* [Material-UI](https://material-ui.com/)
+* [Chakra](https://chakra-ui.com/)
+* [Theme UI](https://theme-ui.com/)
+* [Lifetime UI](https://lifetimeui.com/)
+* [grommet](https://v2.grommet.io/)
+* [novo](https://nivo.rocks/) - dataviz with d3
+* [Blueprint](https://blueprintjs.com/)
+* [React Hook Form](https://react-hook-form.com/)
+* [Atomic Layout](https://github.com/kettanaito/atomic-layout)
+* [React95](https://github.com/React95/React95) - Windows 95 UI
 
 ***
 
